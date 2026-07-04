@@ -125,12 +125,48 @@ macro-F1 0.4276 (initial run, leaked) to 0.3103 - confirming the initial hazard
 numbers were inflated by retrospective best-track columns. Full CSVs in
 `outputs/experiments/baseline_leakfix_full/` (local).
 
-## In Progress (auto-run continues)
+## Generation Experiment (InstructPix2Pix fine-tune)
 
-- InstructPix2Pix fine-tuning completed (12k steps on the 1,789 train-split pairs,
-  final loss 0.095). Test-split scenario generation and evaluation against
-  copy-pre and retrieval-post baselines (SSIM, LPIPS, severity/semantic
-  consistency probes) are running and will be committed separately.
+Fine-tuned `timbrooks/instruct-pix2pix` on the 1,789 train-split pre->post pairs
+(12k steps, 512x256, final loss 0.095; hurricane scenario encoded as a global
+instruction prompt since Milton's forecast is spatially constant here). All 384
+test-split scenarios generated from pre-disaster imagery only and scored against
+observed post-disaster imagery. Baselines: `copy_pre` (no-change) and
+`retrieval_post` (3-NN neighbor's real post image).
+
+| Metric (test, n=384) | Generated | copy_pre | retrieval_post |
+| --- | ---: | ---: | ---: |
+| LPIPS vs real post (lower better) | **0.3694** | 0.4538 | 0.3925 |
+| SSIM vs real post | **0.4669** | 0.3994 | 0.4420 |
+| Severity consistency (probe macro-F1) | 0.3133 | 0.0967 | **0.5156** |
+| Semantic F1: fallen_trees | **0.3238** | 0.2271 | 0.2044 |
+| Semantic F1: debris | 0.8198 | 0.6872 | **0.8571** |
+| Semantic F1: power_infrastructure | **0.5176** | 0.1582 | 0.4248 |
+| Semantic F1: structural_damage | 0.3264 | 0.5844 | 0.3008 |
+
+Reading:
+
+- **The generative model produces the perceptually closest scenes to observed
+  post-disaster reality** (best LPIPS and SSIM) while preserving place identity -
+  the core scenario-visualization claim holds.
+- **Severity calibration is the current weakness** (0.31 vs retrieval's 0.52).
+  With a constant scenario prompt, generation severity is driven by visual
+  vulnerability alone and regresses toward the average damage level. Retrieval
+  wins severity consistency but swaps in a different location's image (lower
+  SSIM), i.e., it sacrifices exactly the place-specific visualization that
+  preparedness communication needs.
+- The clear next step is **predict-then-generate**: condition the generator on
+  the discriminative model's predicted severity/semantics (the proposal's
+  semantic-conditioning channel), closing the calibration gap while keeping
+  place fidelity.
+
+## Status
+
+All planned discriminative, retrieval, and generation experiments for the
+single-event setting are complete. Remaining paper-track items: manual audit of
+`verification_sample.csv`, surge-inundation GeoTIFF point sampling, severity-
+conditioned generation, and scenario-controllability probes (varying the prompt
+between storm categories).
 
 ## Reproduction
 
