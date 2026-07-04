@@ -24,6 +24,34 @@ SCENARIO_PROMPT = (
     "Show this street after Hurricane Milton: 95-knot winds, hurricane-force wind field, "
     "storm surge up to 15 feet, fallen trees, debris, and structural damage where vulnerable."
 )
+# Severity-conditioned prompts: the severity token is the only controlled variable.
+SEVERITY_PROMPTS = {
+    "mild": (
+        "Show this street after Hurricane Milton with MILD damage: vegetation and buildings "
+        "mostly intact, scattered small debris only, roads passable."
+    ),
+    "Moderate": (
+        "Show this street after Hurricane Milton with MODERATE damage: fallen branches and "
+        "some downed trees, scattered debris piles, minor structural damage to roofs and fences."
+    ),
+    "Severe": (
+        "Show this street after Hurricane Milton with SEVERE damage: destroyed or heavily "
+        "damaged structures, many fallen trees, heavy debris fields, storm-surge flooding damage."
+    ),
+}
+# Hypothetical-intensity prompts for the scenario-controllability probe.
+CONTROLLABILITY_PROMPTS = {
+    "cat1": (
+        "Show this street after a Category 1 hurricane: 70-knot winds, minor storm surge, "
+        "light damage where vulnerable."
+    ),
+    "cat5": (
+        "Show this street after a Category 5 hurricane: 140-knot winds, catastrophic 20-foot "
+        "storm surge, devastating damage."
+    ),
+    "severity_mild": SEVERITY_PROMPTS["mild"],
+    "severity_severe": SEVERITY_PROMPTS["Severe"],
+}
 TRAIN_SIZE = (256, 512)  # (height, width): half-resolution 2:1 panoramas
 
 
@@ -45,7 +73,8 @@ class PairDataset:
         flip = np.random.rand() < 0.5
         pre = load_image_array(self.root / row["pre_image"], self.size, flip)
         post = load_image_array(self.root / row["post_image"], self.size, flip)
-        return torch.from_numpy(pre), torch.from_numpy(post)
+        label_index = LABEL_ORDER.index(row["target_human_damage_perception"])
+        return torch.from_numpy(pre), torch.from_numpy(post), label_index
 
 
 def load_pairs(manifest_csv: str | Path, splits_csv: str | Path) -> pd.DataFrame:
@@ -70,6 +99,7 @@ def train_generation_model(
     gradient_accumulation: int = 2,
     learning_rate: float = 5e-5,
     seed: int = 13,
+    severity_conditioned: bool = False,
 ) -> dict:
     import torch
     from diffusers import AutoencoderKL, DDPMScheduler, UNet2DConditionModel
@@ -94,12 +124,20 @@ def train_generation_model(
     text_encoder.requires_grad_(False)
     unet.train()
 
-    tokens = tokenizer(
-        SCENARIO_PROMPT, max_length=tokenizer.model_max_length, padding="max_length",
-        truncation=True, return_tensors="pt",
-    ).input_ids.to(device)
-    with torch.no_grad():
-        prompt_embeds = text_encoder(tokens)[0]
+    def encode_prompt(prompt: str):
+        tokens = tokenizer(
+            prompt, max_length=tokenizer.model_max_length, padding="max_length",
+            truncation=True, return_tensors="pt",
+        ).input_ids.to(device)
+        with torch.no_grad():
+            return text_encoder(tokens)[0]
+
+    if severity_conditioned:
+        # One embedding per severity level, indexed by the batch's label ids.
+        label_embeds = torch.cat([encode_prompt(SEVERITY_PROMPTS[label]) for label in LABEL_ORDER])
+    else:
+        prompt_embeds = encode_prompt(SCENARIO_PROMPT)
+    empty_embeds = encode_prompt("")
 
     loader = DataLoader(
         PairDataset(train_data, Path(data_root)),
@@ -111,11 +149,12 @@ def train_generation_model(
     losses: list[float] = []
     step = 0
     while step < max_steps:
-        for pre, post in loader:
+        for pre, post, labels in loader:
             if step >= max_steps:
                 break
             pre = pre.to(device, non_blocking=True)
             post = post.to(device, non_blocking=True)
+            labels = labels.to(device, non_blocking=True)
             with torch.no_grad(), torch.cuda.amp.autocast():
                 latents = vae.encode(post).latent_dist.sample() * vae.config.scaling_factor
                 pre_latents = vae.encode(pre).latent_dist.mode()
@@ -128,7 +167,13 @@ def train_generation_model(
             drop = torch.rand(latents.shape[0], device=device) < 0.05
             pre_latents[drop] = 0.0
             model_input = torch.cat([noisy, pre_latents], dim=1)
-            embeds = prompt_embeds.expand(latents.shape[0], -1, -1)
+            if severity_conditioned:
+                embeds = label_embeds[labels].clone()
+                # 5% text dropout keeps classifier-free guidance over the severity prompt.
+                text_drop = torch.rand(latents.shape[0], device=device) < 0.05
+                embeds[text_drop] = empty_embeds[0]
+            else:
+                embeds = prompt_embeds.expand(latents.shape[0], -1, -1)
 
             with torch.cuda.amp.autocast():
                 pred = unet(model_input, timesteps, encoder_hidden_states=embeds).sample
@@ -152,7 +197,8 @@ def train_generation_model(
         "max_steps": max_steps,
         "batch_size": batch_size,
         "final_loss_mean_last_500": round(float(np.mean(losses[-500:])), 4),
-        "scenario_prompt": SCENARIO_PROMPT,
+        "severity_conditioned": severity_conditioned,
+        "prompts": SEVERITY_PROMPTS if severity_conditioned else SCENARIO_PROMPT,
         "unet_dir": (out_dir / "unet_final").as_posix(),
     }
     (out_dir / "train_profile.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
@@ -171,7 +217,19 @@ def generate_scenarios(
     image_guidance_scale: float = 1.6,
     guidance_scale: float = 6.0,
     seed: int = 13,
+    prompt_mode: str = "constant",
+    predictions_csv: str | Path | None = None,
+    prediction_model_key: str = "image_deep_env_hazard/random_forest_balanced",
+    prompt_override: str | None = None,
+    limit: int | None = None,
 ) -> dict:
+    """Generate scenarios for a split.
+
+    prompt_mode: 'constant' uses SCENARIO_PROMPT; 'ground_truth' uses the sample's
+    observed severity prompt (oracle conditioning, evaluation only); 'predicted'
+    uses out-of-fold predicted severity from predictions_csv (the deployable
+    predict-then-generate pipeline); 'override' uses prompt_override verbatim."""
+
     import torch
     from diffusers import StableDiffusionInstructPix2PixPipeline, UNet2DConditionModel
     from PIL import Image
@@ -188,6 +246,26 @@ def generate_scenarios(
 
     data = load_pairs(manifest_csv, splits_csv)
     subset = data[data["split"].eq(split)].reset_index(drop=True)
+    if limit:
+        subset = subset.head(limit)
+
+    predicted_labels: dict[str, str] = {}
+    if prompt_mode == "predicted":
+        oof = pd.read_csv(predictions_csv, dtype=str)
+        oof = oof[oof["model_key"].eq(prediction_model_key)]
+        predicted_labels = oof.set_index("sample_id")["predicted"].to_dict()
+
+    def prompt_for(row) -> str:
+        if prompt_mode == "constant":
+            return SCENARIO_PROMPT
+        if prompt_mode == "ground_truth":
+            return SEVERITY_PROMPTS[row["target_human_damage_perception"]]
+        if prompt_mode == "predicted":
+            return SEVERITY_PROMPTS[predicted_labels[row["sample_id"]]]
+        if prompt_mode == "override":
+            return prompt_override
+        raise ValueError(f"Unknown prompt_mode: {prompt_mode}")
+
     root = Path(data_root)
     for index, row in subset.iterrows():
         target = out_dir / f"{row['sample_id']}.png"
@@ -196,7 +274,7 @@ def generate_scenarios(
         with Image.open(root / row["pre_image"]) as image:
             pre = image.convert("RGB").resize((TRAIN_SIZE[1], TRAIN_SIZE[0]), Image.Resampling.BILINEAR)
         result = pipe(
-            SCENARIO_PROMPT,
+            prompt_for(row),
             image=pre,
             num_inference_steps=num_inference_steps,
             image_guidance_scale=image_guidance_scale,
@@ -207,9 +285,141 @@ def generate_scenarios(
         if (index + 1) % 25 == 0 or index == len(subset) - 1:
             print(f"generated {index + 1}/{len(subset)}", flush=True)
 
-    payload = {"split": split, "count": int(len(subset)), "output_dir": out_dir.as_posix()}
+    payload = {
+        "split": split,
+        "count": int(len(subset)),
+        "prompt_mode": prompt_mode,
+        "output_dir": out_dir.as_posix(),
+    }
     (out_dir / "generation_profile.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     return payload
+
+
+def run_controllability_test(
+    data_root: str | Path,
+    unet_dir: str | Path,
+    manifest_csv: str | Path = "metadata/manifest.csv",
+    splits_csv: str | Path = "data/reference/spatial_context/spatial_splits.csv",
+    output_dir: str | Path = "outputs/generation/controllability",
+    split: str = "test",
+    subset_size: int = 100,
+    backbone: str = "dinov2_vitb14",
+    seed: int = 13,
+) -> dict:
+    """Generate the same streets under hypothetical scenario prompts (Cat 1 vs Cat 5,
+    mild vs severe) and measure how the probe-read severity distribution responds."""
+
+    import torch
+    from sklearn.impute import SimpleImputer
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+
+    from .embeddings import load_backbone, load_image_tensor
+
+    out_dir = Path(output_dir)
+    data = load_pairs(manifest_csv, splits_csv)
+    subset = (
+        data[data["split"].eq(split)]
+        .groupby("target_human_damage_perception", group_keys=False)
+        .apply(lambda g: g.head(max(1, subset_size // 3)))
+        .reset_index(drop=True)
+    )
+
+    for condition, prompt in CONTROLLABILITY_PROMPTS.items():
+        condition_dir = out_dir / condition
+        condition_dir.mkdir(parents=True, exist_ok=True)
+        generate_subset(data_root, unet_dir, subset, prompt, condition_dir, seed)
+
+    device = torch.device("cuda")
+    model, input_size, embed_fn = load_backbone(backbone, device)
+
+    post_embeddings = pd.read_csv("outputs/features/post_image_deep_embeddings.csv")
+    train_data = data[data["split"].eq("train")]
+    train_embed = (
+        train_data[["sample_id"]].merge(post_embeddings, on="sample_id", how="left")
+        .drop(columns=["sample_id"]).to_numpy(dtype=np.float32)
+    )
+    probe = make_pipeline(
+        SimpleImputer(strategy="median"),
+        StandardScaler(),
+        LogisticRegression(max_iter=3000, class_weight="balanced", random_state=13),
+    )
+    probe.fit(train_embed, train_data["target_human_damage_perception"].to_numpy())
+
+    results = {"split": split, "subset_size": int(len(subset)), "conditions": {}}
+    with torch.inference_mode():
+        for condition in CONTROLLABILITY_PROMPTS:
+            condition_dir = out_dir / condition
+            matrix = np.stack(
+                [
+                    embed_fn(
+                        model,
+                        load_image_tensor(condition_dir / f"{sid}.png", input_size).unsqueeze(0).to(device),
+                    ).float().cpu().numpy()[0]
+                    for sid in subset["sample_id"]
+                ]
+            )
+            pred = probe.predict(matrix)
+            severity_score = float(
+                np.mean([{"mild": 0.0, "Moderate": 1.0, "Severe": 2.0}[p] for p in pred])
+            )
+            results["conditions"][condition] = {
+                "prompt": CONTROLLABILITY_PROMPTS[condition],
+                "probe_distribution": {
+                    label: int((pred == label).sum()) for label in LABEL_ORDER
+                },
+                "mean_severity_score": round(severity_score, 4),
+            }
+
+    (out_dir / "controllability_results.json").write_text(
+        json.dumps(results, indent=2), encoding="utf-8"
+    )
+    return results
+
+
+def generate_subset(
+    data_root: str | Path,
+    unet_dir: str | Path,
+    subset: pd.DataFrame,
+    prompt: str,
+    output_dir: Path,
+    seed: int,
+    base_model: str = BASE_MODEL,
+    num_inference_steps: int = 30,
+    image_guidance_scale: float = 1.6,
+    guidance_scale: float = 6.0,
+) -> None:
+    import torch
+    from diffusers import StableDiffusionInstructPix2PixPipeline, UNet2DConditionModel
+    from PIL import Image
+
+    remaining = subset[~subset["sample_id"].map(lambda sid: (output_dir / f"{sid}.png").exists())]
+    if remaining.empty:
+        return
+    unet = UNet2DConditionModel.from_pretrained(unet_dir, torch_dtype=torch.float16)
+    pipe = StableDiffusionInstructPix2PixPipeline.from_pretrained(
+        base_model, unet=unet, torch_dtype=torch.float16, safety_checker=None
+    ).to("cuda")
+    pipe.set_progress_bar_config(disable=True)
+    generator = torch.Generator(device="cuda").manual_seed(seed)
+    root = Path(data_root)
+    for index, row in remaining.reset_index(drop=True).iterrows():
+        with Image.open(root / row["pre_image"]) as image:
+            pre = image.convert("RGB").resize((TRAIN_SIZE[1], TRAIN_SIZE[0]), Image.Resampling.BILINEAR)
+        result = pipe(
+            prompt,
+            image=pre,
+            num_inference_steps=num_inference_steps,
+            image_guidance_scale=image_guidance_scale,
+            guidance_scale=guidance_scale,
+            generator=generator,
+        ).images[0]
+        result.save(output_dir / f"{row['sample_id']}.png")
+        if (index + 1) % 25 == 0 or index == len(remaining) - 1:
+            print(f"[{output_dir.name}] generated {index + 1}/{len(remaining)}", flush=True)
+    del pipe, unet
+    torch.cuda.empty_cache()
 
 
 def evaluate_generation(

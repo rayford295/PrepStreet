@@ -189,6 +189,34 @@ Diagnostics:
   scene realism is achieved, **severity dosage is not** - the strongest possible
   motivation for severity-conditioned (predict-then-generate) training.
 
+## Surge Inundation Point Sampling (forecast-time)
+
+NHC per-advisory Potential Storm Surge Flooding GeoTIFFs (10% exceedance) were
+point-sampled at all 2,556 locations. Coverage finding: the final advisory's
+raster window shifted toward Tampa Bay and **excludes Horseshoe Beach**, but the
+pre-landfall advisories 05-15 - the products actually available during
+preparedness lead time - fully cover the study area. Sampled values use the NHC
+category coding (VAT 1-5); Horseshoe Beach peaks at category 1 ("up to 1 ft") on
+54-85 of 2,556 points depending on advisory - the first forecast variable with
+any within-community spatial variation.
+
+Grouped-CV effect of adding surge features (RF, macro-F1 mean over folds):
+
+| Feature set | Without surge | With surge |
+| --- | ---: | ---: |
+| hazard (forecast-time) | 0.3053 | 0.3186 |
+| environmental_nsi | 0.5458 | 0.5522 |
+| image_deep_env_hazard | 0.5694 | 0.5609 |
+| surge only | - | 0.1842 |
+
+**Honest negative result:** even the only spatially-varying forecast product adds
+marginal-to-no discriminative signal here, because the 10%-exceedance forecast
+placed nearly the whole town in a single inundation class (97% of points
+identical). This is the strongest available counter-test of - and further
+support for - the paper's claim that hurricane forecast products act as global
+storm conditions rather than street-level discriminators at small-community
+scale.
+
 ## Status
 
 All planned discriminative, retrieval, and generation experiments for the

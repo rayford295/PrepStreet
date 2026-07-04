@@ -1,0 +1,53 @@
+{
+  "locations_csv": "data/reference/bi_temporal_hurricane/Location.csv",
+  "sample_count": 2556,
+  "advisories": {
+    "05": {
+      "raster": "MILTON_2024_adv05_e10_ResultRaster.tif",
+      "covered_points": 2556,
+      "nonzero_points": 62,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "value_mean": 0.0243
+    },
+    "08": {
+      "raster": "MILTON_2024_adv08_e10_ResultRaster.tif",
+      "covered_points": 2556,
+      "nonzero_points": 62,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "value_mean": 0.0243
+    },
+    "10": {
+      "raster": "MILTON_2024_adv10_e10_ResultRaster.tif",
+      "covered_points": 2556,
+      "nonzero_points": 85,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "value_mean": 0.0333
+    },
+    "12": {
+      "raster": "MILTON_2024_adv12_e10_ResultRaster.tif",
+      "covered_points": 2556,
+      "nonzero_points": 54,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "value_mean": 0.0211
+    },
+    "15": {
+      "raster": "MILTON_2024_adv15_e10_ResultRaster.tif",
+      "covered_points": 2556,
+      "nonzero_points": 8,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "value_mean": 0.0031
+    }
+  },
+  "notes": [
+    "Pixel values are NHC Potential Storm Surge Flooding categories (VAT 1-5; roughly 1: up to 1 ft ... 5: greater than 9 ft above ground; 0 = dry/nodata).",
+    "The final advisory (22) raster window excludes Horseshoe Beach; pre-landfall advisories 05-15 cover it and are the forecast-time products relevant to preparedness."
+  ],
+  "files": {
+    "sample_surge_features": "data/reference/modeling_features/sample_surge_features.csv"
+  }
+}

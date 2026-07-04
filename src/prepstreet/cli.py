@@ -15,9 +15,15 @@ from .label_audit import build_label_audit
 from .experiments import run_baseline_experiments
 from .classifier_probe import run_classifier_probe
 from .experiments_v2 import run_v2_experiments
-from .generation import evaluate_generation, generate_scenarios, train_generation_model
+from .generation import (
+    evaluate_generation,
+    generate_scenarios,
+    run_controllability_test,
+    train_generation_model,
+)
 from .retrieval_baseline import run_retrieval_baseline
 from .semantic_labels import build_semantic_labels
+from .surge import build_surge_features
 from .nhc import (
     DEFAULT_WSP_CYCLE_END,
     DEFAULT_WSP_CYCLE_START,
@@ -208,6 +214,7 @@ def build_parser() -> argparse.ArgumentParser:
     gen_train.add_argument("--batch-size", default=4, type=int)
     gen_train.add_argument("--learning-rate", default=5e-5, type=float)
     gen_train.add_argument("--seed", default=13, type=int)
+    gen_train.add_argument("--severity-conditioned", action="store_true")
 
     gen_sample = subparsers.add_parser(
         "generate-scenarios",
@@ -220,6 +227,14 @@ def build_parser() -> argparse.ArgumentParser:
     gen_sample.add_argument("--out", default="outputs/generation/ip2p_milton/generated_test")
     gen_sample.add_argument("--split", default="test")
     gen_sample.add_argument("--seed", default=13, type=int)
+    gen_sample.add_argument(
+        "--prompt-mode", default="constant", choices=["constant", "ground_truth", "predicted", "override"]
+    )
+    gen_sample.add_argument(
+        "--predictions-csv", default="outputs/experiments/v2_full/classification_oof_predictions.csv"
+    )
+    gen_sample.add_argument("--prompt-override", default=None)
+    gen_sample.add_argument("--limit", default=None, type=int)
 
     gen_eval = subparsers.add_parser(
         "evaluate-generation",
@@ -243,6 +258,25 @@ def build_parser() -> argparse.ArgumentParser:
     cnn_probe.add_argument("--out", default="outputs/generation/ip2p_milton/cnn_probe")
     cnn_probe.add_argument("--epochs", default=8, type=int)
     cnn_probe.add_argument("--batch-size", default=16, type=int)
+
+    controllability = subparsers.add_parser(
+        "run-controllability",
+        help="Generate a stratified subset under Cat1/Cat5/mild/severe prompts and probe severity response.",
+    )
+    controllability.add_argument("--data-root", required=True)
+    controllability.add_argument("--unet-dir", required=True)
+    controllability.add_argument("--out", default="outputs/generation/controllability")
+    controllability.add_argument("--subset-size", default=100, type=int)
+    controllability.add_argument("--seed", default=13, type=int)
+
+    surge = subparsers.add_parser(
+        "build-surge-features",
+        help="Point-sample NHC per-advisory inundation GeoTIFFs at all street-view locations.",
+    )
+    surge.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    surge.add_argument("--raw-dir", default="data/external/nhc/AL142024/inundation")
+    surge.add_argument("--out", default="data/reference/modeling_features/sample_surge_features.csv")
+    surge.add_argument("--metadata-out", default="metadata/sample_surge_features_profile.json")
 
     return parser
 
@@ -462,6 +496,7 @@ def main(argv: list[str] | None = None) -> int:
             batch_size=args.batch_size,
             learning_rate=args.learning_rate,
             seed=args.seed,
+            severity_conditioned=args.severity_conditioned,
         )
         print(f"Trained generation model: {payload['unet_dir']}")
         return 0
@@ -475,8 +510,33 @@ def main(argv: list[str] | None = None) -> int:
             output_dir=args.out,
             split=args.split,
             seed=args.seed,
+            prompt_mode=args.prompt_mode,
+            predictions_csv=args.predictions_csv,
+            prompt_override=args.prompt_override,
+            limit=args.limit,
         )
         print(f"Generated {payload['count']} scenarios to {payload['output_dir']}")
+        return 0
+
+    if args.command == "run-controllability":
+        results = run_controllability_test(
+            data_root=args.data_root,
+            unet_dir=args.unet_dir,
+            output_dir=args.out,
+            subset_size=args.subset_size,
+            seed=args.seed,
+        )
+        print(json.dumps(results["conditions"], indent=2))
+        return 0
+
+    if args.command == "build-surge-features":
+        payload = build_surge_features(
+            locations_csv=args.locations_csv,
+            raw_dir=args.raw_dir,
+            output_csv=args.out,
+            metadata_out=args.metadata_out,
+        )
+        print(f"Sampled surge features for {payload['sample_count']} samples.")
         return 0
 
     if args.command == "evaluate-generation":
