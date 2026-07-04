@@ -108,7 +108,6 @@ def build_spatial_context(
 def read_locations(locations_csv: str | Path) -> pd.DataFrame:
     frame = pd.read_csv(locations_csv, dtype=str, keep_default_na=False, encoding="utf-8-sig")
     frame = frame.copy()
-    frame = frame.drop(columns=["degree"], errors="ignore")
     frame["sample_id"] = frame["root"].map(lambda value: Path(value).name if value else "")
     for column in ["lon", "lat", "score", "trees", "trash", "building", "water"]:
         if column in frame.columns:

@@ -19,6 +19,8 @@ Preparedness inference should use only pre-disaster and pre-event information:
 - forecast track, wind radii, wind-speed probabilities, arrival time, surge or flood-relevant features
 - auxiliary pre-event spatial features such as roads, buildings, water proximity, and tract-level socioeconomic context
 
+For the current single-event Horseshoe Beach case, advisory-scale hurricane features should be treated mainly as global storm-condition signals. They have little point-to-point variation across the approximately 1.5 km study area, so street-view imagery plus environmental and NSI structure features should carry most within-community discrimination.
+
 ## Baselines
 
 1. Severity classifier using pre-disaster imagery only.

@@ -32,7 +32,6 @@ def test_build_manifest_matches_sample_metadata(tmp_path: Path) -> None:
     assert row["sample_id"] == "pre_vs_post(1)"
     assert row["folder_label"] == "mild"
     assert row["target_human_damage_perception"] == "mild"
-    assert "degree" not in manifest.columns
     assert row["metadata_match"]
     assert row["pre_image"] == "folder_0/pre_vs_post(1)/pre_2023.png"
     assert row["post_image"] == "folder_0/pre_vs_post(1)/post_2024.png"

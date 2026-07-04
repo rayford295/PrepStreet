@@ -11,6 +11,7 @@ from .environmental import build_environmental_context
 from .hazard_features import build_hazard_features
 from .inventory import build_manifest, summarize_dataset, validate_dataset, write_csv, write_json
 from .label_audit import build_label_audit
+from .experiments import run_baseline_experiments
 from .nhc import (
     DEFAULT_WSP_CYCLE_END,
     DEFAULT_WSP_CYCLE_START,
@@ -138,6 +139,21 @@ def build_parser() -> argparse.ArgumentParser:
     )
     hazard_features.add_argument("--out", default="data/reference/modeling_features")
     hazard_features.add_argument("--metadata-out", default="metadata/sample_hazard_features_profile.json")
+
+    baselines = subparsers.add_parser(
+        "run-baselines",
+        help="Run automated image, environmental, hazard, and semantic baseline experiments.",
+    )
+    baselines.add_argument("--data-root", required=True)
+    baselines.add_argument("--manifest-csv", default="metadata/manifest.csv")
+    baselines.add_argument("--splits-csv", default="data/reference/spatial_context/spatial_splits.csv")
+    baselines.add_argument("--environmental-csv", default="data/reference/spatial_context/sample_environmental_features.csv")
+    baselines.add_argument("--hazard-csv", default="data/reference/modeling_features/sample_hazard_features.csv")
+    baselines.add_argument("--out", default=None)
+    baselines.add_argument("--image-feature-cache", default="outputs/features/pre_image_handcrafted_features.csv")
+    baselines.add_argument("--seed", default=13, type=int)
+    baselines.add_argument("--force-image-features", action="store_true")
+    baselines.add_argument("--max-samples", default=None, type=int)
 
     return parser
 
@@ -288,6 +304,23 @@ def main(argv: list[str] | None = None) -> int:
         )
         print(f"Built hazard features for {payload['sample_count']} samples.")
         print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
+    if args.command == "run-baselines":
+        payload = run_baseline_experiments(
+            data_root=args.data_root,
+            manifest_csv=args.manifest_csv,
+            splits_csv=args.splits_csv,
+            environmental_csv=args.environmental_csv,
+            hazard_csv=args.hazard_csv,
+            output_dir=args.out,
+            image_feature_cache=args.image_feature_cache,
+            seed=args.seed,
+            force_image_features=args.force_image_features,
+            max_samples=args.max_samples,
+        )
+        print(f"Ran baselines for {payload['sample_count']} samples.")
+        print(f"Wrote summary to {Path(payload['files']['summary'])}")
         return 0
 
     parser.print_help()

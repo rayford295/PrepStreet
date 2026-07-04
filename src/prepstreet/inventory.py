@@ -96,7 +96,6 @@ def read_metadata(metadata_csv: str | Path) -> pd.DataFrame:
     if "root" not in metadata.columns:
         raise ValueError("Metadata CSV must include a 'root' column with sample directory paths.")
     metadata = metadata.copy()
-    metadata = metadata.drop(columns=["degree"], errors="ignore")
     metadata["sample_id"] = metadata["root"].map(lambda value: Path(value).name if value else "")
     metadata["metadata_folder"] = metadata["root"].map(lambda value: Path(value).parent.name if value else "")
     if CANONICAL_SEVERITY_TARGET in metadata.columns:
