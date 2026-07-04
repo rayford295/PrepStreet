@@ -37,6 +37,12 @@ metadata/*.jsonl
 metadata/*.parquet
 metadata/validation_report.json
 
+# Manuscript assets containing street-view-derived imagery stay local
+# pending data licensing review (see DATASET.md Responsible Use).
+paper/figures/fig3_qualitative.*
+paper/figures/fig6_controllability.*
+paper/*.docx
+
 # OS/editor
 .DS_Store
 Thumbs.db
