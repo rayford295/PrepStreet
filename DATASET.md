@@ -39,6 +39,8 @@ data/reference/bi_temporal_hurricane/
   Location.csv
   boundary/
     Horseshoe_Beach_City_Boundary.*
+data/reference/annotations/
+  llm_human_damage_annotations.xlsx
 ```
 
 ## Inventory
@@ -70,6 +72,23 @@ The first 200 inspected images were `1024x512` PNG files.
 | `lon` | Longitude. |
 | `lat` | Latitude. |
 | `human_damage_perception` | Human-perceived folder-level damage class. |
+
+## LLM and Human Annotation Workbook
+
+Additional sample-level annotation text is committed at:
+
+```text
+data/reference/annotations/llm_human_damage_annotations.xlsx
+```
+
+The workbook has one sheet with 2,556 rows and these columns:
+
+| Column | Description |
+| --- | --- |
+| `root` | Sample directory id matching the image-pair directory. |
+| `summary_contrast-llm` | LLM-generated damage summaries and pre/post contrast text. |
+| `human_damage_perception` | Human damage severity label. |
+| `txt_content-human` | Human-written object and damage description text. |
 
 ## Label Notes
 

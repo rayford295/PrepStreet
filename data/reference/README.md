@@ -6,6 +6,9 @@ This directory contains non-image data that is safe to keep in the repository.
 
 ```text
 data/reference/
+  annotations/
+    llm_human_damage_annotations.xlsx
+    README.md
   bi_temporal_hurricane/
     Location.csv
     boundary/
@@ -36,6 +39,10 @@ Raw street-view PNG files are intentionally not included. They remain in the loc
 ```text
 disaster-dataset-Yifan-all/Bi-temporal_hurricane
 ```
+
+## Annotation Data
+
+`annotations/llm_human_damage_annotations.xlsx` contains 2,556 sample-level annotation rows. It preserves the LLM-generated summary/contrast text, the human damage perception label, and the human-written object/damage description text.
 
 ## Rebuilding NHC Data
 

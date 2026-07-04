@@ -25,7 +25,7 @@ Observed local inventory:
 
 The raw imagery is not committed to git. Keep it outside the repository, or place/symlink it under `data/raw/` locally. Use the CLI to generate reproducible manifests and validation reports.
 
-Non-image reference data is committed under [data/reference](data/reference/README.md), including `Location.csv`, the Horseshoe Beach boundary shapefile, NHC Milton hazard products, OSM spatial context, Census/ACS tract context, spatial train/val/test splits, and street-segment risk aggregates.
+Non-image reference data is committed under [data/reference](data/reference/README.md), including `Location.csv`, LLM/human annotation text, the Horseshoe Beach boundary shapefile, NHC Milton hazard products, OSM spatial context, Census/ACS tract context, spatial train/val/test splits, and street-segment risk aggregates.
 
 ## Hurricane Forecast Data
 
