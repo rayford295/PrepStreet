@@ -27,6 +27,8 @@ The raw imagery is not committed to git. Keep it outside the repository, or plac
 
 Non-image reference data is committed under [data/reference](data/reference/README.md), including `Location.csv`, LLM/human annotation text, the Horseshoe Beach boundary shapefile, NHC Milton hazard products, OSM spatial context, Census/ACS tract context, spatial train/val/test splits, and street-segment risk aggregates.
 
+Label policy: use `human_damage_perception` as the canonical severity target. The upstream `degree` field is known to be incorrect for this dataset and is retained only for audit/provenance; generated modeling tables use `target_human_damage_perception`.
+
 ## Hurricane Forecast Data
 
 NHC Milton 2024 GIS products are managed separately from the image dataset:
@@ -55,9 +57,25 @@ prepstreet build-spatial-context `
   --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
   --out data/reference/spatial_context `
   --metadata-out metadata/spatial_context_profile.json
+
+prepstreet build-environmental-context `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --out data/reference/spatial_context `
+  --metadata-out metadata/environmental_context_profile.json
+
+prepstreet audit-labels `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --annotations-xlsx data/reference/annotations/llm_human_damage_annotations.xlsx `
+  --out data/reference/label_audit `
+  --metadata-out metadata/label_conflict_audit.json
+
+prepstreet build-hazard-features `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --out data/reference/modeling_features `
+  --metadata-out metadata/sample_hazard_features_profile.json
 ```
 
-This adds NHC wind-speed probabilities, tropical-storm-force wind arrival GRIB2 files, storm-surge inundation GeoTIFF zip metadata, parsed peak-surge forecast ranges, OSM buildings/roads/water, Census/ACS tract context, spatial splits, and street-segment risk tables.
+This adds NHC wind-speed probabilities, tropical-storm-force wind arrival GRIB2 files, storm-surge inundation GeoTIFF zip metadata, parsed peak-surge forecast ranges, OSM buildings/roads/water, NSI building inventory, USGS elevation, NLCD land-cover context, Census/ACS tract context, spatial splits, street-segment risk tables, label audits, and sample-level hazard/environmental modeling features.
 
 ## Quick Start
 

@@ -1,0 +1,29 @@
+{
+  "locations_csv": "data\\reference\\bi_temporal_hurricane\\Location.csv",
+  "output_dir": "data\\reference\\spatial_context",
+  "sample_count": 2556,
+  "bbox": {
+    "south": 29.42700005,
+    "west": -83.30552889,
+    "north": 29.455656620000003,
+    "east": -83.27146338
+  },
+  "nsi_structure_count": 553,
+  "nsi_radius_m": 50.0,
+  "elevation_sampled": true,
+  "nlcd_sampled": true,
+  "nlcd_time": "2023-01-01T00:00:00.000Z",
+  "sources": {
+    "nsi_structures_api": "https://nsi.sec.usace.army.mil/nsiapi/structures",
+    "usgs_epqs": "https://epqs.nationalmap.gov/v1/json",
+    "mrlc_nlcd_wms": {
+      "nlcd_impervious_2023_pct": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Fractional-Impervious-Surface-Native_conus_year_data/wms",
+      "nlcd_tree_canopy_2023_pct": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_NLCD-Tree-Canopy-Native_conus_year_data/wms",
+      "nlcd_land_cover_2023_code": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wms"
+    }
+  },
+  "files": {
+    "nsi_structures": "data/reference/spatial_context/nsi_horseshoe_beach_structures.geojson",
+    "sample_environmental_features": "data/reference/spatial_context/sample_environmental_features.csv"
+  }
+}

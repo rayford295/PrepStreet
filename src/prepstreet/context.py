@@ -12,6 +12,8 @@ from urllib.request import Request, urlopen
 
 import pandas as pd
 
+from .schema import CANONICAL_SEVERITY_TARGET_DERIVED, DEPRECATED_DEGREE_COLUMN
+
 
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
 CENSUS_GEOCODER_URL = "https://geocoding.geo.census.gov/geocoder/geographies/coordinates"
@@ -68,7 +70,7 @@ def build_spatial_context(
     census_payload = fetch_census_context(locations, out_root)
 
     profile = {
-        "locations_csv": str(locations_csv),
+        "locations_csv": Path(locations_csv).as_posix(),
         "output_dir": str(out_root),
         "bbox": bbox,
         "sample_count": int(len(locations)),
@@ -110,6 +112,10 @@ def read_locations(locations_csv: str | Path) -> pd.DataFrame:
     for column in ["lon", "lat", "score", "trees", "trash", "building", "water"]:
         if column in frame.columns:
             frame[column] = pd.to_numeric(frame[column], errors="coerce")
+    if "human_damage_perception" in frame.columns:
+        frame[CANONICAL_SEVERITY_TARGET_DERIVED] = frame["human_damage_perception"]
+    if "degree" in frame.columns:
+        frame[DEPRECATED_DEGREE_COLUMN] = frame["degree"]
     return frame
 
 
@@ -219,8 +225,9 @@ def sample_spatial_features(
                 "sample_id": item["sample_id"],
                 "lon": item["lon"],
                 "lat": item["lat"],
-                "degree": item.get("degree", ""),
+                CANONICAL_SEVERITY_TARGET_DERIVED: item.get(CANONICAL_SEVERITY_TARGET_DERIVED, ""),
                 "human_damage_perception": item.get("human_damage_perception", ""),
+                DEPRECATED_DEGREE_COLUMN: item.get(DEPRECATED_DEGREE_COLUMN, ""),
                 "score": item.get("score", ""),
                 "trees": item.get("trees", ""),
                 "trash": item.get("trash", ""),
@@ -362,7 +369,12 @@ def aggregate_street_segment_risk(sample_features: pd.DataFrame, roads: list[dic
             row[f"{column}_mean"] = round(float(group[column].mean()), 4) if group[column].notna().any() else ""
         row["score_max"] = round(float(group["score"].max()), 4) if group["score"].notna().any() else ""
         for label in ["mild", "Moderate", "Severe"]:
-            row[f"human_damage_{label}_count"] = int(group["human_damage_perception"].eq(label).sum())
+            label_column = (
+                CANONICAL_SEVERITY_TARGET_DERIVED
+                if CANONICAL_SEVERITY_TARGET_DERIVED in group.columns
+                else "human_damage_perception"
+            )
+            row[f"human_damage_{label}_count"] = int(group[label_column].eq(label).sum())
         rows.append(row)
     return pd.DataFrame(rows).sort_values(["score_mean", "sample_count"], ascending=[False, False])
 

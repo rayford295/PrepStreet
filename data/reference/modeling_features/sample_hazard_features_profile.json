@@ -1,0 +1,23 @@
+{
+  "locations_csv": "data\\reference\\bi_temporal_hurricane\\Location.csv",
+  "nhc_processed_dir": "data\\reference\\nhc\\AL142024\\processed",
+  "nhc_extended_processed_dir": "data\\reference\\nhc\\AL142024\\extended\\processed",
+  "output_dir": "data\\reference\\modeling_features",
+  "sample_count": 2556,
+  "forecast_point_count": 357,
+  "best_track_point_count": 30,
+  "forecast_cone_polygon_count": 41,
+  "forecast_wind_radii_polygon_count": 780,
+  "wsp_polygon_count": 784,
+  "toa_grib_file_count": 46,
+  "storm_surge_inundation_file_count": 1,
+  "peak_surge_rows": 274,
+  "files": {
+    "sample_hazard_features": "data/reference/modeling_features/sample_hazard_features.csv"
+  },
+  "notes": [
+    "best_track_eval_only columns are retrospective and should not be used as forecast-time model inputs.",
+    "TOA GRIB2 and storm-surge inundation GeoTIFF files are available but not sampled without a configured raster reader.",
+    "WSP columns are contour-based upper-bound probabilities from NHC 5 km shapefiles."
+  ]
+}

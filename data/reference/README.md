@@ -25,6 +25,8 @@ data/reference/
         processed/
         extended_manifest.json
   spatial_context/
+    nsi_horseshoe_beach_structures.geojson
+    sample_environmental_features.csv
     osm_horseshoe_beach_buildings.geojson
     osm_horseshoe_beach_roads.geojson
     osm_horseshoe_beach_water.geojson
@@ -32,6 +34,11 @@ data/reference/
     socioeconomic_context.csv
     spatial_splits.csv
     street_segment_risk.csv
+  label_audit/
+    degree_human_label_conflicts.csv
+    degree_vs_human_crosstab.csv
+  modeling_features/
+    sample_hazard_features.csv
 ```
 
 Raw street-view PNG files are intentionally not included. They remain in the local dataset root:
@@ -43,6 +50,8 @@ disaster-dataset-Yifan-all/Bi-temporal_hurricane
 ## Annotation Data
 
 `annotations/llm_human_damage_annotations.xlsx` contains 2,556 sample-level annotation rows. It preserves the LLM-generated summary/contrast text, the human damage perception label, and the human-written object/damage description text.
+
+Use `human_damage_perception` as the canonical severity target. The upstream `degree` field in `Location.csv` is known to be incorrect and should only be used for audit/provenance checks.
 
 ## Rebuilding NHC Data
 
@@ -88,6 +97,22 @@ prepstreet build-spatial-context `
   --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
   --out data/reference/spatial_context `
   --metadata-out metadata/spatial_context_profile.json
+
+prepstreet build-environmental-context `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --out data/reference/spatial_context `
+  --metadata-out metadata/environmental_context_profile.json
+
+prepstreet audit-labels `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --annotations-xlsx data/reference/annotations/llm_human_damage_annotations.xlsx `
+  --out data/reference/label_audit `
+  --metadata-out metadata/label_conflict_audit.json
+
+prepstreet build-hazard-features `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --out data/reference/modeling_features `
+  --metadata-out metadata/sample_hazard_features_profile.json
 ```
 
 Current spatial inventory:
@@ -95,8 +120,10 @@ Current spatial inventory:
 | Item | Count |
 | --- | ---: |
 | OSM buildings | 12 |
+| NSI structures | 553 |
 | OSM road segments | 71 |
 | OSM water features | 74 |
+| Environmental feature rows | 2,556 |
 | Spatial split rows | 2,556 |
 | Street-segment risk rows | 45 |
 
@@ -107,6 +134,9 @@ Current spatial inventory:
 - NHC TOA GRIB2 directory: `https://ftp.nhc.ncep.noaa.gov/toa/2024/`
 - NHC storm-surge inundation forecasts: `https://www.nhc.noaa.gov/gis/inundation/forecasts/`
 - NHC Milton advisories and graphics: `https://www.nhc.noaa.gov/archive/2024/MILTON.shtml`
+- USACE National Structure Inventory API: `https://nsi.sec.usace.army.mil/nsiapi/`
+- USGS Elevation Point Query Service: `https://epqs.nationalmap.gov/v1/docs`
+- MRLC/NLCD data services: `https://www.mrlc.gov/data-services-page`
 - OpenStreetMap/Overpass API: `https://overpass-api.de/api/interpreter`
 - Census geocoder: `https://geocoding.geo.census.gov/geocoder/`
 - Census Reporter ACS endpoint: `https://api.censusreporter.org/`

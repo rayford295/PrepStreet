@@ -9,7 +9,7 @@ Training can use paired historical samples:
 - pre-disaster street-view image
 - pre-event hazard or hurricane forecast features
 - observed post-disaster street-view image
-- damage severity labels
+- canonical damage severity label: `human_damage_perception`
 - semantic damage scores and descriptions
 - spatial features such as coordinates, street segment, boundary membership, or building inventory
 
@@ -48,3 +48,7 @@ The generation module should be evaluated beyond visual realism. Recommended met
 6. Add multimodal hazard/spatial severity baselines.
 7. Add semantic prediction heads.
 8. Add generation experiments once supervised predictors and evaluation scripts are stable.
+
+## Label Policy
+
+Use `human_damage_perception` for all severity-classification targets and reporting. The upstream `degree` column is incorrect for this dataset; keep it only in label-audit outputs and do not use it in model training, validation, test metrics, or street-segment risk summaries.

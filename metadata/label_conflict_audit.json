@@ -1,0 +1,39 @@
+{
+  "locations_csv": "data\\reference\\bi_temporal_hurricane\\Location.csv",
+  "annotations_xlsx": "data\\reference\\annotations\\llm_human_damage_annotations.xlsx",
+  "sample_count": 2556,
+  "degree_distribution": {
+    "mild": 80,
+    "Moderate": 647,
+    "Severe": 1829
+  },
+  "human_damage_perception_distribution": {
+    "mild": 657,
+    "Moderate": 1196,
+    "Severe": 703
+  },
+  "degree_human_conflict_count": 1520,
+  "degree_human_conflict_rate": 0.5947,
+  "canonical_severity_target": "human_damage_perception",
+  "deprecated_columns": [
+    "degree"
+  ],
+  "files": {
+    "conflicts": "data/reference/label_audit/degree_human_label_conflicts.csv",
+    "crosstab": "data/reference/label_audit/degree_vs_human_crosstab.csv",
+    "annotation_join_audit": "data/reference/label_audit/annotation_workbook_join_audit.csv"
+  },
+  "recommendation": "Use human_damage_perception as the canonical severity target. Treat degree as an incorrect deprecated upstream label and do not use it for modeling metrics.",
+  "annotation_workbook_audit": {
+    "status": "ok",
+    "path": "data\\reference\\annotations\\llm_human_damage_annotations.xlsx",
+    "annotation_rows": 2556,
+    "matched_rows": 2556,
+    "location_only_rows": 0,
+    "annotation_only_rows": 0,
+    "human_label_conflict_count": 0,
+    "files": {
+      "annotation_join_audit": "data/reference/label_audit/annotation_workbook_join_audit.csv"
+    }
+  }
+}

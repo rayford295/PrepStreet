@@ -7,7 +7,10 @@ from pathlib import Path
 import sys
 
 from .context import build_spatial_context
+from .environmental import build_environmental_context
+from .hazard_features import build_hazard_features
 from .inventory import build_manifest, summarize_dataset, validate_dataset, write_csv, write_json
+from .label_audit import build_label_audit
 from .nhc import (
     DEFAULT_WSP_CYCLE_END,
     DEFAULT_WSP_CYCLE_START,
@@ -96,6 +99,45 @@ def build_parser() -> argparse.ArgumentParser:
     spatial.add_argument("--buffer-degrees", default=0.01, type=float)
     spatial.add_argument("--building-radius-m", default=50.0, type=float)
     spatial.add_argument("--metadata-out", default="metadata/spatial_context_profile.json")
+
+    environmental = subparsers.add_parser(
+        "build-environmental-context",
+        help="Fetch NSI structures and sample USGS elevation plus NLCD land-cover features.",
+    )
+    environmental.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    environmental.add_argument("--out", default="data/reference/spatial_context")
+    environmental.add_argument("--buffer-degrees", default=0.01, type=float)
+    environmental.add_argument("--nsi-radius-m", default=50.0, type=float)
+    environmental.add_argument("--workers", default=8, type=int)
+    environmental.add_argument("--skip-elevation", action="store_true")
+    environmental.add_argument("--skip-nlcd", action="store_true")
+    environmental.add_argument("--metadata-out", default="metadata/environmental_context_profile.json")
+
+    label_audit = subparsers.add_parser(
+        "audit-labels",
+        help="Audit degree vs human_damage_perception and annotation workbook label consistency.",
+    )
+    label_audit.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    label_audit.add_argument("--annotations-xlsx", default="data/reference/annotations/llm_human_damage_annotations.xlsx")
+    label_audit.add_argument("--out", default="data/reference/label_audit")
+    label_audit.add_argument("--metadata-out", default="metadata/label_conflict_audit.json")
+
+    hazard_features = subparsers.add_parser(
+        "build-hazard-features",
+        help="Build sample-level NHC hazard feature table for modeling joins.",
+    )
+    hazard_features.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    hazard_features.add_argument("--nhc-processed-dir", default="data/reference/nhc/AL142024/processed")
+    hazard_features.add_argument(
+        "--nhc-extended-processed-dir",
+        default="data/reference/nhc/AL142024/extended/processed",
+    )
+    hazard_features.add_argument(
+        "--nhc-extended-download-dir",
+        default="data/reference/nhc/AL142024/extended/downloads",
+    )
+    hazard_features.add_argument("--out", default="data/reference/modeling_features")
+    hazard_features.add_argument("--metadata-out", default="metadata/sample_hazard_features_profile.json")
 
     return parser
 
@@ -206,6 +248,45 @@ def main(argv: list[str] | None = None) -> int:
             metadata_out=args.metadata_out,
         )
         print(f"Built spatial context for {payload['sample_count']} samples.")
+        print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
+    if args.command == "build-environmental-context":
+        payload = build_environmental_context(
+            locations_csv=args.locations_csv,
+            output_dir=args.out,
+            buffer_degrees=args.buffer_degrees,
+            nsi_radius_m=args.nsi_radius_m,
+            workers=args.workers,
+            skip_elevation=args.skip_elevation,
+            skip_nlcd=args.skip_nlcd,
+            metadata_out=args.metadata_out,
+        )
+        print(f"Built environmental context for {payload['sample_count']} samples.")
+        print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
+    if args.command == "audit-labels":
+        payload = build_label_audit(
+            locations_csv=args.locations_csv,
+            annotations_xlsx=args.annotations_xlsx,
+            output_dir=args.out,
+            metadata_out=args.metadata_out,
+        )
+        print(f"Found {payload['degree_human_conflict_count']} degree/human label conflicts.")
+        print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
+    if args.command == "build-hazard-features":
+        payload = build_hazard_features(
+            locations_csv=args.locations_csv,
+            nhc_processed_dir=args.nhc_processed_dir,
+            nhc_extended_processed_dir=args.nhc_extended_processed_dir,
+            nhc_extended_download_dir=args.nhc_extended_download_dir,
+            output_dir=args.out,
+            metadata_out=args.metadata_out,
+        )
+        print(f"Built hazard features for {payload['sample_count']} samples.")
         print(f"Wrote profile to {Path(args.metadata_out)}")
         return 0
 

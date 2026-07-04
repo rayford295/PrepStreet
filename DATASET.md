@@ -58,7 +58,7 @@ The first 200 inspected images were `1024x512` PNG files.
 
 | Column | Description |
 | --- | --- |
-| `degree` | Damage severity category from the metadata table. This does not exactly match the folder-level label distribution. |
+| `degree` | Deprecated upstream severity field. It is incorrect for this dataset and should not be used for modeling. |
 | `score` | Overall numeric damage score. |
 | `trees` | Numeric semantic score for tree or vegetation damage. |
 | `trash` | Numeric semantic score for debris, trash, or cleanup burden. |
@@ -72,6 +72,12 @@ The first 200 inspected images were `1024x512` PNG files.
 | `lon` | Longitude. |
 | `lat` | Latitude. |
 | `human_damage_perception` | Human-perceived folder-level damage class. |
+
+## Canonical Severity Label
+
+Use `human_damage_perception` as the canonical severity target for all classification, aggregation, and evaluation experiments. The upstream `degree` column is known to be incorrect for this dataset; keep it only for audit/provenance checks and do not use it as a model target.
+
+Generated modeling tables use `target_human_damage_perception` to make this policy explicit.
 
 ## LLM and Human Annotation Workbook
 
@@ -97,9 +103,9 @@ Current label distributions from `Location.csv`:
 | Label field | Distribution |
 | --- | --- |
 | `human_damage_perception` | `mild`: 657, `Moderate`: 1,196, `Severe`: 703 |
-| `degree` | `mild`: 80, `Moderate`: 647, `Severe`: 1,829 |
+| `degree` deprecated / incorrect | `mild`: 80, `Moderate`: 647, `Severe`: 1,829 |
 
-Because these two fields represent different labeling processes or severity definitions, experiments should explicitly state which label is used as the target.
+`degree` conflicts with the canonical human label for many samples and should be ignored in experiments. The conflict report is stored under `data/reference/label_audit/`.
 
 ## Geographic Range
 
@@ -191,9 +197,12 @@ The repository includes auxiliary non-image spatial context for the Horseshoe Be
 
 ```text
 data/reference/spatial_context/
+  environmental_context_profile.json
+  nsi_horseshoe_beach_structures.geojson
   osm_horseshoe_beach_buildings.geojson
   osm_horseshoe_beach_roads.geojson
   osm_horseshoe_beach_water.geojson
+  sample_environmental_features.csv
   overpass_horseshoe_beach.json
   sample_spatial_features.csv
   socioeconomic_context.csv
@@ -207,9 +216,11 @@ Current spatial-context inventory:
 | Item | Count |
 | --- | ---: |
 | OSM building features | 12 |
+| NSI structure inventory points | 553 |
 | OSM road / street segment features | 71 |
 | OSM water / wetland / waterway features | 74 |
 | Sample-level spatial feature rows | 2,556 |
+| Sample-level environmental feature rows | 2,556 |
 | Street-segment risk rows | 45 |
 | Spatial split rows | 2,556 |
 
@@ -224,6 +235,8 @@ Current spatial split distribution:
 The split is generated at the nearest-street-segment group level to reduce spatial leakage. `street_segment_risk.csv` aggregates observed labels and semantic scores by nearest OSM street segment for risk-map and inspection-priority experiments.
 
 The tract-level socioeconomic context currently maps the study area to Census Tract `12029970202` in Dixie County, Florida and includes population, median household income, poverty, housing tenure, and no-vehicle household fields from the Census Reporter ACS endpoint.
+
+`sample_environmental_features.csv` adds NSI nearest-structure and 50 m structure summary fields, USGS 3DEP elevation, and 2023 NLCD tree-canopy, impervious-surface, and land-cover values for each sample point.
 
 ## Responsible Use
 

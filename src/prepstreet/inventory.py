@@ -9,7 +9,14 @@ from typing import Iterable
 
 import pandas as pd
 
-from .schema import FOLDER_LABELS, NUMERIC_COLUMNS, PAIR_FOLDERS
+from .schema import (
+    CANONICAL_SEVERITY_TARGET,
+    CANONICAL_SEVERITY_TARGET_DERIVED,
+    DEPRECATED_DEGREE_COLUMN,
+    FOLDER_LABELS,
+    NUMERIC_COLUMNS,
+    PAIR_FOLDERS,
+)
 
 
 @dataclass(frozen=True)
@@ -92,6 +99,10 @@ def read_metadata(metadata_csv: str | Path) -> pd.DataFrame:
     metadata = metadata.copy()
     metadata["sample_id"] = metadata["root"].map(lambda value: Path(value).name if value else "")
     metadata["metadata_folder"] = metadata["root"].map(lambda value: Path(value).parent.name if value else "")
+    if CANONICAL_SEVERITY_TARGET in metadata.columns:
+        metadata[CANONICAL_SEVERITY_TARGET_DERIVED] = metadata[CANONICAL_SEVERITY_TARGET]
+    if "degree" in metadata.columns:
+        metadata = metadata.rename(columns={"degree": DEPRECATED_DEGREE_COLUMN})
     metadata = metadata.rename(columns={"root": "metadata_root", "year": "metadata_year"})
     return metadata
 
@@ -139,8 +150,9 @@ def build_manifest(
         "post_image",
         "image_count",
         "metadata_match",
-        "degree",
+        CANONICAL_SEVERITY_TARGET_DERIVED,
         "human_damage_perception",
+        DEPRECATED_DEGREE_COLUMN,
         "score",
         "trees",
         "trash",
@@ -178,7 +190,13 @@ def summarize_dataset(
         }
 
     distributions = {}
-    for column in ("human_damage_perception", "degree", "metadata_year", "folder_label"):
+    for column in (
+        CANONICAL_SEVERITY_TARGET_DERIVED,
+        "human_damage_perception",
+        DEPRECATED_DEGREE_COLUMN,
+        "metadata_year",
+        "folder_label",
+    ):
         if column in manifest.columns:
             distributions[column] = {
                 str(key): int(value)

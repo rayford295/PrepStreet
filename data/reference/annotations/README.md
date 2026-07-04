@@ -19,4 +19,6 @@ This directory stores non-image annotation files used by PrepStreet.
 | `human_damage_perception` | Human damage severity label. |
 | `txt_content-human` | Human-written object and damage description text. |
 
+`human_damage_perception` is the canonical severity target for this repository. Do not use the deprecated upstream `degree` field from `Location.csv` for experiments.
+
 Original local source: desktop shortcut named `llm & human label.lnk`, resolving to `0311_POST_cleaned.xlsx`.
