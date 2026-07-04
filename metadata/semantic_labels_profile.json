@@ -1,0 +1,68 @@
+{
+  "annotations_xlsx": "data/reference/annotations/llm_human_damage_annotations.xlsx",
+  "locations_csv": "data/reference/bi_temporal_hurricane/Location.csv",
+  "sample_count": 2556,
+  "labeling_method": "keyword-rule weak labels over human and LLM descriptions",
+  "categories": [
+    "structural_damage",
+    "fallen_trees",
+    "debris",
+    "road_blockage",
+    "power_infrastructure",
+    "flooding",
+    "accessibility_disruption"
+  ],
+  "prevalence": {
+    "structural_damage": {
+      "human": 971,
+      "llm": 2538,
+      "any": 2540,
+      "human_llm_agreement": 0.3854
+    },
+    "fallen_trees": {
+      "human": 495,
+      "llm": 2554,
+      "any": 2554,
+      "human_llm_agreement": 0.1944
+    },
+    "debris": {
+      "human": 2069,
+      "llm": 2553,
+      "any": 2554,
+      "human_llm_agreement": 0.8099
+    },
+    "road_blockage": {
+      "human": 9,
+      "llm": 1239,
+      "any": 1243,
+      "human_llm_agreement": 0.5156
+    },
+    "power_infrastructure": {
+      "human": 1160,
+      "llm": 765,
+      "any": 1521,
+      "human_llm_agreement": 0.563
+    },
+    "flooding": {
+      "human": 30,
+      "llm": 2556,
+      "any": 2556,
+      "human_llm_agreement": 0.0117
+    },
+    "accessibility_disruption": {
+      "human": 2,
+      "llm": 18,
+      "any": 20,
+      "human_llm_agreement": 0.9922
+    }
+  },
+  "verification_sample_rows": 131,
+  "files": {
+    "damage_semantic_labels": "data/reference/semantic_labels/damage_semantic_labels.csv",
+    "verification_sample": "data/reference/semantic_labels/verification_sample.csv"
+  },
+  "notes": [
+    "Human-text labels are the primary evaluation reference; LLM-text labels expand training coverage.",
+    "verification_sample.csv is a stratified subset for manual audit before paper-grade evaluation."
+  ]
+}

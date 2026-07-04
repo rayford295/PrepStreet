@@ -23,6 +23,8 @@ EXCLUDED_FEATURE_COLUMNS = {
     "target_human_damage_perception",
     "score",
 }
+# Retrospective columns that must never enter forecast-time model inputs.
+EXCLUDED_FEATURE_PREFIXES = ("best_track_eval_only_",)
 
 
 def run_baseline_experiments(
@@ -241,7 +243,12 @@ def summary_stats(values: np.ndarray, prefix: str) -> dict[str, float]:
 
 def tabular_features(frame: pd.DataFrame, prefix: str) -> pd.DataFrame:
     data = frame.copy()
-    keep = [column for column in data.columns if column not in EXCLUDED_FEATURE_COLUMNS]
+    keep = [
+        column
+        for column in data.columns
+        if column not in EXCLUDED_FEATURE_COLUMNS
+        and not column.startswith(EXCLUDED_FEATURE_PREFIXES)
+    ]
     data = data[["sample_id"] + keep]
 
     numeric_parts = {}

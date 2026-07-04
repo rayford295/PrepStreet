@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 import sys
 
@@ -12,6 +13,10 @@ from .hazard_features import build_hazard_features
 from .inventory import build_manifest, summarize_dataset, validate_dataset, write_csv, write_json
 from .label_audit import build_label_audit
 from .experiments import run_baseline_experiments
+from .experiments_v2 import run_v2_experiments
+from .generation import evaluate_generation, generate_scenarios, train_generation_model
+from .retrieval_baseline import run_retrieval_baseline
+from .semantic_labels import build_semantic_labels
 from .nhc import (
     DEFAULT_WSP_CYCLE_END,
     DEFAULT_WSP_CYCLE_START,
@@ -154,6 +159,77 @@ def build_parser() -> argparse.ArgumentParser:
     baselines.add_argument("--seed", default=13, type=int)
     baselines.add_argument("--force-image-features", action="store_true")
     baselines.add_argument("--max-samples", default=None, type=int)
+
+    semantic = subparsers.add_parser(
+        "build-semantic-labels",
+        help="Extract seven-category damage semantic weak labels from human and LLM descriptions.",
+    )
+    semantic.add_argument("--annotations-xlsx", default="data/reference/annotations/llm_human_damage_annotations.xlsx")
+    semantic.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    semantic.add_argument("--out", default="data/reference/semantic_labels")
+    semantic.add_argument("--metadata-out", default="metadata/semantic_labels_profile.json")
+
+    v2 = subparsers.add_parser(
+        "run-experiments-v2",
+        help="Run grouped-CV suite: deep embeddings, oracle bound, multi-label, importance, segment utility.",
+    )
+    v2.add_argument("--data-root", required=True)
+    v2.add_argument("--manifest-csv", default="metadata/manifest.csv")
+    v2.add_argument("--splits-csv", default="data/reference/spatial_context/spatial_splits.csv")
+    v2.add_argument("--environmental-csv", default="data/reference/spatial_context/sample_environmental_features.csv")
+    v2.add_argument("--hazard-csv", default="data/reference/modeling_features/sample_hazard_features.csv")
+    v2.add_argument("--semantic-labels-csv", default="data/reference/semantic_labels/damage_semantic_labels.csv")
+    v2.add_argument("--out", default="outputs/experiments/v2_full")
+    v2.add_argument("--backbone", default="dinov2_vitb14")
+    v2.add_argument("--n-splits", default=5, type=int)
+    v2.add_argument("--seed", default=13, type=int)
+
+    retrieval = subparsers.add_parser(
+        "run-retrieval-baseline",
+        help="Nearest-neighbor retrieval baseline over pre-disaster embeddings.",
+    )
+    retrieval.add_argument("--manifest-csv", default="metadata/manifest.csv")
+    retrieval.add_argument("--splits-csv", default="data/reference/spatial_context/spatial_splits.csv")
+    retrieval.add_argument("--pre-embedding-cache", default="outputs/features/pre_image_deep_embeddings.csv")
+    retrieval.add_argument("--out", default="outputs/experiments/retrieval_baseline")
+    retrieval.add_argument("--n-splits", default=5, type=int)
+    retrieval.add_argument("--n-neighbors", default=3, type=int)
+
+    gen_train = subparsers.add_parser(
+        "train-generation",
+        help="Fine-tune the InstructPix2Pix generation model on pre->post pairs (train split).",
+    )
+    gen_train.add_argument("--data-root", required=True)
+    gen_train.add_argument("--manifest-csv", default="metadata/manifest.csv")
+    gen_train.add_argument("--splits-csv", default="data/reference/spatial_context/spatial_splits.csv")
+    gen_train.add_argument("--out", default="outputs/generation/ip2p_milton")
+    gen_train.add_argument("--max-steps", default=12000, type=int)
+    gen_train.add_argument("--batch-size", default=4, type=int)
+    gen_train.add_argument("--learning-rate", default=5e-5, type=float)
+    gen_train.add_argument("--seed", default=13, type=int)
+
+    gen_sample = subparsers.add_parser(
+        "generate-scenarios",
+        help="Generate post-disaster scenarios for a held-out split with a trained UNet.",
+    )
+    gen_sample.add_argument("--data-root", required=True)
+    gen_sample.add_argument("--unet-dir", required=True)
+    gen_sample.add_argument("--manifest-csv", default="metadata/manifest.csv")
+    gen_sample.add_argument("--splits-csv", default="data/reference/spatial_context/spatial_splits.csv")
+    gen_sample.add_argument("--out", default="outputs/generation/ip2p_milton/generated_test")
+    gen_sample.add_argument("--split", default="test")
+    gen_sample.add_argument("--seed", default=13, type=int)
+
+    gen_eval = subparsers.add_parser(
+        "evaluate-generation",
+        help="Evaluate generated scenarios vs copy-pre and retrieval baselines.",
+    )
+    gen_eval.add_argument("--data-root", required=True)
+    gen_eval.add_argument("--generated-dir", required=True)
+    gen_eval.add_argument("--manifest-csv", default="metadata/manifest.csv")
+    gen_eval.add_argument("--splits-csv", default="data/reference/spatial_context/spatial_splits.csv")
+    gen_eval.add_argument("--out", default="outputs/generation/ip2p_milton/eval_test")
+    gen_eval.add_argument("--split", default="test")
 
     return parser
 
@@ -321,6 +397,85 @@ def main(argv: list[str] | None = None) -> int:
         )
         print(f"Ran baselines for {payload['sample_count']} samples.")
         print(f"Wrote summary to {Path(payload['files']['summary'])}")
+        return 0
+
+    if args.command == "build-semantic-labels":
+        payload = build_semantic_labels(
+            annotations_xlsx=args.annotations_xlsx,
+            locations_csv=args.locations_csv,
+            output_dir=args.out,
+            metadata_out=args.metadata_out,
+        )
+        print(f"Built semantic labels for {payload['sample_count']} samples.")
+        print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
+    if args.command == "run-experiments-v2":
+        payload = run_v2_experiments(
+            data_root=args.data_root,
+            manifest_csv=args.manifest_csv,
+            splits_csv=args.splits_csv,
+            environmental_csv=args.environmental_csv,
+            hazard_csv=args.hazard_csv,
+            semantic_labels_csv=args.semantic_labels_csv,
+            output_dir=args.out,
+            backbone=args.backbone,
+            n_splits=args.n_splits,
+            seed=args.seed,
+        )
+        print(f"Ran v2 experiments for {payload['sample_count']} samples.")
+        print(f"Wrote summary to {Path(payload['files']['summary'])}")
+        return 0
+
+    if args.command == "run-retrieval-baseline":
+        metrics = run_retrieval_baseline(
+            manifest_csv=args.manifest_csv,
+            splits_csv=args.splits_csv,
+            pre_embedding_cache=args.pre_embedding_cache,
+            output_dir=args.out,
+            n_splits=args.n_splits,
+            n_neighbors=args.n_neighbors,
+        )
+        print(f"Retrieval baseline severity macro-F1: {metrics['severity_macro_f1']}")
+        return 0
+
+    if args.command == "train-generation":
+        payload = train_generation_model(
+            data_root=args.data_root,
+            manifest_csv=args.manifest_csv,
+            splits_csv=args.splits_csv,
+            output_dir=args.out,
+            max_steps=args.max_steps,
+            batch_size=args.batch_size,
+            learning_rate=args.learning_rate,
+            seed=args.seed,
+        )
+        print(f"Trained generation model: {payload['unet_dir']}")
+        return 0
+
+    if args.command == "generate-scenarios":
+        payload = generate_scenarios(
+            data_root=args.data_root,
+            unet_dir=args.unet_dir,
+            manifest_csv=args.manifest_csv,
+            splits_csv=args.splits_csv,
+            output_dir=args.out,
+            split=args.split,
+            seed=args.seed,
+        )
+        print(f"Generated {payload['count']} scenarios to {payload['output_dir']}")
+        return 0
+
+    if args.command == "evaluate-generation":
+        results = evaluate_generation(
+            data_root=args.data_root,
+            generated_dir=args.generated_dir,
+            manifest_csv=args.manifest_csv,
+            splits_csv=args.splits_csv,
+            output_dir=args.out,
+            split=args.split,
+        )
+        print(json.dumps(results, indent=2))
         return 0
 
     parser.print_help()
