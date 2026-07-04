@@ -1,0 +1,61 @@
+# Results Log
+
+This directory records experiment outputs in a lightweight, reviewable format. Large prediction tables and feature caches stay under local `outputs/` and are not committed.
+
+## Directory Pattern
+
+```text
+docs/results/
+  README.md
+  YYYYMMDD_short_run_name.md
+
+outputs/
+  experiments/
+    <run_id>/
+      summary.md
+      run_profile.json
+      classification_metrics.csv
+      classification_predictions.csv
+      semantic_regression_metrics.csv
+      semantic_regression_predictions.csv
+      hazard_feature_variation.csv
+  features/
+    <feature_cache>.csv
+```
+
+## Current Runs
+
+| Date | Run | Summary | Local output directory | Status |
+| --- | --- | --- | --- | --- |
+| 2026-07-03 | `baseline_initial_full` | [20260703_initial_baselines.md](20260703_initial_baselines.md) | `outputs/experiments/baseline_initial_full` | Completed |
+
+## What Gets Committed
+
+- Experiment purpose, command, data split, target definition, and feature groups.
+- Key validation/test metrics.
+- Interpretation notes, especially known design constraints.
+- Paths to full local artifacts.
+
+## What Stays Local
+
+- Per-sample prediction CSVs.
+- Cached image features.
+- Large model checkpoints or training logs.
+- Any raw street-view imagery.
+
+## Next Result Entries
+
+Use one Markdown file per run. Recommended sections:
+
+```text
+# <Run Name>
+
+## Command
+## Data And Splits
+## Feature Groups
+## Severity Classification
+## Semantic Regression
+## Hazard Or Spatial Diagnostics
+## Interpretation
+## Output Files
+```

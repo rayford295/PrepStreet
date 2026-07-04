@@ -152,4 +152,5 @@ The project is organized around three tasks:
 3. Preparedness-oriented damage scenario generation and street-segment risk mapping.
 
 See [DATASET.md](DATASET.md) for the dataset card and [docs/modeling_plan.md](docs/modeling_plan.md) for the initial modeling roadmap.
+Experiment summaries are tracked under [docs/results](docs/results/README.md).
 

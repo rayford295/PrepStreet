@@ -21,6 +21,8 @@ Preparedness inference should use only pre-disaster and pre-event information:
 
 For the current single-event Horseshoe Beach case, advisory-scale hurricane features should be treated mainly as global storm-condition signals. They have little point-to-point variation across the approximately 1.5 km study area, so street-view imagery plus environmental and NSI structure features should carry most within-community discrimination.
 
+Baseline results are logged in [results/README.md](results/README.md).
+
 ## Baselines
 
 1. Severity classifier using pre-disaster imagery only.

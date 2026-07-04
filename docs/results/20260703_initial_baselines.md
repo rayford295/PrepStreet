@@ -1,6 +1,12 @@
 # Initial Baseline Results
 
-Run directory:
+Run id:
+
+```text
+baseline_initial_full
+```
+
+Local output directory:
 
 ```text
 outputs/experiments/baseline_initial_full
@@ -15,11 +21,17 @@ prepstreet run-baselines `
   --image-feature-cache outputs\features\pre_image_handcrafted_features.csv
 ```
 
-## Setup
+## Data And Splits
 
 The run used the committed spatial splits: 1,789 train, 383 validation, and 384 test samples. The severity target is `human_damage_perception`, with 657 mild, 1,196 Moderate, and 703 Severe samples.
 
-Image features are a CPU baseline from pre-disaster images only: RGB and grayscale histograms, channel statistics, simple gradient statistics, block color summaries, and a low-resolution thumbnail vector. These are not a deep visual model, so they should be treated as a first reproducible baseline.
+## Feature Groups
+
+- `image_handcrafted`: CPU features from pre-disaster images only, including RGB/grayscale histograms, channel statistics, gradient statistics, block color summaries, and a low-resolution thumbnail vector.
+- `environmental_nsi`: NSI structure features, USGS 3DEP elevation, and NLCD 2023 tree canopy / impervious surface / land-cover features.
+- `hazard`: NHC forecast track distance, wind-radii coverage, forecast cone coverage, WSP contours, and available peak-surge status features.
+- `image_environmental`: concatenated image and environmental/NSI features.
+- `image_environmental_hazard`: concatenated image, environmental/NSI, and hazard features.
 
 ## Severity Classification
 
@@ -42,9 +54,9 @@ Test-only inspection shows random forest models were stronger for image-based fe
 | Image + environmental | Random forest | 0.6953 | 0.6098 | 0.5922 |
 | Image + environmental + hazard | Random forest | 0.6979 | 0.6136 | 0.6020 |
 
-Because model selection should be based on validation metrics, the random-forest test gains should be treated as a useful signal for repeated-split or cross-validation follow-up rather than as the final selected result.
+Because model selection should be based on validation metrics, the random-forest test gains should be treated as a signal for repeated-split or cross-validation follow-up rather than as the final selected result.
 
-## Semantic Score Regression
+## Semantic Regression
 
 Best test rows by feature group and target:
 
@@ -59,9 +71,9 @@ Best test rows by feature group and target:
 
 The environmental/NSI feature group improves building-damage regression and slightly improves tree-damage regression. Trash and water scores remain weak in this lightweight baseline.
 
-## Hazard Feature Variation
+## Hazard Diagnostics
 
-The run confirms the design issue found during data review: 44 of 48 hazard feature columns are constant across all 2,556 samples. The only non-constant forecast-time feature is `forecast_min_distance_km`, ranging from 167.875 km to 168.591 km. The other non-constant columns are best-track evaluation-only fields.
+The run confirms the single-event design issue found during data review: 44 of 48 hazard feature columns are constant across all 2,556 samples. The only non-constant forecast-time feature is `forecast_min_distance_km`, ranging from 167.875 km to 168.591 km. The other non-constant columns are best-track evaluation-only fields.
 
 Interpret hazard-only models as global storm-condition checks for this single event, not as evidence that hurricane forecast variables explain within-community damage differences. For point-level discrimination, the current dataset relies primarily on pre-disaster imagery and environmental/NSI features.
 
@@ -74,4 +86,5 @@ outputs/experiments/baseline_initial_full/semantic_regression_metrics.csv
 outputs/experiments/baseline_initial_full/semantic_regression_predictions.csv
 outputs/experiments/baseline_initial_full/hazard_feature_variation.csv
 outputs/experiments/baseline_initial_full/summary.md
+outputs/features/pre_image_handcrafted_features.csv
 ```
