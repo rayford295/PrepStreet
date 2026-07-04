@@ -1,0 +1,20 @@
+# Copy this file to configs/dataset.local.yaml and update paths for your machine.
+# Do not commit dataset.local.yaml if it contains machine-specific paths.
+
+dataset:
+  name: prepstreet-bi-temporal-hurricane
+  data_root: C:/Users/<you>/Desktop/disaster-dataset-Yifan-all/Bi-temporal_hurricane
+  metadata_csv: Location.csv
+  pre_year: 2023
+  post_year: 2024
+
+folders:
+  folder_0: mild
+  folder_1: Moderate
+  folder_2: Severe
+
+outputs:
+  manifest_csv: metadata/manifest.csv
+  profile_json: metadata/dataset_profile.json
+  validation_json: metadata/validation_report.json
+

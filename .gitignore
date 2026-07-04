@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+configs/dataset.local.yaml
+configs/*.local.yaml
+
+# Local data and generated artifacts
+data/raw/
+data/interim/
+data/processed/
+data/external/
+outputs/
+runs/
+checkpoints/
+models/
+
+# Large model artifacts
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Generated manifests can be rebuilt from the local dataset.
+metadata/*.csv
+metadata/*.jsonl
+metadata/*.parquet
+metadata/validation_report.json
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

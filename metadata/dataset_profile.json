@@ -1,0 +1,83 @@
+{
+  "dataset": "prepstreet-bi-temporal-hurricane",
+  "data_root_observed": "disaster-dataset-Yifan-all/Bi-temporal_hurricane",
+  "generated_from": "manual initial inventory",
+  "samples": {
+    "total_pair_directories": 2556,
+    "total_png_files": 5112,
+    "metadata_rows": 2556
+  },
+  "folders": {
+    "folder_0": {
+      "sample_dirs": 657,
+      "png_files": 1314,
+      "folder_label": "mild"
+    },
+    "folder_1": {
+      "sample_dirs": 1196,
+      "png_files": 2392,
+      "folder_label": "Moderate"
+    },
+    "folder_2": {
+      "sample_dirs": 703,
+      "png_files": 1406,
+      "folder_label": "Severe"
+    }
+  },
+  "metadata_distributions": {
+    "human_damage_perception": {
+      "mild": 657,
+      "Moderate": 1196,
+      "Severe": 703
+    },
+    "degree": {
+      "mild": 80,
+      "Moderate": 647,
+      "Severe": 1829
+    },
+    "year": {
+      "2024": 2556
+    }
+  },
+  "numeric_ranges": {
+    "score": {
+      "min": 0.0,
+      "max": 95.0,
+      "mean": 74.4014
+    },
+    "trees": {
+      "min": 0.0,
+      "max": 95.0,
+      "mean": 76.3106
+    },
+    "trash": {
+      "min": 0.0,
+      "max": 100.0,
+      "mean": 70.5184
+    },
+    "building": {
+      "min": 0.0,
+      "max": 100.0,
+      "mean": 64.7966
+    },
+    "water": {
+      "min": 0.0,
+      "max": 100.0,
+      "mean": 62.4198
+    },
+    "lon": {
+      "min": -83.29552889,
+      "max": -83.28146338,
+      "mean": -83.28811346
+    },
+    "lat": {
+      "min": 29.43700005,
+      "max": 29.44565662,
+      "mean": 29.44075016
+    }
+  },
+  "image_dimensions_sample_first_200": {
+    "1024x512": 200
+  }
+}
+

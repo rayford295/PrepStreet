@@ -1,0 +1,98 @@
+# PrepStreet Bi-temporal Hurricane Dataset
+
+This dataset card documents the current local copy used to initialize the PrepStreet repository.
+
+## Purpose
+
+The dataset supports research on preparedness-oriented street-view damage scenario generation. It pairs pre-disaster and post-disaster street-view imagery with labels, semantic damage scores, location metadata, and text descriptions. The intended use is to learn from historical disaster outcomes while keeping future inference limited to information available before a disaster occurs.
+
+## Case Study
+
+| Field | Value |
+| --- | --- |
+| Study area | Horseshoe Beach, Florida |
+| Disaster context | Hurricane Milton, 2024 |
+| Image pairing | 2023 pre-disaster image and 2024 post-disaster image |
+| Primary metadata file | `Location.csv` |
+| Boundary data | `Horseshoe_Beach_City_Boundary.*` shapefile sidecar files |
+
+## Local Layout
+
+```text
+Bi-temporal_hurricane/
+  folder_0/
+    <pre_id>_vs_<post_id>(<index>)/
+      <pre_id>_2023.png
+      <post_id>_2024.png
+  folder_1/
+    ...
+  folder_2/
+    ...
+  Horseshoe_Beach_City_Boundary.*
+  Location.csv
+```
+
+## Inventory
+
+| Split folder | Samples | PNG files | Folder-level label from `human_damage_perception` |
+| --- | ---: | ---: | --- |
+| `folder_0` | 657 | 1,314 | `mild` |
+| `folder_1` | 1,196 | 2,392 | `Moderate` |
+| `folder_2` | 703 | 1,406 | `Severe` |
+| Total | 2,556 | 5,112 | - |
+
+The first 200 inspected images were `1024x512` PNG files.
+
+## Metadata Columns
+
+| Column | Description |
+| --- | --- |
+| `degree` | Damage severity category from the metadata table. This does not exactly match the folder-level label distribution. |
+| `score` | Overall numeric damage score. |
+| `trees` | Numeric semantic score for tree or vegetation damage. |
+| `trash` | Numeric semantic score for debris, trash, or cleanup burden. |
+| `building` | Numeric semantic score for building or structural damage. |
+| `water` | Numeric semantic score for water, flooding, or drainage impact. |
+| `image_path` | Source image identifier from the upstream processing pipeline. |
+| `year` | Metadata year, currently `2024` for all rows. |
+| `root` | Upstream sample directory path. The basename matches the local pair directory. |
+| `summary` | List-like text field with damage descriptions. |
+| `contrast` | Text description comparing pre- and post-disaster scenes. |
+| `lon` | Longitude. |
+| `lat` | Latitude. |
+| `human_damage_perception` | Human-perceived folder-level damage class. |
+
+## Label Notes
+
+Current label distributions from `Location.csv`:
+
+| Label field | Distribution |
+| --- | --- |
+| `human_damage_perception` | `mild`: 657, `Moderate`: 1,196, `Severe`: 703 |
+| `degree` | `mild`: 80, `Moderate`: 647, `Severe`: 1,829 |
+
+Because these two fields represent different labeling processes or severity definitions, experiments should explicitly state which label is used as the target.
+
+## Geographic Range
+
+| Field | Min | Max |
+| --- | ---: | ---: |
+| Longitude | -83.29552889 | -83.28146338 |
+| Latitude | 29.43700005 | 29.44565662 |
+
+## Recommended Derived Files
+
+Generate these locally instead of editing them by hand:
+
+```powershell
+prepstreet profile --data-root "<Bi-temporal_hurricane>" --out metadata/dataset_profile.json
+prepstreet build-manifest --data-root "<Bi-temporal_hurricane>" --out metadata/manifest.csv
+prepstreet validate --data-root "<Bi-temporal_hurricane>" --out metadata/validation_report.json
+```
+
+`metadata/manifest.csv` is intentionally ignored by git because it can contain local absolute paths and long text fields. Regenerate it whenever the dataset moves or changes.
+
+## Responsible Use
+
+The repository does not declare redistribution rights for the raw imagery. Keep raw images, shapefiles, and generated visual contact sheets local unless data licensing and privacy review permit sharing. Prefer publishing code, metadata schemas, aggregate statistics, and trained-model documentation separately from raw images.
+
