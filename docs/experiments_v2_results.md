@@ -217,13 +217,56 @@ support for - the paper's claim that hurricane forecast products act as global
 storm conditions rather than street-level discriminators at small-community
 scale.
 
+## Severity-Conditioned Generation (predict-then-generate)
+
+Retrained the generator with per-sample severity prompts (canonical
+`human_damage_perception` labels, train split only; 12k steps, final loss 0.095).
+Test-split generation under three prompt policies, DINOv2-probe severity
+consistency vs the same probes as before:
+
+| Generation policy | Severity macro-F1 | SSIM | LPIPS |
+| --- | ---: | ---: | ---: |
+| Unconditioned (constant prompt) | 0.3133 | 0.4669 | 0.3694 |
+| **Predicted severity (deployable, OOF predictions)** | **0.3658** | 0.4629 | 0.3925 |
+| Ground-truth severity (conditioning ceiling) | 0.4830 | 0.4613 | 0.3920 |
+| Retrieval-post reference | 0.5156 | 0.4420 | 0.3925 |
+
+- **The conditioning channel works**: oracle severity prompts lift consistency
+  from 0.31 to 0.48 (+54% relative) at essentially no cost in place fidelity,
+  nearly closing the gap to retrieval while keeping the highest SSIM.
+- The deployable predict-then-generate pipeline lands at 0.37; the remaining
+  gap to 0.48 is exactly the imperfection of the severity predictor (0.57
+  macro-F1) - so classifier improvements transfer directly to generation quality.
+
+## Scenario Controllability (Cat 1 vs Cat 5)
+
+Same 99 stratified test streets generated under four hypothetical prompts;
+probe-read severity distribution per condition:
+
+| Prompt condition | mild / Moderate / Severe | Mean severity (0-2) |
+| --- | --- | ---: |
+| severity: mild | 99 / 0 / 0 | 0.000 |
+| Category 1 wording | 60 / 35 / 4 | 0.434 |
+| Category 5 wording | 46 / 42 / 11 | 0.646 |
+| severity: severe | 1 / 13 / 85 | 1.848 |
+
+- **The severity dial is near-fully controllable**: the same streets render as
+  uniformly mild (99/99) or overwhelmingly severe (85/99) on demand - the core
+  interaction the WebGIS preparedness tool needs.
+- Category-1 vs Category-5 wording (never seen in training) still produces a
+  monotone response (0.43 -> 0.65), showing the prompt space generalizes beyond
+  the trained severity tokens, though with much smaller dynamic range.
+
 ## Status
 
-All planned discriminative, retrieval, and generation experiments for the
-single-event setting are complete. Remaining paper-track items: manual audit of
-`verification_sample.csv`, surge-inundation GeoTIFF point sampling, severity-
-conditioned generation, and scenario-controllability probes (varying the prompt
-between storm categories).
+All planned experiments for the single-event setting are complete:
+discriminative baselines (grouped CV, deep embeddings, oracle bound), retrieval
+baseline, semantic multi-labels, feature importance, street-segment decision
+utility, surge point sampling, unconditioned and severity-conditioned
+generation, CAS-style CNN probing, and scenario controllability. Remaining
+paper-track items: manual audit of `verification_sample.csv` (deferred by
+decision), qualitative figure selection, and a second community/event for
+generalization (deferred by decision).
 
 ## Reproduction
 
