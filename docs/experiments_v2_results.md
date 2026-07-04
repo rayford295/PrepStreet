@@ -71,15 +71,66 @@ is the stratified subset queued for manual audit before paper-grade evaluation.
 building 18.2, water 12.6. The retrieved neighbor's post-disaster image also serves
 as a no-learning generation baseline in the generative evaluation harness.
 
+## Street-Segment Decision Utility (RQ3)
+
+Out-of-fold expected-severity scores from `image_deep_env_hazard/logistic_balanced`
+aggregated over 40 street segments (>=5 samples each), compared with observed
+mean severity per segment:
+
+| Method | Spearman | Top-5 hit | Top-10 hit | Hotspot Jaccard (top 20%) |
+| --- | ---: | ---: | ---: | ---: |
+| **Model prediction** | **0.7701** | **0.60** | **0.70** | **0.60** |
+| Naive low-elevation ranking | -0.1589 | 0.00 | 0.00 | 0.00 |
+| Naive low-foundation-height ranking | 0.4649 | 0.20 | 0.50 | 0.3333 |
+
+The model-derived risk map substantially outperforms both naive vulnerability
+rankings; elevation alone is actively misleading for within-community inspection
+prioritization in this event.
+
+## Feature-Family Permutation Importance (RQ2)
+
+Logistic probe on `image_deep_env_hazard` (baseline macro-F1 0.4955), permuting
+each family jointly on held-out folds:
+
+| Family | Columns | Macro-F1 drop |
+| --- | ---: | ---: |
+| image (DINOv2) | 1536 | 0.1544±0.0482 |
+| elevation | 5 | 0.0005 |
+| hazard | 43 | -0.0036 |
+| landcover | 15 | -0.0046 |
+| nsi_structures | 29 | -0.0088 |
+
+Pre-disaster visual cues carry essentially all point-level signal; tabular context
+is individually predictive (environmental_nsi alone reaches 0.546) but redundant
+once deep image features are present.
+
+## Semantic Score Regression (deep features, grouped CV)
+
+Deep features turn all previously negative handcrafted R2 values positive:
+
+| Target | Best model | OOF MAE | OOF R2 |
+| --- | --- | ---: | ---: |
+| building | RF (image_deep_pre) | 17.22 | 0.3048 |
+| trash | RF (image_deep_pre) | 9.77 | 0.2904 |
+| trees | RF (image_deep_pre) | 9.69 | 0.2878 |
+| water | RF (image_deep_env) | 11.25 | 0.1337 |
+
+Water remains the hardest target, consistent with the proposal's expectation that
+flooding depends on microtopography not visible in street-level imagery.
+
+## Leak-Fixed v1 Split-Protocol Rerun
+
+With `best_track_eval_only_*` removed, the hazard-only baseline drops from test
+macro-F1 0.4276 (initial run, leaked) to 0.3103 - confirming the initial hazard
+numbers were inflated by retrospective best-track columns. Full CSVs in
+`outputs/experiments/baseline_leakfix_full/` (local).
+
 ## In Progress (auto-run continues)
 
-- Semantic score regression with deep features, feature-family permutation
-  importance, and street-segment decision utility (same v2 run).
-- Leak-fixed rerun of the v1 split-protocol baselines for the docs record.
-- InstructPix2Pix generation model fine-tuning on the 1,789 train-split pairs
-  (12k steps, 512x256), followed by test-split scenario generation and evaluation
-  against copy-pre and retrieval-post baselines (SSIM, LPIPS, severity/semantic
-  consistency probes).
+- InstructPix2Pix fine-tuning completed (12k steps on the 1,789 train-split pairs,
+  final loss 0.095). Test-split scenario generation and evaluation against
+  copy-pre and retrieval-post baselines (SSIM, LPIPS, severity/semantic
+  consistency probes) are running and will be committed separately.
 
 ## Reproduction
 
