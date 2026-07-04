@@ -10,10 +10,8 @@ FOLDER_LABELS = {
 
 CANONICAL_SEVERITY_TARGET = "human_damage_perception"
 CANONICAL_SEVERITY_TARGET_DERIVED = "target_human_damage_perception"
-DEPRECATED_DEGREE_COLUMN = "degree_deprecated_source_label"
 
 METADATA_COLUMNS = (
-    "degree",
     "score",
     "trees",
     "trash",

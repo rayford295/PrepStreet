@@ -58,7 +58,6 @@ The first 200 inspected images were `1024x512` PNG files.
 
 | Column | Description |
 | --- | --- |
-| `degree` | Deprecated upstream severity field. It is incorrect for this dataset and should not be used for modeling. |
 | `score` | Overall numeric damage score. |
 | `trees` | Numeric semantic score for tree or vegetation damage. |
 | `trash` | Numeric semantic score for debris, trash, or cleanup burden. |
@@ -75,9 +74,9 @@ The first 200 inspected images were `1024x512` PNG files.
 
 ## Canonical Severity Label
 
-Use `human_damage_perception` as the canonical severity target for all classification, aggregation, and evaluation experiments. The upstream `degree` column is known to be incorrect for this dataset; keep it only for audit/provenance checks and do not use it as a model target.
+Use `human_damage_perception` as the canonical severity target for all classification, aggregation, and evaluation experiments.
 
-Generated modeling tables use `target_human_damage_perception` to make this policy explicit.
+The incorrect upstream severity field has been removed from the committed metadata and derived modeling tables. Generated modeling tables use `target_human_damage_perception` to make the target explicit.
 
 ## LLM and Human Annotation Workbook
 
@@ -98,14 +97,11 @@ The workbook has one sheet with 2,556 rows and these columns:
 
 ## Label Notes
 
-Current label distributions from `Location.csv`:
+Current canonical severity distribution from `Location.csv`:
 
 | Label field | Distribution |
 | --- | --- |
 | `human_damage_perception` | `mild`: 657, `Moderate`: 1,196, `Severe`: 703 |
-| `degree` deprecated / incorrect | `mild`: 80, `Moderate`: 647, `Severe`: 1,829 |
-
-`degree` conflicts with the canonical human label for many samples and should be ignored in experiments. The conflict report is stored under `data/reference/label_audit/`.
 
 ## Geographic Range
 

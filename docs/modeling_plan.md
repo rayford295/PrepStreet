@@ -51,4 +51,4 @@ The generation module should be evaluated beyond visual realism. Recommended met
 
 ## Label Policy
 
-Use `human_damage_perception` for all severity-classification targets and reporting. The upstream `degree` column is incorrect for this dataset; keep it only in label-audit outputs and do not use it in model training, validation, test metrics, or street-segment risk summaries.
+Use `human_damage_perception` for all severity-classification targets and reporting. The incorrect upstream severity field has been removed from committed metadata, derived feature tables, and generated manifests.

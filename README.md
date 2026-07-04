@@ -27,7 +27,7 @@ The raw imagery is not committed to git. Keep it outside the repository, or plac
 
 Non-image reference data is committed under [data/reference](data/reference/README.md), including `Location.csv`, LLM/human annotation text, the Horseshoe Beach boundary shapefile, NHC Milton hazard products, OSM spatial context, Census/ACS tract context, spatial train/val/test splits, and street-segment risk aggregates.
 
-Label policy: use `human_damage_perception` as the canonical severity target. The upstream `degree` field is known to be incorrect for this dataset and is retained only for audit/provenance; generated modeling tables use `target_human_damage_perception`.
+Label policy: use `human_damage_perception` as the canonical severity target. The incorrect upstream severity field has been removed from the committed metadata and derived tables; generated modeling tables use `target_human_damage_perception`.
 
 ## Hurricane Forecast Data
 
@@ -67,7 +67,7 @@ prepstreet audit-labels `
   --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
   --annotations-xlsx data/reference/annotations/llm_human_damage_annotations.xlsx `
   --out data/reference/label_audit `
-  --metadata-out metadata/label_conflict_audit.json
+  --metadata-out metadata/label_audit_profile.json
 
 prepstreet build-hazard-features `
   --locations-csv data/reference/bi_temporal_hurricane/Location.csv `

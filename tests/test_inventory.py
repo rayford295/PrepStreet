@@ -5,14 +5,14 @@ from prepstreet.nhc import best_track_url, forecast_archive_url, storm_short_id,
 
 
 HEADER = (
-    "degree,score,trees,trash,building,water,image_path,year,root,summary,"
+    "score,trees,trash,building,water,image_path,year,root,summary,"
     "contrast,lon,lat,human_damage_perception\n"
 )
 
 
 def write_metadata(root: Path, sample_dir: Path) -> None:
     row = (
-        f"Moderate,50,30,40,60,50,123,2024,{sample_dir.as_posix()},"
+        f"50,30,40,60,50,123,2024,{sample_dir.as_posix()},"
         "\"[]\",\"contrast\",-83.29,29.44,mild\n"
     )
     (root / "Location.csv").write_text(HEADER + row, encoding="utf-8")
@@ -32,7 +32,6 @@ def test_build_manifest_matches_sample_metadata(tmp_path: Path) -> None:
     assert row["sample_id"] == "pre_vs_post(1)"
     assert row["folder_label"] == "mild"
     assert row["target_human_damage_perception"] == "mild"
-    assert row["degree_deprecated_source_label"] == "Moderate"
     assert "degree" not in manifest.columns
     assert row["metadata_match"]
     assert row["pre_image"] == "folder_0/pre_vs_post(1)/pre_2023.png"

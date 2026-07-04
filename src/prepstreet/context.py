@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 
 import pandas as pd
 
-from .schema import CANONICAL_SEVERITY_TARGET_DERIVED, DEPRECATED_DEGREE_COLUMN
+from .schema import CANONICAL_SEVERITY_TARGET_DERIVED
 
 
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
@@ -108,14 +108,13 @@ def build_spatial_context(
 def read_locations(locations_csv: str | Path) -> pd.DataFrame:
     frame = pd.read_csv(locations_csv, dtype=str, keep_default_na=False, encoding="utf-8-sig")
     frame = frame.copy()
+    frame = frame.drop(columns=["degree"], errors="ignore")
     frame["sample_id"] = frame["root"].map(lambda value: Path(value).name if value else "")
     for column in ["lon", "lat", "score", "trees", "trash", "building", "water"]:
         if column in frame.columns:
             frame[column] = pd.to_numeric(frame[column], errors="coerce")
     if "human_damage_perception" in frame.columns:
         frame[CANONICAL_SEVERITY_TARGET_DERIVED] = frame["human_damage_perception"]
-    if "degree" in frame.columns:
-        frame[DEPRECATED_DEGREE_COLUMN] = frame["degree"]
     return frame
 
 
@@ -227,7 +226,6 @@ def sample_spatial_features(
                 "lat": item["lat"],
                 CANONICAL_SEVERITY_TARGET_DERIVED: item.get(CANONICAL_SEVERITY_TARGET_DERIVED, ""),
                 "human_damage_perception": item.get("human_damage_perception", ""),
-                DEPRECATED_DEGREE_COLUMN: item.get(DEPRECATED_DEGREE_COLUMN, ""),
                 "score": item.get("score", ""),
                 "trees": item.get("trees", ""),
                 "trash": item.get("trash", ""),

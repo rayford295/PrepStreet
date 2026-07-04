@@ -20,9 +20,9 @@ def build_label_audit(
     locations_csv: str | Path = "data/reference/bi_temporal_hurricane/Location.csv",
     annotations_xlsx: str | Path | None = "data/reference/annotations/llm_human_damage_annotations.xlsx",
     output_dir: str | Path = "data/reference/label_audit",
-    metadata_out: str | Path | None = "metadata/label_conflict_audit.json",
+    metadata_out: str | Path | None = "metadata/label_audit_profile.json",
 ) -> dict:
-    """Write label distribution, cross-tab, and conflict reports."""
+    """Write canonical-label distribution and annotation consistency reports."""
 
     out_root = Path(output_dir)
     out_root.mkdir(parents=True, exist_ok=True)
@@ -30,41 +30,19 @@ def build_label_audit(
     locations = pd.read_csv(locations_csv, dtype=str, keep_default_na=False, encoding="utf-8-sig")
     locations = locations.copy()
     locations["sample_id"] = locations["root"].map(sample_id_from_root)
-    locations["degree_normalized"] = locations["degree"].map(normalize_label)
     locations["human_damage_perception_normalized"] = locations["human_damage_perception"].map(normalize_label)
 
-    locations["degree_vs_human_conflict"] = (
-        locations["degree_normalized"].ne("")
-        & locations["human_damage_perception_normalized"].ne("")
-        & locations["degree_normalized"].ne(locations["human_damage_perception_normalized"])
+    distribution_path = out_root / "human_damage_label_distribution.csv"
+    distribution_frame = pd.DataFrame(
+        [
+            {
+                "label": label,
+                "count": int(locations["human_damage_perception_normalized"].eq(label).sum()),
+            }
+            for label in LABEL_ORDER
+        ]
     )
-
-    conflict_columns = [
-        "sample_id",
-        "root",
-        "degree",
-        "degree_normalized",
-        "human_damage_perception",
-        "human_damage_perception_normalized",
-        "score",
-        "trees",
-        "trash",
-        "building",
-        "water",
-        "lon",
-        "lat",
-    ]
-    conflicts_path = out_root / "degree_human_label_conflicts.csv"
-    locations.loc[locations["degree_vs_human_conflict"], conflict_columns].to_csv(conflicts_path, index=False)
-
-    crosstab = pd.crosstab(
-        locations["degree_normalized"],
-        locations["human_damage_perception_normalized"],
-        dropna=False,
-    )
-    crosstab = crosstab.reindex(index=list(LABEL_ORDER), columns=list(LABEL_ORDER), fill_value=0)
-    crosstab_path = out_root / "degree_vs_human_crosstab.csv"
-    crosstab.to_csv(crosstab_path)
+    distribution_frame.to_csv(distribution_path, index=False)
 
     annotation_payload = audit_annotations(locations, annotations_xlsx, out_root) if annotations_xlsx else {}
 
@@ -72,20 +50,12 @@ def build_label_audit(
         "locations_csv": str(locations_csv),
         "annotations_xlsx": str(annotations_xlsx) if annotations_xlsx else "",
         "sample_count": int(len(locations)),
-        "degree_distribution": distribution(locations["degree_normalized"]),
         "human_damage_perception_distribution": distribution(locations["human_damage_perception_normalized"]),
-        "degree_human_conflict_count": int(locations["degree_vs_human_conflict"].sum()),
-        "degree_human_conflict_rate": round(float(locations["degree_vs_human_conflict"].mean()), 4),
         "canonical_severity_target": "human_damage_perception",
-        "deprecated_columns": ["degree"],
         "files": {
-            "conflicts": conflicts_path.as_posix(),
-            "crosstab": crosstab_path.as_posix(),
+            "label_distribution": distribution_path.as_posix(),
         },
-        "recommendation": (
-            "Use human_damage_perception as the canonical severity target. "
-            "Treat degree as an incorrect deprecated upstream label and do not use it for modeling metrics."
-        ),
+        "recommendation": "Use human_damage_perception as the canonical severity target.",
     }
     if annotation_payload:
         payload["annotation_workbook_audit"] = annotation_payload
@@ -95,7 +65,7 @@ def build_label_audit(
         path = Path(metadata_out)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    (out_root / "label_conflict_audit.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    (out_root / "label_audit_profile.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     return payload
 
 
@@ -123,7 +93,6 @@ def audit_annotations(locations: pd.DataFrame, annotations_xlsx: str | Path, out
             "root",
             "human_damage_perception",
             "human_damage_perception_normalized",
-            "degree",
             "score",
         ]
     ].merge(

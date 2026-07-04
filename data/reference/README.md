@@ -35,8 +35,9 @@ data/reference/
     spatial_splits.csv
     street_segment_risk.csv
   label_audit/
-    degree_human_label_conflicts.csv
-    degree_vs_human_crosstab.csv
+    annotation_workbook_join_audit.csv
+    human_damage_label_distribution.csv
+    label_audit_profile.json
   modeling_features/
     sample_hazard_features.csv
 ```
@@ -51,7 +52,7 @@ disaster-dataset-Yifan-all/Bi-temporal_hurricane
 
 `annotations/llm_human_damage_annotations.xlsx` contains 2,556 sample-level annotation rows. It preserves the LLM-generated summary/contrast text, the human damage perception label, and the human-written object/damage description text.
 
-Use `human_damage_perception` as the canonical severity target. The upstream `degree` field in `Location.csv` is known to be incorrect and should only be used for audit/provenance checks.
+Use `human_damage_perception` as the canonical severity target. The incorrect upstream severity field has been removed from the committed metadata and derived tables.
 
 ## Rebuilding NHC Data
 
@@ -107,7 +108,7 @@ prepstreet audit-labels `
   --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
   --annotations-xlsx data/reference/annotations/llm_human_damage_annotations.xlsx `
   --out data/reference/label_audit `
-  --metadata-out metadata/label_conflict_audit.json
+  --metadata-out metadata/label_audit_profile.json
 
 prepstreet build-hazard-features `
   --locations-csv data/reference/bi_temporal_hurricane/Location.csv `

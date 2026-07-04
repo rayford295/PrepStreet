@@ -115,12 +115,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     label_audit = subparsers.add_parser(
         "audit-labels",
-        help="Audit degree vs human_damage_perception and annotation workbook label consistency.",
+        help="Audit canonical human_damage_perception labels and annotation workbook consistency.",
     )
     label_audit.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
     label_audit.add_argument("--annotations-xlsx", default="data/reference/annotations/llm_human_damage_annotations.xlsx")
     label_audit.add_argument("--out", default="data/reference/label_audit")
-    label_audit.add_argument("--metadata-out", default="metadata/label_conflict_audit.json")
+    label_audit.add_argument("--metadata-out", default="metadata/label_audit_profile.json")
 
     hazard_features = subparsers.add_parser(
         "build-hazard-features",
@@ -273,7 +273,7 @@ def main(argv: list[str] | None = None) -> int:
             output_dir=args.out,
             metadata_out=args.metadata_out,
         )
-        print(f"Found {payload['degree_human_conflict_count']} degree/human label conflicts.")
+        print(f"Audited {payload['sample_count']} canonical human damage labels.")
         print(f"Wrote profile to {Path(args.metadata_out)}")
         return 0
 

@@ -1,7 +1,7 @@
 {
   "dataset": "prepstreet-bi-temporal-hurricane",
-  "data_root_observed": "disaster-dataset-Yifan-all/Bi-temporal_hurricane",
-  "generated_from": "manual initial inventory",
+  "data_root": "C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\Bi-temporal_hurricane",
+  "metadata_csv": "C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\Bi-temporal_hurricane\\Location.csv",
   "samples": {
     "total_pair_directories": 2556,
     "total_png_files": 5112,
@@ -25,59 +25,63 @@
     }
   },
   "metadata_distributions": {
-    "human_damage_perception": {
-      "mild": 657,
+    "target_human_damage_perception": {
       "Moderate": 1196,
-      "Severe": 703
+      "Severe": 703,
+      "mild": 657
     },
-    "degree": {
-      "mild": 80,
-      "Moderate": 647,
-      "Severe": 1829
+    "human_damage_perception": {
+      "Moderate": 1196,
+      "Severe": 703,
+      "mild": 657
     },
-    "year": {
+    "metadata_year": {
       "2024": 2556
+    },
+    "folder_label": {
+      "Moderate": 1196,
+      "Severe": 703,
+      "mild": 657
     }
   },
   "numeric_ranges": {
     "score": {
       "min": 0.0,
       "max": 95.0,
-      "mean": 74.4014
+      "mean": 74.40140845070422
     },
     "trees": {
       "min": 0.0,
       "max": 95.0,
-      "mean": 76.3106
+      "mean": 76.31064162754303
     },
     "trash": {
       "min": 0.0,
       "max": 100.0,
-      "mean": 70.5184
+      "mean": 70.51838810641628
     },
     "building": {
       "min": 0.0,
       "max": 100.0,
-      "mean": 64.7966
+      "mean": 64.79655712050078
     },
     "water": {
       "min": 0.0,
       "max": 100.0,
-      "mean": 62.4198
+      "mean": 62.4197965571205
     },
     "lon": {
       "min": -83.29552889,
       "max": -83.28146338,
-      "mean": -83.28811346
+      "mean": -83.2881134581338
     },
     "lat": {
       "min": 29.43700005,
       "max": 29.44565662,
-      "mean": 29.44075016
+      "mean": 29.440750162402185
     }
   },
-  "image_dimensions_sample_first_200": {
+  "image_dimensions_sample": {
     "1024x512": 200
   }
 }
-
