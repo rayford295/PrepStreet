@@ -1,0 +1,580 @@
+{
+  "storm_id": "AL142024",
+  "year": 2024,
+  "download_count": 71,
+  "official_sources": {
+    "nhc_best_track_gis": "https://www.nhc.noaa.gov/gis/archive_besttrack_results.php?id=al14&name=Hurricane+MILTON&year=2024",
+    "nhc_forecast_gis_archive": "https://www.nhc.noaa.gov/gis/archive_forecast_results.php?id=al14&year=2024",
+    "nhc_advisory_archive": "https://www.nhc.noaa.gov/archive/2024/MILTON.shtml"
+  },
+  "files": [
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100500",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100500_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100500_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100500_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100506",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100506_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100506_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100506_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100512",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100512_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100512_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100512_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100518",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100518_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100518_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100518_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100600",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100600_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100600_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100600_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100606",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100606_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100606_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100606_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100612",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100612_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100612_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100612_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100618",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100618_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100618_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100618_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100700",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100700_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100700_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100700_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100706",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100706_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100706_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100706_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100712",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100712_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100712_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100712_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100718",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100718_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100718_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100718_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100800",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100800_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100800_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100800_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100806",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100806_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100806_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100806_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100812",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100812_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100812_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100812_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100818",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100818_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100818_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100818_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100900",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100900_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100900_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100900_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100906",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100906_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100906_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100906_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100912",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100912_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100912_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100912_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024100918",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024100918_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024100918_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024100918_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024101000",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024101000_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024101000_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024101000_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024101006",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024101006_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024101006_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024101006_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024101012",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024101012_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024101012_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024101012_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "wind-speed-probabilities",
+      "advisory": "2024101018",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/2024101018_wsp_120hr5km.zip",
+      "zip_path": "downloads/wind-speed-probabilities/2024101018_wsp_120hr5km.zip",
+      "extract_dir": "shapefiles/wind-speed-probabilities/2024101018_wsp_120hr5km",
+      "file_count": 15
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv001_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv001.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv001.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv001_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv001.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv001.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv002_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv002.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv002.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv002_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv002.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv002.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv003_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv003.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv003.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv003_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv003.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv003.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv004_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv004.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv004.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv004_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv004.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv004.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv005_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv005.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv005.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv005_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv005.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv005.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv006_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv006.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv006.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv006_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv006.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv006.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv007_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv007.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv007.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv007_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv007.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv007.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv008_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv008.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv008.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv008_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv008.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv008.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv009_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv009.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv009.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv009_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv009.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv009.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv010_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv010.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv010.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv010_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv010.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv010.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv011_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv011.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv011.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv011_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv011.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv011.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv012_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv012.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv012.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv012_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv012.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv012.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv013_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv013.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv013.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv013_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv013.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv013.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv014_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv014.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv014.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv014_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv014.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv014.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv015_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv015.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv015.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv015_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv015.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv015.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv016_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv016.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv016.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv016_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv016.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv016.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv017_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv017.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv017.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv017_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv017.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv017.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv018_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv018.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv018.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv018_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv018.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv018.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv019_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv019.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv019.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv019_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv019.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv019.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv020_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv020.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv020.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv020_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv020.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv020.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv021_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv021.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv021.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv021_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv021.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv021.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv022_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv022.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv022.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv022_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv022.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv022.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv023_34kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_34kt_adv023.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_34kt_adv023.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "arrival-time",
+      "advisory": "adv023_50kt",
+      "url": "https://ftp.nhc.ncep.noaa.gov/toa/2024/AL142024_TOA_TOD_50kt_adv023.grib2",
+      "zip_path": "downloads/arrival-time/AL142024_TOA_TOD_50kt_adv023.grib2",
+      "extract_dir": "",
+      "file_count": 0
+    },
+    {
+      "product": "storm-surge-inundation",
+      "advisory": "latest",
+      "url": "https://www.nhc.noaa.gov/gis/inundation/forecasts/AL142024_inundation_latest.zip",
+      "zip_path": "downloads/storm-surge-inundation/AL142024_inundation_latest.zip",
+      "extract_dir": "",
+      "file_count": 0
+    }
+  ]
+}

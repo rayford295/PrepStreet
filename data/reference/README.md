@@ -16,6 +16,19 @@ data/reference/
       shapefiles/
       processed/
       download_manifest.json
+      extended/
+        downloads/
+        shapefiles/
+        processed/
+        extended_manifest.json
+  spatial_context/
+    osm_horseshoe_beach_buildings.geojson
+    osm_horseshoe_beach_roads.geojson
+    osm_horseshoe_beach_water.geojson
+    sample_spatial_features.csv
+    socioeconomic_context.csv
+    spatial_splits.csv
+    street_segment_risk.csv
 ```
 
 Raw street-view PNG files are intentionally not included. They remain in the local dataset root:
@@ -39,3 +52,54 @@ prepstreet nhc-prepare `
 
 After regeneration, copy the non-image outputs into `data/reference/nhc/AL142024/` if you want the repository copy refreshed.
 
+## Rebuilding Expanded Context
+
+Expanded NHC hazard layers:
+
+```powershell
+prepstreet nhc-extended-prepare `
+  --storm-id AL142024 `
+  --year 2024 `
+  --out data/reference/nhc/AL142024/extended `
+  --metadata-out metadata/nhc_al142024_extended_profile.json
+```
+
+Current expanded NHC inventory:
+
+| Item | Count |
+| --- | ---: |
+| WSP 5 km zip cycles | 24 |
+| WSP exported CSV/GeoJSON layers | 72 |
+| TOA/TOD GRIB2 files | 46 |
+| Storm-surge inundation zip files | 1 |
+| Parsed peak-surge rows | 274 |
+
+Spatial context and derived modeling tables:
+
+```powershell
+prepstreet build-spatial-context `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --out data/reference/spatial_context `
+  --metadata-out metadata/spatial_context_profile.json
+```
+
+Current spatial inventory:
+
+| Item | Count |
+| --- | ---: |
+| OSM buildings | 12 |
+| OSM road segments | 71 |
+| OSM water features | 74 |
+| Spatial split rows | 2,556 |
+| Street-segment risk rows | 45 |
+
+## Sources
+
+- NHC GIS products and archives: `https://www.nhc.noaa.gov/gis/`
+- NHC WSP archive: `https://www.nhc.noaa.gov/gis/archive_wsp.php?year=2024`
+- NHC TOA GRIB2 directory: `https://ftp.nhc.ncep.noaa.gov/toa/2024/`
+- NHC storm-surge inundation forecasts: `https://www.nhc.noaa.gov/gis/inundation/forecasts/`
+- NHC Milton advisories and graphics: `https://www.nhc.noaa.gov/archive/2024/MILTON.shtml`
+- OpenStreetMap/Overpass API: `https://overpass-api.de/api/interpreter`
+- Census geocoder: `https://geocoding.geo.census.gov/geocoder/`
+- Census Reporter ACS endpoint: `https://api.censusreporter.org/`

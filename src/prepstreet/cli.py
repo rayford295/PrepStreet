@@ -6,8 +6,18 @@ import argparse
 from pathlib import Path
 import sys
 
+from .context import build_spatial_context
 from .inventory import build_manifest, summarize_dataset, validate_dataset, write_csv, write_json
-from .nhc import SUPPORTED_PRODUCTS, export_nhc_shapefiles, fetch_nhc_products, prepare_nhc_products
+from .nhc import (
+    DEFAULT_WSP_CYCLE_END,
+    DEFAULT_WSP_CYCLE_START,
+    SUPPORTED_INUNDATION_MODES,
+    SUPPORTED_PRODUCTS,
+    export_nhc_shapefiles,
+    fetch_extended_nhc_products,
+    fetch_nhc_products,
+    prepare_nhc_products,
+)
 from .visualize import create_sample_grid
 
 
@@ -63,6 +73,29 @@ def build_parser() -> argparse.ArgumentParser:
     nhc_prepare.add_argument("--processed-dir", default="data/processed/nhc/AL142024")
     nhc_prepare.add_argument("--products", nargs="+", choices=SUPPORTED_PRODUCTS, default=list(SUPPORTED_PRODUCTS))
     nhc_prepare.add_argument("--metadata-out", default="metadata/nhc_al142024_profile.json")
+
+    nhc_extended = subparsers.add_parser(
+        "nhc-extended-prepare",
+        help="Download extended NHC WSP, arrival-time, inundation, and peak-surge products.",
+    )
+    nhc_extended.add_argument("--storm-id", default="AL142024", help="NHC storm id, for example AL142024 for Milton.")
+    nhc_extended.add_argument("--year", default=2024, type=int)
+    nhc_extended.add_argument("--out", default="data/reference/nhc/AL142024/extended")
+    nhc_extended.add_argument("--processed-dir", default=None)
+    nhc_extended.add_argument("--cycle-start", default=DEFAULT_WSP_CYCLE_START)
+    nhc_extended.add_argument("--cycle-end", default=DEFAULT_WSP_CYCLE_END)
+    nhc_extended.add_argument("--inundation-mode", choices=SUPPORTED_INUNDATION_MODES, default="latest")
+    nhc_extended.add_argument("--metadata-out", default="metadata/nhc_al142024_extended_profile.json")
+
+    spatial = subparsers.add_parser(
+        "build-spatial-context",
+        help="Fetch OSM/Census context and generate spatial split and street-risk tables.",
+    )
+    spatial.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    spatial.add_argument("--out", default="data/reference/spatial_context")
+    spatial.add_argument("--buffer-degrees", default=0.01, type=float)
+    spatial.add_argument("--building-radius-m", default=50.0, type=float)
+    spatial.add_argument("--metadata-out", default="metadata/spatial_context_profile.json")
 
     return parser
 
@@ -146,6 +179,33 @@ def main(argv: list[str] | None = None) -> int:
             metadata_out=args.metadata_out,
         )
         print(f"Prepared {payload['layers']} NHC GIS layers from {payload['download_count']} downloads.")
+        print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
+    if args.command == "nhc-extended-prepare":
+        payload = fetch_extended_nhc_products(
+            storm_id=args.storm_id,
+            year=args.year,
+            output_dir=args.out,
+            processed_dir=args.processed_dir,
+            cycle_start=args.cycle_start,
+            cycle_end=args.cycle_end,
+            inundation_mode=args.inundation_mode,
+            metadata_out=args.metadata_out,
+        )
+        print(f"Prepared {payload['download_count']} extended NHC files.")
+        print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
+    if args.command == "build-spatial-context":
+        payload = build_spatial_context(
+            locations_csv=args.locations_csv,
+            output_dir=args.out,
+            buffer_degrees=args.buffer_degrees,
+            building_radius_m=args.building_radius_m,
+            metadata_out=args.metadata_out,
+        )
+        print(f"Built spatial context for {payload['sample_count']} samples.")
         print(f"Wrote profile to {Path(args.metadata_out)}")
         return 0
 

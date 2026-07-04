@@ -16,8 +16,8 @@ Training can use paired historical samples:
 Preparedness inference should use only pre-disaster and pre-event information:
 
 - pre-disaster street-view image
-- forecast track, wind radii, arrival time, surge or flood-relevant features
-- auxiliary pre-event spatial features
+- forecast track, wind radii, wind-speed probabilities, arrival time, surge or flood-relevant features
+- auxiliary pre-event spatial features such as roads, buildings, water proximity, and tract-level socioeconomic context
 
 ## Baselines
 
@@ -41,10 +41,10 @@ The generation module should be evaluated beyond visual realism. Recommended met
 ## Near-Term Implementation Steps
 
 1. Build a clean manifest with paths, labels, semantic scores, coordinates, and text fields.
-2. Add train/validation/test split generation with spatial grouping to avoid leakage.
-3. Implement image-only severity baselines.
-4. Add hazard and spatial feature ingestion.
-5. Add semantic prediction heads.
-6. Add street-segment aggregation for risk maps.
-7. Add generation experiments once supervised predictors and evaluation scripts are stable.
-
+2. Add train/validation/test split generation with spatial grouping to avoid leakage. Done in `data/reference/spatial_context/spatial_splits.csv`.
+3. Add hazard and spatial feature ingestion. Data is staged under `data/reference/nhc/AL142024/` and `data/reference/spatial_context/`.
+4. Add street-segment aggregation for risk maps. Initial table is `data/reference/spatial_context/street_segment_risk.csv`.
+5. Implement image-only severity baselines.
+6. Add multimodal hazard/spatial severity baselines.
+7. Add semantic prediction heads.
+8. Add generation experiments once supervised predictors and evaluation scripts are stable.

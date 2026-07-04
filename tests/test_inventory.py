@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from prepstreet.inventory import build_manifest, validate_dataset
-from prepstreet.nhc import best_track_url, forecast_archive_url
+from prepstreet.nhc import best_track_url, forecast_archive_url, storm_short_id, wsp_archive_url
 
 
 HEADER = (
@@ -52,3 +52,5 @@ def test_validate_flags_missing_post_image(tmp_path: Path) -> None:
 def test_nhc_urls_are_built_for_milton() -> None:
     assert best_track_url("AL142024").endswith("/gis/best_track/al142024_best_track.zip")
     assert forecast_archive_url("AL142024", 2024).endswith("id=al14&year=2024")
+    assert wsp_archive_url(2024).endswith("archive_wsp.php?year=2024")
+    assert storm_short_id("AL142024") == "AL1424"

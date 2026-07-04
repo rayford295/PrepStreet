@@ -1,0 +1,229 @@
+{
+  "result": {
+    "geographies": {
+      "States": [
+        {
+          "STATENS": "00294478",
+          "GEOID": "12",
+          "CENTLAT": "+28.4062029",
+          "AREAWATER": "45960299374",
+          "STATE": "12",
+          "BASENAME": "Florida",
+          "STUSAB": "FL",
+          "OID": "2749046365780",
+          "LSADC": "00",
+          "FUNCSTAT": "A",
+          "INTPTLAT": "+28.3942569",
+          "DIVISION": "5",
+          "NAME": "Florida",
+          "REGION": "3",
+          "OBJECTID": 51,
+          "CENTLON": "-082.5022125",
+          "AREALAND": "138973996104",
+          "INTPTLON": "-082.5173706",
+          "MTFCC": "G4000"
+        }
+      ],
+      "County Subdivisions": [
+        {
+          "COUSUB": "90702",
+          "GEOID": "1202990702",
+          "CENTLAT": "+29.4831726",
+          "AREAWATER": "864860882",
+          "STATE": "12",
+          "BASENAME": "Cross City South",
+          "OID": "2769050492712",
+          "LSADC": "22",
+          "FUNCSTAT": "S",
+          "INTPTLAT": "+29.4831507",
+          "NAME": "Cross City South CCD",
+          "OBJECTID": 198,
+          "CENTLON": "-083.2741110",
+          "COUSUBCC": "Z5",
+          "AREALAND": "1073644758",
+          "INTPTLON": "-083.2743947",
+          "MTFCC": "G4040",
+          "COUSUBNS": "01935735",
+          "COUNTY": "029"
+        }
+      ],
+      "Incorporated Places": [
+        {
+          "DISP_CLR": 5,
+          "NECTAPCI": "N",
+          "GEOID": "1232650",
+          "CENTLAT": "+29.4491845",
+          "AREAWATER": "124828",
+          "BASENAME": "Horseshoe Beach",
+          "STATE": "12",
+          "OID": "2789050492714",
+          "LSADC": "43",
+          "PLACE": "32650",
+          "FUNCSTAT": "A",
+          "INTPTLAT": "+29.4421588",
+          "NAME": "Horseshoe Beach town",
+          "OBJECTID": 5423,
+          "PLACECC": "C1",
+          "CENTLON": "-083.2823896",
+          "CBSAPCI": "N",
+          "AREALAND": "1247441",
+          "INTPTLON": "-083.2888765",
+          "PLACENS": "02405866",
+          "MTFCC": "G4110"
+        }
+      ],
+      "Counties": [
+        {
+          "GEOID": "12029",
+          "CENTLAT": "+29.5516536",
+          "AREAWATER": "876346181",
+          "STATE": "12",
+          "BASENAME": "Dixie",
+          "OID": "2759050492710",
+          "LSADC": "06",
+          "FUNCSTAT": "A",
+          "INTPTLAT": "+29.5526748",
+          "NAME": "Dixie County",
+          "OBJECTID": 194,
+          "CENTLON": "-083.2286395",
+          "COUNTYCC": "H1",
+          "COUNTYNS": "00295725",
+          "AREALAND": "1826030977",
+          "INTPTLON": "-083.2362319",
+          "MTFCC": "G4020",
+          "COUNTY": "029"
+        }
+      ],
+      "2024 State Legislative Districts - Upper": [
+        {
+          "GEOID": "12003",
+          "CENTLAT": "+30.0878392",
+          "AREAWATER": "6202639150",
+          "STATE": "12",
+          "BASENAME": "3",
+          "OID": "2129035963375579",
+          "SLDU": "003",
+          "LSADC": "LU",
+          "FUNCSTAT": "N",
+          "INTPTLAT": "+30.0876510",
+          "NAME": "State Senate District 3",
+          "OBJECTID": 113,
+          "CENTLON": "-084.0224008",
+          "LSY": "2024",
+          "AREALAND": "22052352883",
+          "INTPTLON": "-084.0022098",
+          "MTFCC": "G5210",
+          "LDTYP": "O"
+        }
+      ],
+      "2024 State Legislative Districts - Lower": [
+        {
+          "GEOID": "12007",
+          "CENTLAT": "+29.9877800",
+          "SLDL": "007",
+          "AREAWATER": "6013603469",
+          "STATE": "12",
+          "BASENAME": "7",
+          "OID": "2139035963375782",
+          "LSADC": "LL",
+          "FUNCSTAT": "N",
+          "INTPTLAT": "+30.0876510",
+          "NAME": "State House District 7",
+          "OBJECTID": 3171,
+          "CENTLON": "-084.0293682",
+          "LSY": "2024",
+          "AREALAND": "16839544196",
+          "INTPTLON": "-084.0022098",
+          "MTFCC": "G5220",
+          "LDTYP": "O"
+        }
+      ],
+      "2020 Census Blocks": [
+        {
+          "SUFFIX": "",
+          "GEOID": "120299702021263",
+          "CENTLAT": "+29.4421588",
+          "BLOCK": "1263",
+          "AREAWATER": "0",
+          "STATE": "12",
+          "BASENAME": "1263",
+          "OID": "210701000009225",
+          "LSADC": "BK",
+          "FUNCSTAT": "S",
+          "INTPTLAT": "+29.4421588",
+          "NAME": "Block 1263",
+          "OBJECTID": 2164592,
+          "TRACT": "970202",
+          "CENTLON": "-083.2888765",
+          "BLKGRP": "1",
+          "AREALAND": "118704",
+          "INTPTLON": "-083.2888765",
+          "MTFCC": "G5040",
+          "LWBLKTYP": "L",
+          "UR": "R",
+          "COUNTY": "029"
+        }
+      ],
+      "Census Tracts": [
+        {
+          "GEOID": "12029970202",
+          "CENTLAT": "+29.5873824",
+          "AREAWATER": "38310750",
+          "STATE": "12",
+          "BASENAME": "9702.02",
+          "OID": "2079015491498350",
+          "LSADC": "CT",
+          "FUNCSTAT": "S",
+          "INTPTLAT": "+29.5815245",
+          "NAME": "Census Tract 9702.02",
+          "OBJECTID": 41252,
+          "TRACT": "970202",
+          "CENTLON": "-083.2579847",
+          "AREALAND": "575759841",
+          "INTPTLON": "-083.2623097",
+          "MTFCC": "G5020",
+          "COUNTY": "029"
+        }
+      ],
+      "119th Congressional Districts": [
+        {
+          "GEOID": "1203",
+          "CENTLAT": "+29.7796395",
+          "CDSESSN": "119",
+          "AREAWATER": "2456691399",
+          "BASENAME": "3",
+          "STATE": "12",
+          "OID": "2119035951820689",
+          "LSADC": "C2",
+          "FUNCSTAT": "N",
+          "INTPTLAT": "+29.7784789",
+          "NAME": "Congressional District 3",
+          "OBJECTID": 390,
+          "CENTLON": "-082.7262560",
+          "CD119": "03",
+          "AREALAND": "18964632666",
+          "INTPTLON": "-082.7282983",
+          "MTFCC": "G5200"
+        }
+      ]
+    },
+    "input": {
+      "vintage": {
+        "isDefault": true,
+        "id": "4",
+        "vintageName": "Current_Current",
+        "vintageDescription": "Current Vintage - Current Benchmark"
+      },
+      "location": {
+        "x": -83.2881134581338,
+        "y": 29.440750162402185
+      },
+      "benchmark": {
+        "isDefault": true,
+        "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+        "id": "4",
+        "benchmarkName": "Public_AR_Current"
+      }
+    }
+  }
+}

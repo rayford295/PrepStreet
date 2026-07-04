@@ -121,6 +121,11 @@ data/reference/nhc/AL142024/
   shapefiles/
   processed/
   download_manifest.json
+  extended/
+    downloads/
+    shapefiles/
+    processed/
+    extended_manifest.json
 ```
 
 Current processed inventory:
@@ -139,6 +144,15 @@ Included NHC products:
 | `forecast-5day` | Advisory-level 5-day forecast points, forecast line, and uncertainty cone polygon |
 | `forecast-radii` | Advisory-level initial and forecast wind-radii polygons |
 
+Expanded NHC products now included:
+
+| Product | Current repository copy |
+| --- | --- |
+| Wind speed probabilities | 24 WSP 5 km shapefile zip cycles from `2024100500` through `2024101018`, exported to 72 CSV/GeoJSON layers for 34/50/64 kt probabilities |
+| Tropical-storm-force wind arrival time | 46 NHC TOA/TOD GRIB2 files for AL142024 34 kt and 50 kt advisories |
+| Storm surge inundation | NHC `AL142024_inundation_latest.zip` GeoTIFF package plus source manifest |
+| Peak surge ranges | 274 parsed rows from NHC public advisories, with coastal segment and low/high feet |
+
 Useful exported layers include:
 
 | Layer pattern | Use |
@@ -149,6 +163,48 @@ Useful exported layers include:
 | `forecast-radii_*_forecastradii.csv` | Wind-radii attributes such as `RADII`, `TAU`, `NE`, `NW`, `SE`, and `SW` |
 
 Official sources are listed in `metadata/nhc_al142024_profile.json`.
+
+Expanded product sources and counts are listed in `metadata/nhc_al142024_extended_profile.json`.
+
+## Spatial Context and Derived Tables
+
+The repository includes auxiliary non-image spatial context for the Horseshoe Beach study area:
+
+```text
+data/reference/spatial_context/
+  osm_horseshoe_beach_buildings.geojson
+  osm_horseshoe_beach_roads.geojson
+  osm_horseshoe_beach_water.geojson
+  overpass_horseshoe_beach.json
+  sample_spatial_features.csv
+  socioeconomic_context.csv
+  spatial_splits.csv
+  street_segment_risk.csv
+  spatial_context_profile.json
+```
+
+Current spatial-context inventory:
+
+| Item | Count |
+| --- | ---: |
+| OSM building features | 12 |
+| OSM road / street segment features | 71 |
+| OSM water / wetland / waterway features | 74 |
+| Sample-level spatial feature rows | 2,556 |
+| Street-segment risk rows | 45 |
+| Spatial split rows | 2,556 |
+
+Current spatial split distribution:
+
+| Split | Rows |
+| --- | ---: |
+| `train` | 1,789 |
+| `val` | 383 |
+| `test` | 384 |
+
+The split is generated at the nearest-street-segment group level to reduce spatial leakage. `street_segment_risk.csv` aggregates observed labels and semantic scores by nearest OSM street segment for risk-map and inspection-priority experiments.
+
+The tract-level socioeconomic context currently maps the study area to Census Tract `12029970202` in Dixie County, Florida and includes population, median household income, poverty, housing tenure, and no-vehicle household fields from the Census Reporter ACS endpoint.
 
 ## Responsible Use
 

@@ -1,0 +1,37 @@
+{
+  "locations_csv": "data/reference/bi_temporal_hurricane/Location.csv",
+  "output_dir": "data\\reference\\spatial_context",
+  "bbox": {
+    "south": 29.42700005,
+    "west": -83.30552889,
+    "north": 29.455656620000003,
+    "east": -83.27146338
+  },
+  "sample_count": 2556,
+  "building_count": 12,
+  "road_segment_count": 71,
+  "water_feature_count": 74,
+  "split_counts": {
+    "train": 1789,
+    "test": 384,
+    "val": 383
+  },
+  "street_segment_risk_rows": 45,
+  "census_geoid": "12029970202",
+  "sources": {
+    "openstreetmap_overpass": "https://overpass-api.de/api/interpreter",
+    "census_geocoder": "https://geocoding.geo.census.gov/geocoder/geographies/coordinates",
+    "census_reporter_acs": "https://api.censusreporter.org/1.0/data/show/latest"
+  },
+  "files": {
+    "overpass_raw": "data/reference/spatial_context/overpass_horseshoe_beach.json",
+    "buildings_geojson": "data/reference/spatial_context/osm_horseshoe_beach_buildings.geojson",
+    "roads_geojson": "data/reference/spatial_context/osm_horseshoe_beach_roads.geojson",
+    "water_geojson": "data/reference/spatial_context/osm_horseshoe_beach_water.geojson",
+    "sample_spatial_features": "data/reference/spatial_context/sample_spatial_features.csv",
+    "spatial_splits": "data/reference/spatial_context/spatial_splits.csv",
+    "street_segment_risk": "data/reference/spatial_context/street_segment_risk.csv",
+    "census_geography": "data/reference/spatial_context/census_geography.json",
+    "socioeconomic_context": "data/reference/spatial_context/socioeconomic_context.csv"
+  }
+}

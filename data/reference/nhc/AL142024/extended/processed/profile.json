@@ -1,0 +1,10 @@
+{
+  "input_dir": "data\\reference\\nhc\\AL142024\\extended",
+  "output_dir": "data\\reference\\nhc\\AL142024\\extended\\processed",
+  "layers": 72,
+  "records": 792,
+  "manifest": "data\\reference\\nhc\\AL142024\\extended\\processed\\manifest.csv",
+  "shape_type_counts": {
+    "POLYGON": 72
+  }
+}

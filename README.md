@@ -25,7 +25,7 @@ Observed local inventory:
 
 The raw imagery is not committed to git. Keep it outside the repository, or place/symlink it under `data/raw/` locally. Use the CLI to generate reproducible manifests and validation reports.
 
-Non-image reference data is committed under [data/reference](data/reference/README.md), including `Location.csv`, the Horseshoe Beach boundary shapefile, and NHC Milton forecast/track products.
+Non-image reference data is committed under [data/reference](data/reference/README.md), including `Location.csv`, the Horseshoe Beach boundary shapefile, NHC Milton hazard products, OSM spatial context, Census/ACS tract context, spatial train/val/test splits, and street-segment risk aggregates.
 
 ## Hurricane Forecast Data
 
@@ -41,6 +41,23 @@ prepstreet nhc-prepare `
 ```
 
 This downloads official NHC best-track, 5-day forecast track/cone, and forecast wind-radii zip files, then exports shapefile layers to CSV and GeoJSON. A committed copy of the non-image NHC data is kept under `data/reference/nhc/AL142024`; local rebuild outputs under `data/external` and `data/processed` remain ignored.
+
+The expanded modeling context is also reproducible:
+
+```powershell
+prepstreet nhc-extended-prepare `
+  --storm-id AL142024 `
+  --year 2024 `
+  --out data/reference/nhc/AL142024/extended `
+  --metadata-out metadata/nhc_al142024_extended_profile.json
+
+prepstreet build-spatial-context `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --out data/reference/spatial_context `
+  --metadata-out metadata/spatial_context_profile.json
+```
+
+This adds NHC wind-speed probabilities, tropical-storm-force wind arrival GRIB2 files, storm-surge inundation GeoTIFF zip metadata, parsed peak-surge forecast ranges, OSM buildings/roads/water, Census/ACS tract context, spatial splits, and street-segment risk tables.
 
 ## Quick Start
 
@@ -90,6 +107,7 @@ prepstreet sample-grid `
 PrepStreet/
   configs/                 # Dataset configuration templates
   data/                    # Local-only data landing area, ignored by git
+  data/reference/          # Tracked non-image reference and derived context data
   docs/                    # Project management and modeling notes
   metadata/                # Small tracked profiles; generated manifests ignored
   scripts/                 # Thin command wrappers
