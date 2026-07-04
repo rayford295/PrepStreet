@@ -13,6 +13,7 @@ from .hazard_features import build_hazard_features
 from .inventory import build_manifest, summarize_dataset, validate_dataset, write_csv, write_json
 from .label_audit import build_label_audit
 from .experiments import run_baseline_experiments
+from .classifier_probe import run_classifier_probe
 from .experiments_v2 import run_v2_experiments
 from .generation import evaluate_generation, generate_scenarios, train_generation_model
 from .retrieval_baseline import run_retrieval_baseline
@@ -230,6 +231,18 @@ def build_parser() -> argparse.ArgumentParser:
     gen_eval.add_argument("--splits-csv", default="data/reference/spatial_context/spatial_splits.csv")
     gen_eval.add_argument("--out", default="outputs/generation/ip2p_milton/eval_test")
     gen_eval.add_argument("--split", default="test")
+
+    cnn_probe = subparsers.add_parser(
+        "run-cnn-probe",
+        help="Fine-tune ResNet-50 on real post-disaster imagery, test on real vs generated test images.",
+    )
+    cnn_probe.add_argument("--data-root", required=True)
+    cnn_probe.add_argument("--generated-dir", default="outputs/generation/ip2p_milton/generated_test")
+    cnn_probe.add_argument("--manifest-csv", default="metadata/manifest.csv")
+    cnn_probe.add_argument("--splits-csv", default="data/reference/spatial_context/spatial_splits.csv")
+    cnn_probe.add_argument("--out", default="outputs/generation/ip2p_milton/cnn_probe")
+    cnn_probe.add_argument("--epochs", default=8, type=int)
+    cnn_probe.add_argument("--batch-size", default=16, type=int)
 
     return parser
 
@@ -476,6 +489,19 @@ def main(argv: list[str] | None = None) -> int:
             split=args.split,
         )
         print(json.dumps(results, indent=2))
+        return 0
+
+    if args.command == "run-cnn-probe":
+        results = run_classifier_probe(
+            data_root=args.data_root,
+            generated_dir=args.generated_dir,
+            manifest_csv=args.manifest_csv,
+            splits_csv=args.splits_csv,
+            output_dir=args.out,
+            epochs=args.epochs,
+            batch_size=args.batch_size,
+        )
+        print(json.dumps({k: v for k, v in results.items() if not isinstance(v, dict)}, indent=2))
         return 0
 
     parser.print_help()

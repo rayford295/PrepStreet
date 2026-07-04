@@ -160,6 +160,35 @@ Reading:
   semantic-conditioning channel), closing the calibration gap while keeping
   place fidelity.
 
+## CNN Probe: ResNet-50 Trained on Real Post-Disaster Imagery (CAS-style)
+
+ResNet-50 fine-tuned end-to-end on the 1,789 real post-disaster train-split
+images (class-weighted CE, val-selected epoch, val macro-F1 0.734), then frozen
+and applied to four image sets for the same 384 test samples and labels:
+
+| Test images | Accuracy | Balanced acc | Macro-F1 | Per-class F1 (mild/Mod/Sev) |
+| --- | ---: | ---: | ---: | --- |
+| Real post-disaster (reference) | 0.6797 | 0.6816 | **0.6586** | 0.47 / 0.68 / 0.83 |
+| Retrieval neighbor post | 0.5625 | 0.5322 | 0.5268 | 0.35 / 0.61 / 0.62 |
+| **Generated scenarios** | 0.3229 | 0.3892 | **0.2894** | 0.31 / 0.40 / 0.16 |
+| Copied pre-image (sanity floor) | 0.1693 | 0.3333 | 0.0965 | predicts all mild |
+
+Diagnostics:
+
+- The probe itself is sound: copied pre-images are classified `mild` almost
+  unanimously (365/384), exactly what an undamaged scene should elicit.
+- **The generator systematically under-expresses damage.** The generated-image
+  confusion matrix shifts mass toward `mild`: 139/207 Moderate and 64/112 Severe
+  samples are read as mild, and Severe F1 collapses to 0.16. This is a
+  directional bias, not noise - with a constant scenario prompt the model
+  regresses toward the mildest plausible rendering of each scene.
+- Agreement between two independent probes (frozen DINOv2-linear: 0.31; fine-tuned
+  ResNet-50: 0.29) makes the finding robust to probe choice.
+- Together with the perceptual result (generated images are the closest to real
+  post scenes on LPIPS/SSIM), the evidence localizes the failure mode precisely:
+  scene realism is achieved, **severity dosage is not** - the strongest possible
+  motivation for severity-conditioned (predict-then-generate) training.
+
 ## Status
 
 All planned discriminative, retrieval, and generation experiments for the
