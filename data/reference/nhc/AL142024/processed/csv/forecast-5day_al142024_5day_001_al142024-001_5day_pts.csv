@@ -1,0 +1,10 @@
+ADVDATE,ADVISNUM,BASIN,DATELBL,DVLBL,FCSTPRD,FLDATELBL,GUST,LAT,LON,MAXWIND,MSLP,SSNUM,STORMNAME,STORMNUM,STORMSRC,STORMTYPE,TAU,TCDIR,TCDVLP,TCSPD,TIMEZONE,VALIDTIME,bbox,feature_id,geometry_type,lat,lon,num_points
+1000 AM CDT Sat Oct 05 2024,1,AL,10:00 AM Sat,D,120,2024-10-05 7:00 AM Sat CDT,40,22,-95,30,1007,0,Tropical Depression Fourteen,14,Tropical Cyclone,TD,0,25,Tropical Depression,3,CDT,05/1200,[],0,POINT,22.1,-95.1,1
+1000 AM CDT Sat Oct 05 2024,1,AL,7:00 PM Sat,S,120,2024-10-05 7:00 PM Sat CDT,45,22,-94,35,9999,0,Tropical Depression Fourteen,14,Tropical Cyclone,TS,12,9999,Tropical Storm,9999,CDT,06/0000,[],1,POINT,22.5,-94.9,1
+1000 AM CDT Sat Oct 05 2024,1,AL,7:00 AM Sun,S,120,2024-10-06 7:00 AM Sun CDT,55,22,-94,45,9999,0,Tropical Depression Fourteen,14,Tropical Cyclone,TS,24,9999,Tropical Storm,9999,CDT,06/1200,[],2,POINT,22.9,-94.2,1
+1000 AM CDT Sat Oct 05 2024,1,AL,7:00 PM Sun,S,120,2024-10-06 7:00 PM Sun CDT,65,22,-93,55,9999,0,Tropical Depression Fourteen,14,Tropical Cyclone,TS,36,9999,Tropical Storm,9999,CDT,07/0000,[],3,POINT,22.8,-93.0,1
+1000 AM CDT Sat Oct 05 2024,1,AL,7:00 AM Mon,H,120,2024-10-07 7:00 AM Mon CDT,85,22,-91,70,9999,1,Tropical Depression Fourteen,14,Tropical Cyclone,HU,48,9999,Hurricane,9999,CDT,07/1200,[],4,POINT,22.9,-91.6,1
+1000 AM CDT Sat Oct 05 2024,1,AL,7:00 PM Mon,H,120,2024-10-07 7:00 PM Mon CDT,105,23,-89,85,9999,2,Tropical Depression Fourteen,14,Tropical Cyclone,HU,60,9999,Hurricane,9999,CDT,08/0000,[],5,POINT,23.4,-89.8,1
+1000 AM CDT Sat Oct 05 2024,1,AL,7:00 AM Tue,H,120,2024-10-08 7:00 AM Tue CDT,115,24,-87,95,9999,2,Tropical Depression Fourteen,14,Tropical Cyclone,HU,72,9999,Hurricane,9999,CDT,08/1200,[],6,POINT,24.3,-87.6,1
+1000 AM CDT Sat Oct 05 2024,1,AL,7:00 AM Wed,H,120,2024-10-09 7:00 AM Wed CDT,115,27,-83,95,9999,2,Tropical Depression Fourteen,14,Tropical Cyclone,HU,96,9999,Hurricane,9999,CDT,09/1200,[],7,POINT,27.0,-83.4,1
+1000 AM CDT Sat Oct 05 2024,1,AL,7:00 AM Thu,H,120,2024-10-10 7:00 AM Thu CDT,80,29,-78,65,9999,1,Tropical Depression Fourteen,14,Tropical Cyclone,HU,120,9999,Hurricane,9999,CDT,10/1200,[],8,POINT,29.9,-78.3,1

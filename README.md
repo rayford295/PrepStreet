@@ -25,6 +25,8 @@ Observed local inventory:
 
 The raw imagery is not committed to git. Keep it outside the repository, or place/symlink it under `data/raw/` locally. Use the CLI to generate reproducible manifests and validation reports.
 
+Non-image reference data is committed under [data/reference](data/reference/README.md), including `Location.csv`, the Horseshoe Beach boundary shapefile, and NHC Milton forecast/track products.
+
 ## Hurricane Forecast Data
 
 NHC Milton 2024 GIS products are managed separately from the image dataset:
@@ -38,7 +40,7 @@ prepstreet nhc-prepare `
   --metadata-out metadata/nhc_al142024_profile.json
 ```
 
-This downloads official NHC best-track, 5-day forecast track/cone, and forecast wind-radii zip files, then exports shapefile layers to CSV and GeoJSON. Raw and processed GIS files are ignored by git; the small profile in `metadata/` records sources and counts.
+This downloads official NHC best-track, 5-day forecast track/cone, and forecast wind-radii zip files, then exports shapefile layers to CSV and GeoJSON. A committed copy of the non-image NHC data is kept under `data/reference/nhc/AL142024`; local rebuild outputs under `data/external` and `data/processed` remain ignored.
 
 ## Quick Start
 

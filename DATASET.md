@@ -32,6 +32,15 @@ Bi-temporal_hurricane/
   Location.csv
 ```
 
+Committed non-image copy:
+
+```text
+data/reference/bi_temporal_hurricane/
+  Location.csv
+  boundary/
+    Horseshoe_Beach_City_Boundary.*
+```
+
 ## Inventory
 
 | Split folder | Samples | PNG files | Folder-level label from `human_damage_perception` |
@@ -102,6 +111,16 @@ Local generated paths:
 data/external/nhc/AL142024/   # downloaded raw NHC zip files and extracted shapefiles
 data/processed/nhc/AL142024/  # CSV and GeoJSON exports
 metadata/nhc_al142024_profile.json
+```
+
+Committed non-image copy:
+
+```text
+data/reference/nhc/AL142024/
+  downloads/
+  shapefiles/
+  processed/
+  download_manifest.json
 ```
 
 Current processed inventory:

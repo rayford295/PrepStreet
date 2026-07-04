@@ -1,0 +1,676 @@
+{
+  "storm_id": "AL142024",
+  "year": 2024,
+  "download_count": 83,
+  "official_sources": {
+    "nhc_best_track_gis": "https://www.nhc.noaa.gov/gis/archive_besttrack_results.php?id=al14&name=Hurricane+MILTON&year=2024",
+    "nhc_forecast_gis_archive": "https://www.nhc.noaa.gov/gis/archive_forecast_results.php?id=al14&year=2024",
+    "nhc_advisory_archive": "https://www.nhc.noaa.gov/archive/2024/MILTON.shtml"
+  },
+  "files": [
+    {
+      "product": "best-track",
+      "advisory": "best",
+      "url": "https://www.nhc.noaa.gov/gis/best_track/al142024_best_track.zip",
+      "zip_path": "downloads/best-track/al142024_best_track.zip",
+      "extract_dir": "shapefiles/best-track/al142024_best_track",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "001",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_001.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_001.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_001",
+      "file_count": 15
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "002",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_002.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_002.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_002",
+      "file_count": 15
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "003",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_003.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_003.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_003",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "003A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_003A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_003A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_003A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "004",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_004.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_004.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_004",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "004A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_004A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_004A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_004A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "005",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_005.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_005.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_005",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "005A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_005A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_005A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_005A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "006",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_006.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_006.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_006",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "006A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_006A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_006A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_006A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "007",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_007.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_007.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_007",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "007A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_007A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_007A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_007A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "008",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_008.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_008.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_008",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "009",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_009.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_009.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_009",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "010",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_010.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_010.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_010",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "010A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_010A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_010A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_010A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "011",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_011.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_011.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_011",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "011A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_011A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_011A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_011A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "012",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_012.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_012.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_012",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "012A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_012A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_012A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_012A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "013",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_013.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_013.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_013",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "013A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_013A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_013A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_013A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "014",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_014.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_014.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_014",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "014A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_014A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_014A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_014A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "015",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_015.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_015.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_015",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "015A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_015A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_015A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_015A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "016",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_016.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_016.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_016",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "016A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_016A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_016A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_016A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "017",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_017.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_017.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_017",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "017A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_017A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_017A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_017A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "018",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_018.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_018.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_018",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "018A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_018A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_018A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_018A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "019",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_019.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_019.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_019",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "019A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_019A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_019A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_019A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "020",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_020.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_020.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_020",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "020A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_020A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_020A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_020A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "021",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_021.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_021.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_021",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "021A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_021A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_021A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_021A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "022",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_022.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_022.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_022",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "022A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_022A.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_022A.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_022A",
+      "file_count": 20
+    },
+    {
+      "product": "forecast-5day",
+      "advisory": "023",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_5day_023.zip",
+      "zip_path": "downloads/forecast-5day/al142024_5day_023.zip",
+      "extract_dir": "shapefiles/forecast-5day/al142024_5day_023",
+      "file_count": 15
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "001",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_001.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_001.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_001",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "002",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_002.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_002.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_002",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "003",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_003.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_003.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_003",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "003A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_003A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_003A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_003A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "004",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_004.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_004.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_004",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "004A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_004A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_004A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_004A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "005",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_005.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_005.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_005",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "005A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_005A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_005A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_005A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "006",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_006.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_006.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_006",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "006A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_006A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_006A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_006A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "007",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_007.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_007.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_007",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "007A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_007A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_007A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_007A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "008",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_008.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_008.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_008",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "009",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_009.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_009.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_009",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "010",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_010.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_010.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_010",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "010A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_010A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_010A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_010A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "011",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_011.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_011.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_011",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "011A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_011A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_011A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_011A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "012",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_012.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_012.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_012",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "012A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_012A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_012A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_012A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "013",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_013.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_013.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_013",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "013A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_013A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_013A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_013A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "014",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_014.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_014.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_014",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "014A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_014A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_014A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_014A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "015",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_015.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_015.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_015",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "015A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_015A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_015A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_015A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "016",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_016.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_016.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_016",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "016A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_016A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_016A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_016A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "017",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_017.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_017.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_017",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "017A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_017A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_017A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_017A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "018",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_018.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_018.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_018",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "018A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_018A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_018A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_018A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "019",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_019.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_019.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_019",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "019A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_019A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_019A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_019A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "020",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_020.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_020.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_020",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "020A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_020A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_020A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_020A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "021",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_021.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_021.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_021",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "021A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_021A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_021A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_021A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "022",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_022.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_022.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_022",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "022A",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_022A.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_022A.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_022A",
+      "file_count": 10
+    },
+    {
+      "product": "forecast-radii",
+      "advisory": "023",
+      "url": "https://www.nhc.noaa.gov/gis/forecast/archive/al142024_fcst_023.zip",
+      "zip_path": "downloads/forecast-radii/al142024_fcst_023.zip",
+      "extract_dir": "shapefiles/forecast-radii/al142024_fcst_023",
+      "file_count": 10
+    }
+  ]
+}

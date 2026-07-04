@@ -1,0 +1,12 @@
+{
+  "input_dir": "data\\external\\nhc\\AL142024",
+  "output_dir": "data\\processed\\nhc\\AL142024",
+  "layers": 247,
+  "records": 1906,
+  "manifest": "data\\processed\\nhc\\AL142024\\manifest.csv",
+  "shape_type_counts": {
+    "POLYLINE": 80,
+    "POINT": 42,
+    "POLYGON": 125
+  }
+}

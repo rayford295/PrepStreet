@@ -10,3 +10,4 @@ Recommended options:
 
 Do not commit raw street-view imagery, shapefiles, generated contact sheets, checkpoints, or experiment outputs unless the project license and data review explicitly allow it.
 
+The project now keeps approved non-image reference data under `data/reference/`, including metadata CSV files, boundary GIS files, and NHC hurricane forecast/track products. Raw image directories remain ignored.

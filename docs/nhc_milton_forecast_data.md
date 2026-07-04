@@ -40,6 +40,12 @@ data/processed/nhc/AL142024/
 
 Both directories are ignored by git. Rebuild them from the CLI when needed.
 
+A committed copy of the non-image NHC data is kept under:
+
+```text
+data/reference/nhc/AL142024/
+```
+
 ## Recommended Modeling Use
 
 For each street-view sample in `Location.csv`, use `lon` and `lat` to derive hazard features from forecast products:
@@ -57,4 +63,3 @@ Keep inference-time experiments restricted to forecast products issued before th
 - NHC best-track GIS archive: https://www.nhc.noaa.gov/gis/archive_besttrack_results.php?id=al14&name=Hurricane+MILTON&year=2024
 - NHC advisory forecast GIS archive: https://www.nhc.noaa.gov/gis/archive_forecast_results.php?id=al14&year=2024
 - NHC Milton advisory archive: https://www.nhc.noaa.gov/archive/2024/MILTON.shtml
-
