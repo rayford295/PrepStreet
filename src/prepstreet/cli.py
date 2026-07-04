@@ -7,6 +7,7 @@ from pathlib import Path
 import sys
 
 from .inventory import build_manifest, summarize_dataset, validate_dataset, write_csv, write_json
+from .nhc import SUPPORTED_PRODUCTS, export_nhc_shapefiles, fetch_nhc_products, prepare_nhc_products
 from .visualize import create_sample_grid
 
 
@@ -43,6 +44,25 @@ def build_parser() -> argparse.ArgumentParser:
     sample_grid.add_argument("--samples-per-label", type=int, default=3)
     sample_grid.add_argument("--labels", default=None, help="Comma-separated labels to include. Defaults to all folder labels.")
     sample_grid.add_argument("--seed", type=int, default=13)
+
+    nhc_fetch = subparsers.add_parser("nhc-fetch", help="Download official NHC GIS products for a storm.")
+    nhc_fetch.add_argument("--storm-id", default="AL142024", help="NHC storm id, for example AL142024 for Milton.")
+    nhc_fetch.add_argument("--year", default=2024, type=int)
+    nhc_fetch.add_argument("--out", default="data/external/nhc/AL142024", help="Raw output directory.")
+    nhc_fetch.add_argument("--products", nargs="+", choices=SUPPORTED_PRODUCTS, default=list(SUPPORTED_PRODUCTS))
+    nhc_fetch.add_argument("--no-unzip", action="store_true", help="Download zip files without extracting shapefiles.")
+
+    nhc_export = subparsers.add_parser("nhc-export", help="Export downloaded NHC shapefiles to CSV and GeoJSON.")
+    nhc_export.add_argument("--input", default="data/external/nhc/AL142024", help="Downloaded NHC raw directory.")
+    nhc_export.add_argument("--out", default="data/processed/nhc/AL142024", help="Processed output directory.")
+
+    nhc_prepare = subparsers.add_parser("nhc-prepare", help="Download and export NHC GIS products in one step.")
+    nhc_prepare.add_argument("--storm-id", default="AL142024", help="NHC storm id, for example AL142024 for Milton.")
+    nhc_prepare.add_argument("--year", default=2024, type=int)
+    nhc_prepare.add_argument("--raw-dir", default="data/external/nhc/AL142024")
+    nhc_prepare.add_argument("--processed-dir", default="data/processed/nhc/AL142024")
+    nhc_prepare.add_argument("--products", nargs="+", choices=SUPPORTED_PRODUCTS, default=list(SUPPORTED_PRODUCTS))
+    nhc_prepare.add_argument("--metadata-out", default="metadata/nhc_al142024_profile.json")
 
     return parser
 
@@ -98,6 +118,35 @@ def main(argv: list[str] | None = None) -> int:
             seed=args.seed,
         )
         print(f"Wrote sample grid to {output}")
+        return 0
+
+    if args.command == "nhc-fetch":
+        downloaded = fetch_nhc_products(
+            storm_id=args.storm_id,
+            year=args.year,
+            output_dir=args.out,
+            products=args.products,
+            unzip=not args.no_unzip,
+        )
+        print(f"Downloaded {len(downloaded)} NHC product zip files to {Path(args.out)}")
+        return 0
+
+    if args.command == "nhc-export":
+        payload = export_nhc_shapefiles(input_dir=args.input, output_dir=args.out)
+        print(f"Exported {payload['layers']} NHC GIS layers to {Path(args.out)}")
+        return 0
+
+    if args.command == "nhc-prepare":
+        payload = prepare_nhc_products(
+            storm_id=args.storm_id,
+            year=args.year,
+            raw_dir=args.raw_dir,
+            processed_dir=args.processed_dir,
+            products=args.products,
+            metadata_out=args.metadata_out,
+        )
+        print(f"Prepared {payload['layers']} NHC GIS layers from {payload['download_count']} downloads.")
+        print(f"Wrote profile to {Path(args.metadata_out)}")
         return 0
 
     parser.print_help()

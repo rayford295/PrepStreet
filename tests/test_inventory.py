@@ -1,6 +1,7 @@
 from pathlib import Path
 
 from prepstreet.inventory import build_manifest, validate_dataset
+from prepstreet.nhc import best_track_url, forecast_archive_url
 
 
 HEADER = (
@@ -46,3 +47,8 @@ def test_validate_flags_missing_post_image(tmp_path: Path) -> None:
     assert report["valid"] is False
     assert report["checks"]["missing_post_image_count"] == 1
     assert report["checks"]["unexpected_png_count"] == 1
+
+
+def test_nhc_urls_are_built_for_milton() -> None:
+    assert best_track_url("AL142024").endswith("/gis/best_track/al142024_best_track.zip")
+    assert forecast_archive_url("AL142024", 2024).endswith("id=al14&year=2024")

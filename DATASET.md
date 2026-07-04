@@ -92,6 +92,45 @@ prepstreet validate --data-root "<Bi-temporal_hurricane>" --out metadata/validat
 
 `metadata/manifest.csv` is intentionally ignored by git because it can contain local absolute paths and long text fields. Regenerate it whenever the dataset moves or changes.
 
+## Hurricane Forecast / Track Context
+
+The street-view image dataset is paired with official NHC GIS products for Hurricane Milton (`AL142024`) as the hazard context layer.
+
+Local generated paths:
+
+```text
+data/external/nhc/AL142024/   # downloaded raw NHC zip files and extracted shapefiles
+data/processed/nhc/AL142024/  # CSV and GeoJSON exports
+metadata/nhc_al142024_profile.json
+```
+
+Current processed inventory:
+
+| Item | Count |
+| --- | ---: |
+| NHC zip downloads | 83 |
+| Exported GIS layers | 247 |
+| Exported layer records | 1,906 |
+
+Included NHC products:
+
+| Product | Contents |
+| --- | --- |
+| `best-track` | Best-track points, line, wind radii, and wind swath |
+| `forecast-5day` | Advisory-level 5-day forecast points, forecast line, and uncertainty cone polygon |
+| `forecast-radii` | Advisory-level initial and forecast wind-radii polygons |
+
+Useful exported layers include:
+
+| Layer pattern | Use |
+| --- | --- |
+| `best-track_*_pts.csv` | Observed storm center positions and intensity |
+| `forecast-5day_*_pts.csv` | Forecast storm positions by advisory and lead time |
+| `forecast-5day_*_pgn.geojson` | Forecast cone polygons |
+| `forecast-radii_*_forecastradii.csv` | Wind-radii attributes such as `RADII`, `TAU`, `NE`, `NW`, `SE`, and `SW` |
+
+Official sources are listed in `metadata/nhc_al142024_profile.json`.
+
 ## Responsible Use
 
 The repository does not declare redistribution rights for the raw imagery. Keep raw images, shapefiles, and generated visual contact sheets local unless data licensing and privacy review permit sharing. Prefer publishing code, metadata schemas, aggregate statistics, and trained-model documentation separately from raw images.

@@ -1,6 +1,6 @@
 # PrepStreet
 
-PrepStreet is a research repository for preparedness-oriented street-view disaster analysis. The current dataset focuses on bi-temporal hurricane imagery from Horseshoe Beach, Florida, using pre-disaster street-view images, observed post-disaster street-view images, damage labels, semantic damage scores, and location metadata.
+PrepStreet is a research repository for preparedness-oriented street-view disaster analysis. The current image dataset is the bi-temporal Horseshoe Beach hurricane street-view collection. The repository also manages official NHC hurricane forecast and track products for Hurricane Milton (`AL142024`) as hazard context.
 
 The long-term goal is to support models that can use pre-disaster ground-level visual evidence and pre-event hurricane forecast information to predict or generate plausible post-disaster damage scenarios before a future event occurs.
 
@@ -24,6 +24,21 @@ Observed local inventory:
 | `folder_2` samples | 703 |
 
 The raw imagery is not committed to git. Keep it outside the repository, or place/symlink it under `data/raw/` locally. Use the CLI to generate reproducible manifests and validation reports.
+
+## Hurricane Forecast Data
+
+NHC Milton 2024 GIS products are managed separately from the image dataset:
+
+```powershell
+prepstreet nhc-prepare `
+  --storm-id AL142024 `
+  --year 2024 `
+  --raw-dir data/external/nhc/AL142024 `
+  --processed-dir data/processed/nhc/AL142024 `
+  --metadata-out metadata/nhc_al142024_profile.json
+```
+
+This downloads official NHC best-track, 5-day forecast track/cone, and forecast wind-radii zip files, then exports shapefile layers to CSV and GeoJSON. Raw and processed GIS files are ignored by git; the small profile in `metadata/` records sources and counts.
 
 ## Quick Start
 
