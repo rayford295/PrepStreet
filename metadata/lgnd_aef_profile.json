@@ -1,0 +1,19 @@
+{
+  "source": "LGND API (embeddings.api.lgnd.ai)",
+  "collection_id": "col_019ed1c5dcd27a50bdc4f5f3ebad00db",
+  "collection_name": "CONUS AEF 2022",
+  "model": "AlphaEarth Foundations (aef), 320 m mean chips, quantized int64x64",
+  "collection_dates": [
+    "2022-01-01",
+    "2022-12-31"
+  ],
+  "event_year": 2024,
+  "leakage_check": "collection end year 2022 < 2024: pass",
+  "n_samples": 2556,
+  "n_chips_in_bbox": 46,
+  "n_chips_used": 12,
+  "n_fallback_lookups": 0,
+  "n_unassigned": 0,
+  "extracted_utc": "2026-07-11T16:45:39Z",
+  "output_csv": "data/reference/spatial_context/sample_lgnd_aef_features.csv"
+}

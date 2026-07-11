@@ -143,6 +143,15 @@ def build_parser() -> argparse.ArgumentParser:
     )
     alphaearth.add_argument("--metadata-out", default="metadata/alphaearth_profile.json")
 
+    lgnd_aef = subparsers.add_parser(
+        "lgnd-aef-prepare",
+        help="Extract LGND-served AlphaEarth (AEF 2022) chip embeddings per sample (API key auth).",
+    )
+    lgnd_aef.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    lgnd_aef.add_argument("--out", default="data/reference/spatial_context/sample_lgnd_aef_features.csv")
+    lgnd_aef.add_argument("--api-key", default=None, help="Defaults to LGND_API_KEY env var.")
+    lgnd_aef.add_argument("--metadata-out", default="metadata/lgnd_aef_profile.json")
+
     label_audit = subparsers.add_parser(
         "audit-labels",
         help="Audit canonical human_damage_perception labels and annotation workbook consistency.",
@@ -439,6 +448,22 @@ def main(argv: list[str] | None = None) -> int:
         print(
             f"Extracted AlphaEarth {payload['embedding_year']} embeddings for "
             f"{payload['n_samples']} samples ({payload['n_missing_point_values']} missing)."
+        )
+        print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
+    if args.command == "lgnd-aef-prepare":
+        from .lgnd_aef import extract_lgnd_aef_features
+
+        payload = extract_lgnd_aef_features(
+            locations_csv=args.locations_csv,
+            out_csv=args.out,
+            metadata_out=args.metadata_out,
+            api_key=args.api_key,
+        )
+        print(
+            f"Extracted LGND AEF features for {payload['n_samples']} samples "
+            f"({payload['n_chips_used']} chips, {payload['n_unassigned']} unassigned)."
         )
         print(f"Wrote profile to {Path(args.metadata_out)}")
         return 0

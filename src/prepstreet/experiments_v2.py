@@ -39,6 +39,7 @@ def run_v2_experiments(
     hazard_csv: str | Path = "data/reference/modeling_features/sample_hazard_features.csv",
     semantic_labels_csv: str | Path = "data/reference/semantic_labels/damage_semantic_labels.csv",
     alphaearth_csv: str | Path = "data/reference/spatial_context/sample_alphaearth_embeddings.csv",
+    lgnd_aef_csv: str | Path = "data/reference/spatial_context/sample_lgnd_aef_features.csv",
     output_dir: str | Path = "outputs/experiments/v2_full",
     handcrafted_cache: str | Path = "outputs/features/pre_image_handcrafted_features.csv",
     pre_embedding_cache: str | Path = "outputs/features/pre_image_deep_embeddings.csv",
@@ -106,6 +107,20 @@ def run_v2_experiments(
         print(f"Added AlphaEarth feature sets from {alphaearth_path}")
     else:
         print(f"AlphaEarth features not found at {alphaearth_path}; skipping those feature sets")
+
+    lgnd_path = Path(lgnd_aef_csv)
+    if lgnd_path.exists():
+        lgnd_raw = pd.read_csv(lgnd_path, dtype=str, keep_default_na=False)
+        lgnd_raw = lgnd_raw.drop(columns=[c for c in ["lgnd_chip_id"] if c in lgnd_raw.columns])
+        lgnd_features = align_features(data, tabular_features(lgnd_raw, prefix="lgnd"))
+        feature_sets["lgnd_aef_overhead"] = lgnd_features
+        feature_sets["image_deep_lgnd_aef"] = concat_features(pre_deep, lgnd_features)
+        feature_sets["image_deep_env_hazard_lgnd_aef"] = concat_features(
+            pre_deep, env_features, hazard_features, lgnd_features
+        )
+        print(f"Added LGND AEF feature sets from {lgnd_path}")
+    else:
+        print(f"LGND AEF features not found at {lgnd_path}; skipping those feature sets")
 
     print("Running grouped-CV severity classification")
     cls_metrics, oof_frames = run_grouped_classification(feature_sets, y, groups, n_splits, seed)
