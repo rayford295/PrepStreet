@@ -126,6 +126,23 @@ def build_parser() -> argparse.ArgumentParser:
     environmental.add_argument("--skip-nlcd", action="store_true")
     environmental.add_argument("--metadata-out", default="metadata/environmental_context_profile.json")
 
+    alphaearth = subparsers.add_parser(
+        "alphaearth-prepare",
+        help="Sample AlphaEarth Foundations annual embeddings (GEE) at every location.",
+    )
+    alphaearth.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    alphaearth.add_argument("--out", default="data/reference/spatial_context/sample_alphaearth_embeddings.csv")
+    alphaearth.add_argument("--year", default=2023, type=int)
+    alphaearth.add_argument("--ee-project", default=None)
+    alphaearth.add_argument("--chunk-size", default=400, type=int)
+    alphaearth.add_argument("--neighborhood-m", default=30, type=int)
+    alphaearth.add_argument(
+        "--allow-event-year",
+        action="store_true",
+        help="Override the 2024 leakage guard, only for an explicitly labeled leakage probe.",
+    )
+    alphaearth.add_argument("--metadata-out", default="metadata/alphaearth_profile.json")
+
     label_audit = subparsers.add_parser(
         "audit-labels",
         help="Audit canonical human_damage_perception labels and annotation workbook consistency.",
@@ -186,6 +203,7 @@ def build_parser() -> argparse.ArgumentParser:
     v2.add_argument("--environmental-csv", default="data/reference/spatial_context/sample_environmental_features.csv")
     v2.add_argument("--hazard-csv", default="data/reference/modeling_features/sample_hazard_features.csv")
     v2.add_argument("--semantic-labels-csv", default="data/reference/semantic_labels/damage_semantic_labels.csv")
+    v2.add_argument("--alphaearth-csv", default="data/reference/spatial_context/sample_alphaearth_embeddings.csv")
     v2.add_argument("--out", default="outputs/experiments/v2_full")
     v2.add_argument("--backbone", default="dinov2_vitb14")
     v2.add_argument("--n-splits", default=5, type=int)
@@ -405,6 +423,26 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Wrote profile to {Path(args.metadata_out)}")
         return 0
 
+    if args.command == "alphaearth-prepare":
+        from .alphaearth import extract_alphaearth_embeddings
+
+        payload = extract_alphaearth_embeddings(
+            locations_csv=args.locations_csv,
+            out_csv=args.out,
+            metadata_out=args.metadata_out,
+            year=args.year,
+            ee_project=args.ee_project,
+            chunk_size=args.chunk_size,
+            neighborhood_m=args.neighborhood_m,
+            allow_event_year=args.allow_event_year,
+        )
+        print(
+            f"Extracted AlphaEarth {payload['embedding_year']} embeddings for "
+            f"{payload['n_samples']} samples ({payload['n_missing_point_values']} missing)."
+        )
+        print(f"Wrote profile to {Path(args.metadata_out)}")
+        return 0
+
     if args.command == "audit-labels":
         payload = build_label_audit(
             locations_csv=args.locations_csv,
@@ -465,6 +503,7 @@ def main(argv: list[str] | None = None) -> int:
             environmental_csv=args.environmental_csv,
             hazard_csv=args.hazard_csv,
             semantic_labels_csv=args.semantic_labels_csv,
+            alphaearth_csv=args.alphaearth_csv,
             output_dir=args.out,
             backbone=args.backbone,
             n_splits=args.n_splits,

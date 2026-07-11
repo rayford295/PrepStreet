@@ -38,6 +38,7 @@ def run_v2_experiments(
     environmental_csv: str | Path = "data/reference/spatial_context/sample_environmental_features.csv",
     hazard_csv: str | Path = "data/reference/modeling_features/sample_hazard_features.csv",
     semantic_labels_csv: str | Path = "data/reference/semantic_labels/damage_semantic_labels.csv",
+    alphaearth_csv: str | Path = "data/reference/spatial_context/sample_alphaearth_embeddings.csv",
     output_dir: str | Path = "outputs/experiments/v2_full",
     handcrafted_cache: str | Path = "outputs/features/pre_image_handcrafted_features.csv",
     pre_embedding_cache: str | Path = "outputs/features/pre_image_deep_embeddings.csv",
@@ -92,6 +93,19 @@ def run_v2_experiments(
         "image_deep_env_hazard": concat_features(pre_deep, env_features, hazard_features),
         "oracle_post_image_deep": post_deep,
     }
+
+    alphaearth_path = Path(alphaearth_csv)
+    if alphaearth_path.exists():
+        alphaearth_raw = pd.read_csv(alphaearth_path, dtype=str, keep_default_na=False)
+        alphaearth_features = align_features(data, tabular_features(alphaearth_raw, prefix="ae"))
+        feature_sets["alphaearth_overhead"] = alphaearth_features
+        feature_sets["image_deep_alphaearth"] = concat_features(pre_deep, alphaearth_features)
+        feature_sets["image_deep_env_hazard_alphaearth"] = concat_features(
+            pre_deep, env_features, hazard_features, alphaearth_features
+        )
+        print(f"Added AlphaEarth feature sets from {alphaearth_path}")
+    else:
+        print(f"AlphaEarth features not found at {alphaearth_path}; skipping those feature sets")
 
     print("Running grouped-CV severity classification")
     cls_metrics, oof_frames = run_grouped_classification(feature_sets, y, groups, n_splits, seed)

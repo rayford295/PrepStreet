@@ -77,6 +77,28 @@ prepstreet build-hazard-features `
 
 This adds NHC wind-speed probabilities, tropical-storm-force wind arrival GRIB2 files, storm-surge inundation GeoTIFF zip metadata, parsed peak-surge forecast ranges, OSM buildings/roads/water, NSI building inventory, USGS elevation, NLCD land-cover context, Census/ACS tract context, spatial splits, street-segment risk tables, label audits, and sample-level hazard/environmental modeling features.
 
+## AlphaEarth Overhead Embeddings
+
+AlphaEarth Foundations embeddings (DeepMind / Google Earth Engine,
+`GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL`, 64-d at 10 m resolution) provide the
+per-sample overhead context that advisory-scale hazard products cannot.
+Extraction defaults to the **2023** annual embedding — the 2024 composite
+integrates post-Milton scenes and is blocked by a leakage guard. Requires a
+one-time `earthengine authenticate`:
+
+```powershell
+prepstreet alphaearth-prepare `
+  --locations-csv data/reference/bi_temporal_hurricane/Location.csv `
+  --out data/reference/spatial_context/sample_alphaearth_embeddings.csv `
+  --year 2023 --ee-project <your-gee-project> `
+  --metadata-out metadata/alphaearth_profile.json
+```
+
+When the output CSV exists, `run-experiments-v2` automatically adds three
+feature sets (`alphaearth_overhead`, `image_deep_alphaearth`,
+`image_deep_env_hazard_alphaearth`). Design, leakage rule, and reading guide:
+[docs/alphaearth_integration.md](docs/alphaearth_integration.md).
+
 ## Quick Start
 
 ```powershell
