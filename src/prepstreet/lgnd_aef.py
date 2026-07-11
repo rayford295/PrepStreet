@@ -171,7 +171,8 @@ def extract_lgnd_aef_features(
             chip_embeddings.setdefault(chip_id, result[0]["embedding"])
             n_fallback += 1
 
-    frame = build_feature_frame(locations, assignment, chip_embeddings)
+    collection_year = int(str(collection_info.get("start_date", "2022"))[:4])
+    frame = build_feature_frame(locations, assignment, chip_embeddings, year=collection_year)
     out_path = Path(out_csv)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     frame.to_csv(out_path, index=False)

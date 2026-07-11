@@ -28,6 +28,7 @@ FEATURE_FAMILIES = {
     "nsi_structures": ("env_nearest_nsi_", "env_nsi_"),
     "landcover": ("env_nlcd_",),
     "hazard": ("hazard_",),
+    "aef_overhead": ("lgnd_",),
 }
 
 
@@ -131,11 +132,15 @@ def run_v2_experiments(
     oof.to_csv(run_dir / "classification_oof_predictions.csv", index=False)
 
     print("Running grouped-CV multi-label damage semantics")
+    multilabel_sets = {
+        "image_deep_pre": pre_deep,
+        "image_deep_env": concat_features(pre_deep, env_features),
+    }
+    if lgnd_path.exists():
+        multilabel_sets["aef_overhead"] = lgnd_features
+        multilabel_sets["image_deep_aef"] = concat_features(pre_deep, lgnd_features)
     multilabel_metrics = run_multilabel(
-        {
-            "image_deep_pre": pre_deep,
-            "image_deep_env": concat_features(pre_deep, env_features),
-        },
+        multilabel_sets,
         data,
         semantic_labels,
         groups,
@@ -145,11 +150,15 @@ def run_v2_experiments(
     pd.DataFrame(multilabel_metrics).to_csv(run_dir / "multilabel_semantic_metrics.csv", index=False)
 
     print("Running grouped-CV semantic score regression")
+    regression_sets = {
+        "image_deep_pre": pre_deep,
+        "image_deep_env": concat_features(pre_deep, env_features),
+    }
+    if lgnd_path.exists():
+        regression_sets["aef_overhead"] = lgnd_features
+        regression_sets["image_deep_aef"] = concat_features(pre_deep, lgnd_features)
     regression_metrics = run_deep_regression(
-        {
-            "image_deep_pre": pre_deep,
-            "image_deep_env": concat_features(pre_deep, env_features),
-        },
+        regression_sets,
         data,
         groups,
         n_splits,
@@ -158,8 +167,11 @@ def run_v2_experiments(
     pd.DataFrame(regression_metrics).to_csv(run_dir / "semantic_regression_cv_metrics.csv", index=False)
 
     print("Computing feature-family permutation importance")
+    importance_input = [pre_deep, env_features, hazard_features]
+    if lgnd_path.exists():
+        importance_input.append(lgnd_features)
     importance = family_importance(
-        concat_features(pre_deep, env_features, hazard_features), y, groups, n_splits, seed
+        concat_features(*importance_input), y, groups, n_splits, seed
     )
     importance.to_csv(run_dir / "feature_family_importance.csv", index=False)
 
