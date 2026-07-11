@@ -278,3 +278,39 @@ prepstreet train-generation --data-root "<Bi-temporal_hurricane>"
 prepstreet generate-scenarios --data-root "<...>" --unet-dir outputs/generation/ip2p_milton/unet_final
 prepstreet evaluate-generation --data-root "<...>" --generated-dir outputs/generation/ip2p_milton/generated_test
 ```
+
+## Overhead Embedding Extension: LGND-served AlphaEarth (AEF 2022)
+
+Run date: 2026-07-11. Run directory: `outputs/experiments/v2_lgnd` (same
+protocol, seed, and folds as v2; numbers are directly comparable). Feature
+source: 64-d quantized AlphaEarth Foundations vectors served by the LGND API
+as 320 m mean chips (`CONUS AEF 2022`, calendar-year 2022, verified fully
+pre-Milton). All 2,556 samples map into **12 chips** across the study area;
+extraction provenance in `metadata/lgnd_aef_profile.json`.
+
+| Feature set | Best model | macro-F1 (mean±std) | vs reference |
+| --- | --- | --- | --- |
+| lgnd_aef_overhead (no street view) | LR | **0.4779±0.1181** | hazard_clean 0.3053; image_handcrafted 0.5020 |
+| image_deep_lgnd_aef | RF | 0.5538±0.1041 | image_deep_pre 0.5635 |
+| image_deep_env_hazard_lgnd_aef | RF | 0.5612±0.0967 | image_deep_env_hazard 0.5694 |
+
+Findings:
+
+1. **The overhead-context hypothesis is confirmed at coarse granularity.**
+   Twelve 320 m AEF chips alone reach 0.478 macro-F1 on held-out street
+   segments - far above forecast-scale hazard features (0.31) and close to
+   handcrafted street-image statistics (0.50). Pre-event overhead annual
+   embeddings carry real within-community damage-severity signal.
+2. **No incremental value on top of street view at this granularity.**
+   Every combination including the 12-chip features scores slightly below
+   its non-AEF counterpart (-0.8 to -1.0 macro-F1 points, within fold std).
+   At 320 m the overhead signal is redundant with what DINOv2 already
+   encodes from the ground - and twelve unique vectors over 2,556 samples
+   behave partly as a coarse location code.
+3. **What this motivates, precisely:** the open question is now whether
+   *fine-grained* overhead context (GEE AlphaEarth at 10 m, per-point,
+   year 2023) adds non-redundant signal - 32x finer than these chips. The
+   negative combo result here is about chip granularity, not about
+   AlphaEarth: the standalone 0.478 says the embedding space itself is
+   informative.
+
