@@ -314,3 +314,36 @@ Findings:
    AlphaEarth: the standalone 0.478 says the embedding space itself is
    informative.
 
+
+### AEF across all three experiment tracks (run `v2_lgnd2022_full`, 2026-07-12)
+
+With AEF wired into the full suite (same protocol/seed), the overhead
+embedding's role differentiates sharply by target granularity:
+
+**Severity classification** — as recorded above: standalone signal (0.478),
+subsumed by street view in combination.
+
+**Damage-semantic categories (human-text reference, OOF AUC, aef_overhead
+vs. image_deep_pre):** fallen_trees **0.610 vs. 0.604**, structural_damage
+**0.605 vs. 0.556**, debris **0.587 vs. 0.541**, power_infrastructure
+**0.552 vs. 0.507**. Twelve 320 m chips **match or exceed the street-view
+probe on every evaluable category** - and combining the two does not help
+(image_deep_aef falls between or below). Category-level damage semantics are
+substantially a neighborhood-scale phenomenon.
+
+**Continuous semantic scores (OOF R2, aef_overhead):** building 0.01,
+trash/trees/water negative - the overhead embedding alone carries
+**no continuous fine-grained signal**; image_deep_aef tracks image_deep_pre
+(0.24/0.20/0.21/0.06), again with no gain.
+
+**Feature-family importance (full stack + AEF):** permuting the 64 AEF
+dimensions drops macro-F1 by 0.019 ± 0.036 - the only non-image family with
+a positive point estimate (env/hazard families sit at ~0), though within
+noise.
+
+**Reading:** the coarser the target, the more the overhead view suffices.
+Neighborhood-scale context (severity tendency, which damage *categories*
+occur) is readable from 320 m annual embeddings; per-address continuous
+severity requires the ground-level witness. This gives the paper a
+scale-of-information account rather than a bare redundancy claim.
+
