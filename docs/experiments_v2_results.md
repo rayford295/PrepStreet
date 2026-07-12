@@ -347,3 +347,26 @@ occur) is readable from 320 m annual embeddings; per-address continuous
 severity requires the ground-level witness. This gives the paper a
 scale-of-information account rather than a bare redundancy claim.
 
+
+### Generation with overhead-only predictions (run `eval_test_aefpred`, 2026-07-12)
+
+New error-ladder rung: the deployable predict-then-generate pipeline
+re-run with prompts selected by the **overhead-only AEF predictor**
+(lgnd_aef_overhead/logistic_balanced, 0.478 macro-F1) instead of the
+street-view stack (0.569).
+
+| Conditioning source | Severity macro-F1 | SSIM | LPIPS |
+| --- | ---: | ---: | ---: |
+| Unconditioned (v2 record) | 0.313 | - | - |
+| **AEF-only predicted (new)** | **0.3703** | 0.4546 | 0.3937 |
+| Street-view predicted (v2 record) | 0.366 | - | - |
+| GT-conditioned (v2 record) | 0.483 | 0.4613 | 0.3920 |
+
+Findings: (1) the predicted rung is **insensitive to predictor provenance**
+in the 0.48-0.57 macro-F1 range - the three-token conditioning channel,
+not predictor quality, binds; (2) deployment implication: scenario
+calibration survives with *no street-view predictor at all* - satellite
+embeddings pick the severity dial, one pre-event photo is the canvas.
+Single-run numbers, no CI; both rungs are single evaluations under the
+same protocol and seed.
+
