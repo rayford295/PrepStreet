@@ -260,6 +260,11 @@ def build_parser() -> argparse.ArgumentParser:
     gen_sample.add_argument(
         "--predictions-csv", default="outputs/experiments/v2_full/classification_oof_predictions.csv"
     )
+    gen_sample.add_argument(
+        "--prediction-model-key",
+        default="image_deep_env_hazard/random_forest_balanced",
+        help="model_key row selector in predictions-csv, e.g. lgnd_aef_overhead/logistic_balanced.",
+    )
     gen_sample.add_argument("--prompt-override", default=None)
     gen_sample.add_argument("--limit", default=None, type=int)
 
@@ -576,6 +581,7 @@ def main(argv: list[str] | None = None) -> int:
             seed=args.seed,
             prompt_mode=args.prompt_mode,
             predictions_csv=args.predictions_csv,
+            prediction_model_key=args.prediction_model_key,
             prompt_override=args.prompt_override,
             limit=args.limit,
         )
