@@ -445,3 +445,20 @@ the segment-level decision product all improve or reverse in AlphaEarth's
 favor at fine granularity, while the 320 m/2022 rows are retained
 throughout as the granularity control.
 
+
+### Generation ladder with the 10 m AlphaEarth predictor (run `eval_test_ae2023pred`)
+
+| Conditioning source (predictor macro-F1) | Severity macro-F1 | SSIM | LPIPS |
+| --- | ---: | ---: | ---: |
+| Unconditioned | 0.313 | - | - |
+| 320 m AEF predicted (0.478) | 0.370 | 0.455 | 0.394 |
+| Street-view stack predicted (0.569) | 0.366 | - | - |
+| **10 m AlphaEarth predicted (0.597)** | **0.3961** | **0.4617** | **0.3909** |
+| GT-conditioned | 0.483 | 0.4613 | 0.3920 |
+
+The 0.48-0.57 predictor plateau at ~0.37 breaks at 0.597: transfer resumes
+at roughly one-for-one (+2.9 classifier points -> +3.0 generation points),
+and place fidelity matches the GT-conditioned run. The strongest severity
+dial for the visualization layer is now the predictor that needs no street
+view at all. Single-run numbers, same protocol/seed across rungs.
+
