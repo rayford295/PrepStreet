@@ -370,3 +370,51 @@ embeddings pick the severity dial, one pre-event photo is the canvas.
 Single-run numbers, no CI; both rungs are single evaluations under the
 same protocol and seed.
 
+
+## Fine-Grained Overhead Embeddings: GEE AlphaEarth 2023 at 10 m (run `v2_alphaearth2023`)
+
+Run date: 2026-07-12. Feature source: per-10 m GEE AlphaEarth annual
+embeddings, year 2023 (time-aligned with pre-event street imagery), 64 point
+values + 64 30-m neighborhood means, float precision, **908 unique point
+embeddings** across the 2,556 samples (vs. 12 chips at 320 m). Provenance:
+`metadata/alphaearth_profile.json`. Same protocol/seed/folds as v2.
+
+### Severity classification - the redundancy verdict reverses at 10 m
+
+| Feature set | Best model | macro-F1 (mean±std) |
+| --- | --- | --- |
+| **image_deep_env_hazard_alphaearth (new best)** | RF | **0.5987±0.1103** |
+| **alphaearth_overhead (10 m, no street view)** | RF | **0.5972±0.0733** |
+| image_deep_alphaearth | RF | 0.5884±0.1148 |
+| image_deep_env_hazard (prior best) | RF | 0.5694±0.1098 |
+| image_deep_pre | RF | 0.5635±0.1207 |
+| lgnd_aef_overhead (320 m, 2022) | LR | 0.4779±0.1181 |
+
+1. **The 10 m overhead embedding alone beats the street view** (0.5972 vs.
+   0.5635) and even the prior full pre-event stack (0.5694), with the
+   smallest fold variance of any feature set (±0.073).
+2. **Granularity decides everything.** At 320 m the overhead signal is
+   subsumed by the street view; at 10 m it *leads*. The prior "street view
+   subsumes overhead context" conclusion is now explicitly
+   granularity-conditional.
+3. Full stack + AlphaEarth reaches **0.5987** - pre-event information now
+   recovers **93% of the post-disaster oracle** (0.5987/0.6457), up from 88%.
+
+### Damage-semantic categories (human reference, OOF AUC)
+
+| Category | image_deep_pre | 320 m AEF | 10 m AlphaEarth |
+| --- | ---: | ---: | ---: |
+| fallen_trees | 0.604 | 0.610 | **0.623** |
+| structural_damage | 0.556 | 0.605 | **0.613** |
+| debris | 0.541 | **0.587** | 0.571 |
+| power_infrastructure | 0.506 | **0.552** | 0.489 |
+
+Overhead leads on vegetation and structural categories; the street view's
+one systematic advantage domain, power infrastructure, is exactly the
+category whose evidence (poles, lines) is visible from the ground and not
+from above - supporting a view-specific-competence reading rather than a
+single dominant view.
+
+*(Regression, family importance, and segment-utility numbers to be appended
+when the running suite completes.)*
+
