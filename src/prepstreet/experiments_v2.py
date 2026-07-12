@@ -191,6 +191,17 @@ def run_v2_experiments(
     pd.DataFrame(segment_utility).to_csv(run_dir / "segment_utility_metrics.csv", index=False)
     segment_table.to_csv(run_dir / "segment_risk_table.csv", index=False)
 
+    for extra_key, suffix in [
+        ("image_deep_env_hazard_alphaearth/logistic_balanced", "alphaearth_stack"),
+        ("alphaearth_overhead/logistic_balanced", "alphaearth_overhead"),
+    ]:
+        if oof["model_key"].eq(extra_key).any():
+            extra_metrics, extra_table = run_segment_utility(data, oof, env_features, model_key=extra_key)
+            pd.DataFrame(extra_metrics).to_csv(
+                run_dir / f"segment_utility_metrics_{suffix}.csv", index=False
+            )
+            extra_table.to_csv(run_dir / f"segment_risk_table_{suffix}.csv", index=False)
+
     summary = build_summary(
         run_dir,
         data,
