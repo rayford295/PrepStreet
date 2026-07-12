@@ -1,0 +1,14 @@
+{
+  "dataset": "GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL",
+  "model": "AlphaEarth Foundations",
+  "embedding_year": 2023,
+  "event_year": 2024,
+  "leakage_guard": "year<=2023 enforced",
+  "point_scale_m": 10,
+  "neighborhood_mean_m": 30,
+  "n_samples": 2556,
+  "n_missing_point_values": 0,
+  "n_feature_columns": 128,
+  "extracted_utc": "2026-07-12T05:04:33Z",
+  "output_csv": "data/reference/spatial_context/sample_alphaearth_embeddings.csv"
+}

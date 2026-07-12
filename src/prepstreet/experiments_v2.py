@@ -29,6 +29,7 @@ FEATURE_FAMILIES = {
     "landcover": ("env_nlcd_",),
     "hazard": ("hazard_",),
     "aef_overhead": ("lgnd_",),
+    "alphaearth_10m": ("ae_",),
 }
 
 
@@ -139,6 +140,9 @@ def run_v2_experiments(
     if lgnd_path.exists():
         multilabel_sets["aef_overhead"] = lgnd_features
         multilabel_sets["image_deep_aef"] = concat_features(pre_deep, lgnd_features)
+    if alphaearth_path.exists():
+        multilabel_sets["alphaearth_overhead"] = alphaearth_features
+        multilabel_sets["image_deep_alphaearth"] = concat_features(pre_deep, alphaearth_features)
     multilabel_metrics = run_multilabel(
         multilabel_sets,
         data,
@@ -157,6 +161,9 @@ def run_v2_experiments(
     if lgnd_path.exists():
         regression_sets["aef_overhead"] = lgnd_features
         regression_sets["image_deep_aef"] = concat_features(pre_deep, lgnd_features)
+    if alphaearth_path.exists():
+        regression_sets["alphaearth_overhead"] = alphaearth_features
+        regression_sets["image_deep_alphaearth"] = concat_features(pre_deep, alphaearth_features)
     regression_metrics = run_deep_regression(
         regression_sets,
         data,
@@ -170,6 +177,8 @@ def run_v2_experiments(
     importance_input = [pre_deep, env_features, hazard_features]
     if lgnd_path.exists():
         importance_input.append(lgnd_features)
+    if alphaearth_path.exists():
+        importance_input.append(alphaearth_features)
     importance = family_importance(
         concat_features(*importance_input), y, groups, n_splits, seed
     )
