@@ -418,3 +418,30 @@ single dominant view.
 *(Regression, family importance, and segment-utility numbers to be appended
 when the running suite completes.)*
 
+
+### 10 m AlphaEarth: remaining tracks (suite completed 2026-07-12)
+
+**Continuous semantic scores also reverse.** Unlike the 320 m chips
+(R2 ~ 0), the 10 m overhead embedding alone reaches OOF R2 0.213 / 0.168 /
+0.160 / 0.037 (building/trash/trees/water) - roughly 80% of the street-view
+probe's R2 from zero street-view input. image_deep_alphaearth (0.261/0.237/
+0.233/0.065) edges image_deep_env on trash and trees.
+
+**Family importance (full stack + both AEF granularities):** permuting the
+128 alphaearth_10m dimensions drops macro-F1 by **0.046 ± 0.025** - by far
+the largest non-image family (320 m: 0.012; env/hazard families: ~0);
+image remains first at 0.130.
+
+**Street-segment decision utility (RQ3a):** replacing the prior full-stack
+predictor with the AlphaEarth stack improves the deployable ranking -
+Spearman rho **0.792** (from 0.770), top-10 hit rate **0.8** (from 0.7),
+hotspot Jaccard 0.60 (unchanged). The overhead-only predictor alone ranks
+at rho 0.739 / top-10 0.7 - matching the prior full stack with zero
+street-view input. Naive elevation stays at -0.16.
+
+The 2023/10 m story is now complete across all discriminative tracks:
+classification, category semantics, continuous semantics, attribution, and
+the segment-level decision product all improve or reverse in AlphaEarth's
+favor at fine granularity, while the 320 m/2022 rows are retained
+throughout as the granularity control.
+
