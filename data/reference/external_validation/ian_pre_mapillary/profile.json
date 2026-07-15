@@ -1,0 +1,26 @@
+{
+  "schema_version": "ian-mapillary-pre-event-v1",
+  "cutoff": "2022-09-28T00:00:00Z",
+  "start": "2010-01-01T00:00:00Z",
+  "radius_m": 50.0,
+  "limit_per_query": 50,
+  "max_pages": 1,
+  "n_samples": 4078,
+  "n_matched": 886,
+  "match_rate": 0.2173,
+  "quality_counts": {
+    "missing": 3192,
+    "good": 651,
+    "usable": 235
+  },
+  "median_distance_m": 4.973,
+  "median_heading_delta_deg": 1.725,
+  "n_candidates": 12953,
+  "downloaded": true,
+  "files": {
+    "best_matches": "data/reference/external_validation/ian_pre_mapillary/best_matches.csv",
+    "candidates": "data/reference/external_validation/ian_pre_mapillary/candidates.csv",
+    "profile": "data/reference/external_validation/ian_pre_mapillary/profile.json",
+    "summary": "data/reference/external_validation/ian_pre_mapillary/summary.md"
+  }
+}
