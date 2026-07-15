@@ -1,0 +1,8 @@
+feature_set,n_feature_columns,missing_all_rows
+hazard_clean,86,0
+environmental_nsi,63,0
+alphaearth_overhead,128,0
+env_hazard,149,0
+hazard_alphaearth,214,0
+environmental_alphaearth,191,0
+env_hazard_alphaearth,277,0

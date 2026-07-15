@@ -242,6 +242,7 @@ def fetch_nhc_products(
     output_dir: str | Path = "data/external/nhc/AL142024",
     products: Iterable[str] = SUPPORTED_PRODUCTS,
     unzip: bool = True,
+    storm_name: str = "MILTON",
 ) -> list[DownloadedProduct]:
     """Download selected NHC GIS products and optionally unzip them."""
 
@@ -290,7 +291,7 @@ def fetch_nhc_products(
             )
         )
 
-    write_download_manifest(root, storm, year, downloaded)
+    write_download_manifest(root, storm, year, downloaded, storm_name=storm_name)
     return downloaded
 
 
@@ -393,12 +394,21 @@ def prepare_nhc_products(
     raw_dir: str | Path = "data/external/nhc/AL142024",
     processed_dir: str | Path = "data/processed/nhc/AL142024",
     products: Iterable[str] = SUPPORTED_PRODUCTS,
+    storm_name: str = "MILTON",
     metadata_out: str | Path | None = None,
 ) -> dict:
-    downloaded = fetch_nhc_products(storm_id=storm_id, year=year, output_dir=raw_dir, products=products, unzip=True)
+    downloaded = fetch_nhc_products(
+        storm_id=storm_id,
+        year=year,
+        output_dir=raw_dir,
+        products=products,
+        unzip=True,
+        storm_name=storm_name,
+    )
     export_profile = export_nhc_shapefiles(input_dir=raw_dir, output_dir=processed_dir)
     payload = {
         "storm_id": normalize_storm_id(storm_id).upper(),
+        "storm_name": storm_name.upper(),
         "year": int(year),
         "products": list(products),
         "download_count": len(downloaded),
@@ -406,7 +416,7 @@ def prepare_nhc_products(
         "processed_dir": str(Path(processed_dir)),
         "layers": export_profile["layers"],
         "records": export_profile["records"],
-        "official_sources": official_source_links(storm_id, year),
+        "official_sources": official_source_links(storm_id, year, storm_name=storm_name),
     }
     if metadata_out:
         path = Path(metadata_out)
@@ -423,6 +433,7 @@ def fetch_extended_nhc_products(
     cycle_start: str = DEFAULT_WSP_CYCLE_START,
     cycle_end: str = DEFAULT_WSP_CYCLE_END,
     inundation_mode: str = INUNDATION_MODE_LATEST,
+    storm_name: str = "MILTON",
     metadata_out: str | Path | None = None,
 ) -> dict:
     """Download extended NHC hazard products and export useful tabular layers."""
@@ -469,7 +480,13 @@ def fetch_extended_nhc_products(
 
     processed_root = Path(processed_dir) if processed_dir else root / "processed"
     export_profile = export_nhc_shapefiles(input_dir=root, output_dir=processed_root)
-    peak_surge_rows = export_peak_surge_ranges(storm, year, root / "downloads" / PRODUCT_PEAK_SURGE, processed_root)
+    peak_surge_rows = export_peak_surge_ranges(
+        storm,
+        year,
+        root / "downloads" / PRODUCT_PEAK_SURGE,
+        processed_root,
+        storm_name=storm_name,
+    )
 
     payload = {
         "storm_id": storm,
@@ -477,6 +494,7 @@ def fetch_extended_nhc_products(
         "wsp_cycle_start": cycle_start,
         "wsp_cycle_end": cycle_end,
         "inundation_mode": inundation_mode,
+        "storm_name": storm_name.upper(),
         "download_count": len(downloaded),
         "download_counts_by_product": _count_values([item.__dict__ for item in downloaded], "product"),
         "wsp_layers": export_profile["layers"],
@@ -484,9 +502,9 @@ def fetch_extended_nhc_products(
         "peak_surge_rows": len(peak_surge_rows),
         "output_dir": str(root),
         "processed_dir": str(processed_root),
-        "official_sources": extended_official_source_links(storm, year),
+        "official_sources": extended_official_source_links(storm, year, storm_name=storm_name),
     }
-    write_download_manifest(root, storm, year, downloaded)
+    write_download_manifest(root, storm, year, downloaded, storm_name=storm_name)
     (root / "extended_manifest.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     if metadata_out:
         path = Path(metadata_out)
@@ -496,8 +514,17 @@ def fetch_extended_nhc_products(
 
 
 def discover_public_advisory_urls(storm_id: str = DEFAULT_STORM_ID, year: int | str = DEFAULT_YEAR) -> list[str]:
+    return discover_public_advisory_urls_for_storm(storm_id=storm_id, year=year, storm_name="MILTON")
+
+
+def discover_public_advisory_urls_for_storm(
+    storm_id: str = DEFAULT_STORM_ID,
+    year: int | str = DEFAULT_YEAR,
+    storm_name: str = "MILTON",
+) -> list[str]:
     storm = normalize_storm_id(storm_id)
-    with urlopen(advisory_archive_url("MILTON", year), timeout=30) as response:
+    archive_url = advisory_archive_url(storm_name, year)
+    with urlopen(archive_url, timeout=30) as response:
         html_text = response.read().decode("utf-8", errors="ignore")
 
     parser = _HrefParser()
@@ -506,7 +533,7 @@ def discover_public_advisory_urls(storm_id: str = DEFAULT_STORM_ID, year: int | 
     pattern = re.compile(rf"{storm}\.public(?:_a)?\.\d{{3}}\.shtml", re.IGNORECASE)
     for link in parser.links:
         if pattern.search(link):
-            urls.append(urljoin(advisory_archive_url("MILTON", year), link))
+            urls.append(urljoin(archive_url, link))
     return sorted(set(urls))
 
 
@@ -515,6 +542,7 @@ def export_peak_surge_ranges(
     year: int | str = DEFAULT_YEAR,
     raw_dir: str | Path = "data/reference/nhc/AL142024/extended/downloads/peak-surge",
     output_dir: str | Path = "data/reference/nhc/AL142024/extended/processed",
+    storm_name: str = "MILTON",
 ) -> list[dict]:
     """Parse storm-surge forecast ranges from NHC public advisories."""
 
@@ -524,7 +552,7 @@ def export_peak_surge_ranges(
     processed_root.mkdir(parents=True, exist_ok=True)
 
     rows: list[dict] = []
-    for url in discover_public_advisory_urls(storm_id, year):
+    for url in discover_public_advisory_urls_for_storm(storm_id, year, storm_name=storm_name):
         filename = Path(url).stem + ".txt"
         raw_path = raw_root / filename
         if raw_path.exists():
@@ -564,6 +592,7 @@ def write_download_manifest(
     storm_id: str,
     year: int | str,
     downloaded: list[DownloadedProduct],
+    storm_name: str = "MILTON",
 ) -> None:
     rows = [
         {
@@ -578,31 +607,40 @@ def write_download_manifest(
     ]
     manifest = {
         "storm_id": normalize_storm_id(storm_id).upper(),
+        "storm_name": storm_name.upper(),
         "year": int(year),
         "download_count": len(downloaded),
-        "official_sources": official_source_links(storm_id, year),
+        "official_sources": official_source_links(storm_id, year, storm_name=storm_name),
         "files": rows,
     }
     (root / "download_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
 
-def official_source_links(storm_id: str, year: int | str) -> dict[str, str]:
+def official_source_links(
+    storm_id: str,
+    year: int | str,
+    storm_name: str = "MILTON",
+) -> dict[str, str]:
     return {
-        "nhc_best_track_gis": best_track_archive_url(storm_id, year),
+        "nhc_best_track_gis": best_track_archive_url(storm_id, year, storm_name=storm_name),
         "nhc_forecast_gis_archive": forecast_archive_url(storm_id, year),
-        "nhc_advisory_archive": advisory_archive_url("MILTON", year),
+        "nhc_advisory_archive": advisory_archive_url(storm_name, year),
     }
 
 
-def extended_official_source_links(storm_id: str, year: int | str) -> dict[str, str]:
+def extended_official_source_links(
+    storm_id: str,
+    year: int | str,
+    storm_name: str = "MILTON",
+) -> dict[str, str]:
     storm = normalize_storm_id(storm_id).upper()
     return {
         "nhc_gis_products": f"{NHC_BASE_URL}/gis/",
         "nhc_wsp_archive": wsp_archive_url(year),
         "nhc_toa_grib_directory": toa_directory_url(year),
         "nhc_inundation_forecasts": inundation_forecast_directory_url(),
-        "nhc_milton_graphics_archive": graphics_archive_url("MILTON", year),
-        "nhc_public_advisory_archive": advisory_archive_url("MILTON", year),
+        "nhc_graphics_archive": graphics_archive_url(storm_name, year),
+        "nhc_public_advisory_archive": advisory_archive_url(storm_name, year),
         "nhc_storm_id": storm,
     }
 

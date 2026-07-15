@@ -24,6 +24,11 @@ runs/
 checkpoints/
 models/
 
+# Large external-validation source caches. The derived sample feature tables
+# and experiment outputs under this directory are kept trackable.
+data/reference/external_validation/ian_full_stack/nhc/
+data/reference/external_validation/ian_full_stack/environmental_features/nsi_*structures.geojson
+
 # Large model artifacts
 *.ckpt
 *.pt

@@ -45,6 +45,11 @@ data/reference/
     eaton_component_direction_v1/
     ian_alphaearth_2021.csv
     eaton_alphaearth_2024.csv
+    ian_full_stack/
+      ian_locations.csv
+      hazard_features/
+      environmental_features/
+      nonstreet_stack/
     ian_alphaearth_2021/
     eaton_alphaearth_2024/
     alphaearth_post_street_comparison/
@@ -139,18 +144,20 @@ Current spatial inventory:
 ## AlphaEarth External Validation
 
 `external_validation/` contains the portable pieces needed to reproduce the
-Ian hurricane and Eaton wildfire AlphaEarth-only validation without re-querying
-Earth Engine:
+Ian hurricane and Eaton wildfire AlphaEarth validation without re-querying
+Earth Engine, plus the first Ian non-street stack extension:
 
 - frozen split/protocol CSVs;
 - sampled 2021 Ian and 2024 Eaton AlphaEarth feature tables;
 - location tables used for Earth Engine sampling;
+- Ian hazard/environmental derived feature tables;
 - metrics, predictions, run profiles, and comparison tables.
 
 The corresponding scripts are:
 
 ```powershell
 python scripts\ian_alphaearth_validation.py
+python scripts\ian_nonstreet_stack_validation.py
 python scripts\eaton_alphaearth_validation.py
 ```
 

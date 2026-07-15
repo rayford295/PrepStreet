@@ -88,6 +88,7 @@ def build_parser() -> argparse.ArgumentParser:
     nhc_prepare.add_argument("--raw-dir", default="data/external/nhc/AL142024")
     nhc_prepare.add_argument("--processed-dir", default="data/processed/nhc/AL142024")
     nhc_prepare.add_argument("--products", nargs="+", choices=SUPPORTED_PRODUCTS, default=list(SUPPORTED_PRODUCTS))
+    nhc_prepare.add_argument("--storm-name", default="MILTON")
     nhc_prepare.add_argument("--metadata-out", default="metadata/nhc_al142024_profile.json")
 
     nhc_extended = subparsers.add_parser(
@@ -101,6 +102,7 @@ def build_parser() -> argparse.ArgumentParser:
     nhc_extended.add_argument("--cycle-start", default=DEFAULT_WSP_CYCLE_START)
     nhc_extended.add_argument("--cycle-end", default=DEFAULT_WSP_CYCLE_END)
     nhc_extended.add_argument("--inundation-mode", choices=SUPPORTED_INUNDATION_MODES, default="latest")
+    nhc_extended.add_argument("--storm-name", default="MILTON")
     nhc_extended.add_argument("--metadata-out", default="metadata/nhc_al142024_extended_profile.json")
 
     spatial = subparsers.add_parser(
@@ -389,6 +391,7 @@ def main(argv: list[str] | None = None) -> int:
             raw_dir=args.raw_dir,
             processed_dir=args.processed_dir,
             products=args.products,
+            storm_name=args.storm_name,
             metadata_out=args.metadata_out,
         )
         print(f"Prepared {payload['layers']} NHC GIS layers from {payload['download_count']} downloads.")
@@ -404,6 +407,7 @@ def main(argv: list[str] | None = None) -> int:
             cycle_start=args.cycle_start,
             cycle_end=args.cycle_end,
             inundation_mode=args.inundation_mode,
+            storm_name=args.storm_name,
             metadata_out=args.metadata_out,
         )
         print(f"Prepared {payload['download_count']} extended NHC files.")

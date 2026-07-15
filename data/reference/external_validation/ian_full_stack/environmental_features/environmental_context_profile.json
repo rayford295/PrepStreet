@@ -1,0 +1,29 @@
+{
+  "locations_csv": "data/reference/external_validation/ian_full_stack/ian_locations.csv",
+  "output_dir": "data\\reference\\external_validation\\ian_full_stack\\environmental_features",
+  "sample_count": 4078,
+  "bbox": {
+    "south": 26.413503501795066,
+    "west": -82.20782948493957,
+    "north": 26.738957394294527,
+    "east": -81.81953536510467
+  },
+  "nsi_structure_count": 200195,
+  "nsi_radius_m": 50.0,
+  "elevation_sampled": true,
+  "nlcd_sampled": true,
+  "nlcd_time": "2023-01-01T00:00:00.000Z",
+  "sources": {
+    "nsi_structures_api": "https://nsi.sec.usace.army.mil/nsiapi/structures",
+    "usgs_epqs": "https://epqs.nationalmap.gov/v1/json",
+    "mrlc_nlcd_wms": {
+      "nlcd_impervious_2023_pct": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Fractional-Impervious-Surface-Native_conus_year_data/wms",
+      "nlcd_tree_canopy_2023_pct": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_NLCD-Tree-Canopy-Native_conus_year_data/wms",
+      "nlcd_land_cover_2023_code": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wms"
+    }
+  },
+  "files": {
+    "nsi_structures": "data/reference/external_validation/ian_full_stack/environmental_features/nsi_horseshoe_beach_structures.geojson",
+    "sample_environmental_features": "data/reference/external_validation/ian_full_stack/environmental_features/sample_environmental_features.csv"
+  }
+}

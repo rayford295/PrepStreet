@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+import numpy as np
 import pandas as pd
 
 from .context import buffered_bbox, project, read_locations
@@ -32,6 +33,7 @@ NLCD_WMS_LAYERS = {
         "layer": "Land-Cover-Native_conus_year_data",
     },
 }
+EARTH_RADIUS_M = 6_371_008.8
 NLCD_LAND_COVER = {
     11: "Open Water",
     12: "Perennial Ice/Snow",
@@ -159,6 +161,96 @@ def sample_nsi_features(locations: pd.DataFrame, features: list[dict], radius_m:
         props = feature.get("properties") or {}
         structures.append({"lon": float(coords[0]), "lat": float(coords[1]), "properties": props})
 
+    if not structures:
+        return pd.DataFrame(
+            [
+                {
+                    "sample_id": item["sample_id"],
+                    "lon": float(item["lon"]),
+                    "lat": float(item["lat"]),
+                    "nearest_nsi_fd_id": "",
+                    "nearest_nsi_distance_m": "",
+                    "nearest_nsi_occupancy_type": "",
+                    "nearest_nsi_damage_category": "",
+                    "nearest_nsi_foundation_height_ft": "",
+                    "nearest_nsi_ground_elev_ft": "",
+                    "nearest_nsi_ground_elev_m": "",
+                    "nearest_nsi_num_story": "",
+                    "nearest_nsi_structure_value": "",
+                    "nsi_structures_within_50m": 0,
+                    "nsi_residential_structures_within_50m": 0,
+                    "nsi_mean_foundation_height_ft_50m": "",
+                    "nsi_mean_ground_elev_ft_50m": "",
+                    "nsi_mean_static_bfe_ft_50m": "",
+                    "nsi_total_structure_value_50m": "",
+                }
+                for _, item in locations.iterrows()
+            ]
+        )
+
+    try:
+        from sklearn.neighbors import BallTree
+    except ImportError:
+        return sample_nsi_features_bruteforce(locations, structures, radius_m)
+
+    structure_coords = np.radians([[item["lat"], item["lon"]] for item in structures])
+    location_coords = np.radians(
+        [
+            [float(item["lat"]), float(item["lon"])]
+            for _, item in locations.iterrows()
+        ]
+    )
+    tree = BallTree(structure_coords, metric="haversine")
+    nearest_dist, nearest_idx = tree.query(location_coords, k=1)
+    radius_idx, radius_dist = tree.query_radius(
+        location_coords,
+        r=radius_m / EARTH_RADIUS_M,
+        return_distance=True,
+        sort_results=True,
+    )
+
+    rows = []
+    for row_pos, (_, item) in enumerate(locations.iterrows()):
+        lon = float(item["lon"])
+        lat = float(item["lat"])
+        nearest = structures[int(nearest_idx[row_pos][0])]
+        nearest_distance_m = float(nearest_dist[row_pos][0] * EARTH_RADIUS_M)
+        nearby = [
+            (float(dist * EARTH_RADIUS_M), structures[int(index)])
+            for index, dist in zip(radius_idx[row_pos], radius_dist[row_pos])
+        ]
+        nearest_props = nearest["properties"]
+
+        rows.append(
+            {
+                "sample_id": item["sample_id"],
+                "lon": lon,
+                "lat": lat,
+                "nearest_nsi_fd_id": nearest_props.get("fd_id", ""),
+                "nearest_nsi_distance_m": round(nearest_distance_m, 2),
+                "nearest_nsi_occupancy_type": nearest_props.get("occtype", ""),
+                "nearest_nsi_damage_category": nearest_props.get("st_damcat", ""),
+                "nearest_nsi_foundation_height_ft": nearest_props.get("found_ht", ""),
+                "nearest_nsi_ground_elev_ft": nearest_props.get("ground_elv", ""),
+                "nearest_nsi_ground_elev_m": nearest_props.get("grnd_elv_m", ""),
+                "nearest_nsi_num_story": nearest_props.get("num_story", ""),
+                "nearest_nsi_structure_value": nearest_props.get("val_struct", ""),
+                "nsi_structures_within_50m": len(nearby),
+                "nsi_residential_structures_within_50m": count_matching(nearby, "st_damcat", "RES"),
+                "nsi_mean_foundation_height_ft_50m": mean_prop(nearby, "found_ht"),
+                "nsi_mean_ground_elev_ft_50m": mean_prop(nearby, "ground_elv"),
+                "nsi_mean_static_bfe_ft_50m": mean_prop(nearby, "static_bfe", invalid={-9999}),
+                "nsi_total_structure_value_50m": sum_prop(nearby, "val_struct"),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+def sample_nsi_features_bruteforce(
+    locations: pd.DataFrame,
+    structures: list[dict],
+    radius_m: float,
+) -> pd.DataFrame:
     origin_lat = float(locations["lat"].mean())
     rows = []
     for _, item in locations.iterrows():

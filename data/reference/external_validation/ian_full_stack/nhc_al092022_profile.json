@@ -1,0 +1,20 @@
+{
+  "storm_id": "AL092022",
+  "storm_name": "IAN",
+  "year": 2022,
+  "products": [
+    "best-track",
+    "forecast-5day",
+    "forecast-radii"
+  ],
+  "download_count": 134,
+  "raw_dir": "data\\reference\\external_validation\\ian_full_stack\\nhc\\AL092022\\raw",
+  "processed_dir": "data\\reference\\external_validation\\ian_full_stack\\nhc\\AL092022\\processed",
+  "layers": 398,
+  "records": 2444,
+  "official_sources": {
+    "nhc_best_track_gis": "https://www.nhc.noaa.gov/gis/archive_besttrack_results.php?id=al09&name=Hurricane+IAN&year=2022",
+    "nhc_forecast_gis_archive": "https://www.nhc.noaa.gov/gis/archive_forecast_results.php?id=al09&year=2022",
+    "nhc_advisory_archive": "https://www.nhc.noaa.gov/archive/2022/IAN.shtml"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "ian-nonstreet-stack-validation-v1",
+  "split_dir": "data/reference/external_validation/ian_hurricane_original",
+  "environmental_csv": "data/reference/external_validation/ian_full_stack/environmental_features/sample_environmental_features.csv",
+  "hazard_csv": "data/reference/external_validation/ian_full_stack/hazard_features/sample_hazard_features.csv",
+  "alphaearth_csv": "data/reference/external_validation/ian_alphaearth_2021.csv",
+  "output_dir": "data/reference/external_validation/ian_full_stack/nonstreet_stack",
+  "seed": 13,
+  "n_samples": 4078,
+  "split_counts": {
+    "train": 3253,
+    "val": 410,
+    "test": 415
+  },
+  "class_order": [
+    "mild",
+    "Moderate",
+    "Severe"
+  ],
+  "files": {
+    "metrics": "data/reference/external_validation/ian_full_stack/nonstreet_stack/metrics.csv",
+    "predictions": "data/reference/external_validation/ian_full_stack/nonstreet_stack/predictions.csv",
+    "feature_inventory": "data/reference/external_validation/ian_full_stack/nonstreet_stack/feature_inventory.csv",
+    "val_selected_test_metrics": "data/reference/external_validation/ian_full_stack/nonstreet_stack/val_selected_test_metrics.csv",
+    "summary": "data/reference/external_validation/ian_full_stack/nonstreet_stack/summary.md"
+  }
+}
