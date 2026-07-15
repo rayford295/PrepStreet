@@ -1,0 +1,16 @@
+{
+  "schema_version": "eaton-component-direction-confirmation-commitment-v1",
+  "protocol_version": "eaton-component-direction-v1",
+  "role": "spatial_confirmation",
+  "status": "UNSCORED_RESERVED_SAME_EVENT_SPATIAL_CONFIRMATION",
+  "external_event_confirmation": false,
+  "manifest_sha256": "3f7cd19f6afe55bbb761c7a44e6e6dfeea31744fe84d0665c597388629cdcbfe",
+  "row_count": 5484,
+  "spatial_block_count": 159,
+  "class_counts": {
+    "0": 2613,
+    "1": 65,
+    "2": 2806
+  },
+  "use_policy": "Do not infer or annotate signed confirmation disagreements until the model, ensemble, annotation codebook, power gate, estimator, and hashes are frozen."
+}

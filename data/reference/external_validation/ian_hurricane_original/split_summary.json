@@ -1,0 +1,43 @@
+{
+  "dataset": "CVIAN",
+  "task": "original",
+  "split_strategy": "spatial-block",
+  "seed": 42,
+  "spatial_grid_degrees": 0.005,
+  "spatial_buffer_m": 25.0,
+  "buffer_exclusion_rows": 43,
+  "buffer_exclusion_counts": {
+    "train": 36,
+    "val": 7
+  },
+  "georeference_source": "C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\IAN_hurricane\\georeferenced\\pairs_georeferenced.csv",
+  "total_rows": 4078,
+  "split_rows": {
+    "train": 3253,
+    "val": 410,
+    "test": 415
+  },
+  "split_label_counts": {
+    "train": {
+      "1": 1202,
+      "0": 1122,
+      "2": 929
+    },
+    "val": {
+      "1": 161,
+      "0": 132,
+      "2": 117
+    },
+    "test": {
+      "1": 159,
+      "0": 140,
+      "2": 116
+    }
+  },
+  "unique_mapillary_ids": 4121,
+  "unique_sequences": 194,
+  "unique_spatial_blocks": 248,
+  "sequence_overlap_groups": 41,
+  "spatial_block_overlap_groups": 0,
+  "active_group_overlap_groups": 0
+}

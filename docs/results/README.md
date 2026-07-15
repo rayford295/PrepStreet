@@ -28,6 +28,7 @@ outputs/
 | Date | Run | Summary | Local output directory | Status |
 | --- | --- | --- | --- | --- |
 | 2026-07-03 | `baseline_initial_full` | [20260703_initial_baselines.md](20260703_initial_baselines.md) | `outputs/experiments/baseline_initial_full` | Completed |
+| 2026-07-15 | `alphaearth_external_validation` | [alphaearth_external_validation.md](alphaearth_external_validation.md) | `data/reference/external_validation` | Completed |
 
 ## What Gets Committed
 

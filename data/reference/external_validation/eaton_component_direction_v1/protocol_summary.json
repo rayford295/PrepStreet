@@ -1,0 +1,158 @@
+{
+  "schema_version": "eaton-component-direction-spatial-summary-v1",
+  "protocol_version": "eaton-component-direction-v1",
+  "event_id": "eaton_fire_2025",
+  "research_question": "Among Eaton structures with street-overhead ordinal-severity disagreement, does damaged-component dominance together with view-specific damage assessability predict the signed disagreement direction?",
+  "joined_manifest": "C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\Altadena_Images\\Eaton_Fire_attachments_index_output\\dins_field_join\\eaton_manifest_with_dins.csv",
+  "joined_manifest_sha256": "c413c272a761b0c25269bab1158438b28f2f3727cb8bfdd7edab42d0b281ffcf",
+  "dataset_root": "C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\Altadena_Images\\Eaton_Fire_attachments_index_output",
+  "protocol_config": "C:\\Users\\user\\Documents\\New project\\CrossViewGate\\configs\\eaton_component_direction_v1.json",
+  "protocol_config_sha256": "79bfc18f3e8d690ace9d460e7fada1c23c032e75da9dc18006c96e0033eadbb9",
+  "canonical_rows_before_buffer": 18291,
+  "source_exclusion_rows": 1489,
+  "buffer_exclusion_rows": 3234,
+  "role_rows": {
+    "model_fit": 6755,
+    "model_validation": 1284,
+    "study_development": 1534,
+    "spatial_confirmation": 5484
+  },
+  "role_structures": {
+    "model_fit": 6755,
+    "model_validation": 1284,
+    "study_development": 1534,
+    "spatial_confirmation": 5484
+  },
+  "role_spatial_blocks": {
+    "model_fit": 349,
+    "model_validation": 30,
+    "study_development": 28,
+    "spatial_confirmation": 159
+  },
+  "role_class_counts": {
+    "model_fit": {
+      "0": 3280,
+      "1": 77,
+      "2": 3398
+    },
+    "model_validation": {
+      "0": 606,
+      "1": 19,
+      "2": 659
+    },
+    "study_development": {
+      "0": 700,
+      "1": 19,
+      "2": 815
+    },
+    "spatial_confirmation": {
+      "0": 2613,
+      "1": 65,
+      "2": 2806
+    }
+  },
+  "role_manifest_sha256": {
+    "model_fit": "84b002563f1a9fc7a77e17037c74277c53dc3f18f724474a57f62a5f921a9dd7",
+    "model_validation": "fa060bae1e1949c0d427407c5b0acc197e318aeca2e61194d02c01b2da4c3240",
+    "study_development": "ae90bae3676911325df1086ab582a80f5f481e09c35e32b547e221eb10ca98f7",
+    "spatial_confirmation": "3f7cd19f6afe55bbb761c7a44e6e6dfeea31744fe84d0665c597388629cdcbfe"
+  },
+  "media_hash_ledger_sha256": "8f539f045cd3b986e72f76159bffb32b514889e1b99eeeaa3283f12340c3dbda",
+  "pairwise_role_audit": [
+    {
+      "left_role": "model_fit",
+      "right_role": "model_validation",
+      "pair_id_overlap": 0,
+      "dependency_group_overlap": 0,
+      "spatial_block_overlap": 0,
+      "street_media_sha_overlap": 0,
+      "remote_media_sha_overlap": 0,
+      "overlapping_remote_crop_pairs": 0,
+      "minimum_same_tile_crop_center_distance_px": 684.0621316810337,
+      "minimum_distance_m": 50.00436916989558,
+      "strictly_beyond_buffer": true
+    },
+    {
+      "left_role": "model_fit",
+      "right_role": "study_development",
+      "pair_id_overlap": 0,
+      "dependency_group_overlap": 0,
+      "spatial_block_overlap": 0,
+      "street_media_sha_overlap": 0,
+      "remote_media_sha_overlap": 0,
+      "overlapping_remote_crop_pairs": 0,
+      "minimum_same_tile_crop_center_distance_px": 670.2037003777284,
+      "minimum_distance_m": 50.045564329002936,
+      "strictly_beyond_buffer": true
+    },
+    {
+      "left_role": "model_fit",
+      "right_role": "spatial_confirmation",
+      "pair_id_overlap": 0,
+      "dependency_group_overlap": 0,
+      "spatial_block_overlap": 0,
+      "street_media_sha_overlap": 0,
+      "remote_media_sha_overlap": 0,
+      "overlapping_remote_crop_pairs": 0,
+      "minimum_same_tile_crop_center_distance_px": 669.1673931087796,
+      "minimum_distance_m": 50.01590037918212,
+      "strictly_beyond_buffer": true
+    },
+    {
+      "left_role": "model_validation",
+      "right_role": "study_development",
+      "pair_id_overlap": 0,
+      "dependency_group_overlap": 0,
+      "spatial_block_overlap": 0,
+      "street_media_sha_overlap": 0,
+      "remote_media_sha_overlap": 0,
+      "overlapping_remote_crop_pairs": 0,
+      "minimum_same_tile_crop_center_distance_px": 674.184692795676,
+      "minimum_distance_m": 50.07579718952307,
+      "strictly_beyond_buffer": true
+    },
+    {
+      "left_role": "model_validation",
+      "right_role": "spatial_confirmation",
+      "pair_id_overlap": 0,
+      "dependency_group_overlap": 0,
+      "spatial_block_overlap": 0,
+      "street_media_sha_overlap": 0,
+      "remote_media_sha_overlap": 0,
+      "overlapping_remote_crop_pairs": 0,
+      "minimum_same_tile_crop_center_distance_px": 669.0119580396154,
+      "minimum_distance_m": 50.13861728370388,
+      "strictly_beyond_buffer": true
+    },
+    {
+      "left_role": "study_development",
+      "right_role": "spatial_confirmation",
+      "pair_id_overlap": 0,
+      "dependency_group_overlap": 0,
+      "spatial_block_overlap": 0,
+      "street_media_sha_overlap": 0,
+      "remote_media_sha_overlap": 0,
+      "overlapping_remote_crop_pairs": 0,
+      "minimum_same_tile_crop_center_distance_px": 675.5005551441094,
+      "minimum_distance_m": 50.22894976512771,
+      "strictly_beyond_buffer": true
+    }
+  ],
+  "confirmation_commitment": {
+    "schema_version": "eaton-component-direction-confirmation-commitment-v1",
+    "protocol_version": "eaton-component-direction-v1",
+    "role": "spatial_confirmation",
+    "status": "UNSCORED_RESERVED_SAME_EVENT_SPATIAL_CONFIRMATION",
+    "external_event_confirmation": false,
+    "manifest_sha256": "3f7cd19f6afe55bbb761c7a44e6e6dfeea31744fe84d0665c597388629cdcbfe",
+    "row_count": 5484,
+    "spatial_block_count": 159,
+    "class_counts": {
+      "0": 2613,
+      "1": 65,
+      "2": 2806
+    },
+    "use_policy": "Do not infer or annotate signed confirmation disagreements until the model, ensemble, annotation codebook, power gate, estimator, and hashes are frozen."
+  },
+  "analysis_status": "PROTOCOL_READY_CONFIRMATION_UNTOUCHED"
+}

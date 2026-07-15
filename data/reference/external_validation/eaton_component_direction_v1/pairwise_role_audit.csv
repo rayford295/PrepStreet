@@ -1,0 +1,7 @@
+left_role,right_role,pair_id_overlap,dependency_group_overlap,spatial_block_overlap,street_media_sha_overlap,remote_media_sha_overlap,overlapping_remote_crop_pairs,minimum_same_tile_crop_center_distance_px,minimum_distance_m,strictly_beyond_buffer
+model_fit,model_validation,0,0,0,0,0,0,684.0621316810337,50.00436916989558,True
+model_fit,study_development,0,0,0,0,0,0,670.2037003777284,50.045564329002936,True
+model_fit,spatial_confirmation,0,0,0,0,0,0,669.1673931087796,50.01590037918212,True
+model_validation,study_development,0,0,0,0,0,0,674.184692795676,50.07579718952307,True
+model_validation,spatial_confirmation,0,0,0,0,0,0,669.0119580396154,50.13861728370388,True
+study_development,spatial_confirmation,0,0,0,0,0,0,675.5005551441094,50.22894976512771,True

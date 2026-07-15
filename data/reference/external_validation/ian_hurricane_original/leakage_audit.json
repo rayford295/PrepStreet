@@ -1,0 +1,251 @@
+{
+  "datasets": [
+    {
+      "label": "ian_hurricane_original",
+      "split_row_counts": {
+        "train": 3253,
+        "val": 410,
+        "test": 415
+      },
+      "group_columns": [
+        "spatial_block_id"
+      ],
+      "group_audits": {
+        "spatial_block_id": {
+          "column": "spatial_block_id",
+          "available": true,
+          "complete": true,
+          "missing_splits": [],
+          "empty_splits": [],
+          "splits": {
+            "train": {
+              "row_count": 3253,
+              "valid_group_sample_count": 3253,
+              "missing_group_sample_count": 0,
+              "unique_group_count": 234,
+              "column_missing": false
+            },
+            "val": {
+              "row_count": 410,
+              "valid_group_sample_count": 410,
+              "missing_group_sample_count": 0,
+              "unique_group_count": 7,
+              "column_missing": false
+            },
+            "test": {
+              "row_count": 415,
+              "valid_group_sample_count": 415,
+              "missing_group_sample_count": 0,
+              "unique_group_count": 6,
+              "column_missing": false
+            }
+          },
+          "pairs": {
+            "train_val": {
+              "splits": [
+                "train",
+                "val"
+              ],
+              "available": true,
+              "missing_splits": [],
+              "empty_splits": [],
+              "valid_group_sample_count_by_split": {
+                "train": 3253,
+                "val": 410
+              },
+              "overlap_group_count": 0,
+              "overlap_sample_count": 0,
+              "overlap_sample_count_by_split": {
+                "train": 0,
+                "val": 0
+              },
+              "example_groups": [],
+              "leakage_found": false
+            },
+            "train_test": {
+              "splits": [
+                "train",
+                "test"
+              ],
+              "available": true,
+              "missing_splits": [],
+              "empty_splits": [],
+              "valid_group_sample_count_by_split": {
+                "train": 3253,
+                "test": 415
+              },
+              "overlap_group_count": 0,
+              "overlap_sample_count": 0,
+              "overlap_sample_count_by_split": {
+                "train": 0,
+                "test": 0
+              },
+              "example_groups": [],
+              "leakage_found": false
+            },
+            "val_test": {
+              "splits": [
+                "val",
+                "test"
+              ],
+              "available": true,
+              "missing_splits": [],
+              "empty_splits": [],
+              "valid_group_sample_count_by_split": {
+                "val": 410,
+                "test": 415
+              },
+              "overlap_group_count": 0,
+              "overlap_sample_count": 0,
+              "overlap_sample_count_by_split": {
+                "val": 0,
+                "test": 0
+              },
+              "example_groups": [],
+              "leakage_found": false
+            }
+          },
+          "leakage_found": false
+        }
+      },
+      "spatial_audit": {
+        "enabled": true,
+        "coordinate_columns": {
+          "latitude": "latitude",
+          "longitude": "longitude"
+        },
+        "threshold_m": 25.0,
+        "splits": {
+          "train": {
+            "row_count": 3253,
+            "valid_coordinate_count": 3253,
+            "invalid_coordinate_count": 0,
+            "missing_columns": []
+          },
+          "val": {
+            "row_count": 410,
+            "valid_coordinate_count": 410,
+            "invalid_coordinate_count": 0,
+            "missing_columns": []
+          },
+          "test": {
+            "row_count": 415,
+            "valid_coordinate_count": 415,
+            "invalid_coordinate_count": 0,
+            "missing_columns": []
+          }
+        },
+        "pairs": {
+          "train_val": {
+            "splits": [
+              "train",
+              "val"
+            ],
+            "available": true,
+            "valid_coordinate_count_by_split": {
+              "train": 3253,
+              "val": 410
+            },
+            "minimum_distance_m": 25.374136434106354,
+            "nearest_distance_by_split": {
+              "train": {
+                "minimum_m": 25.374136434106354,
+                "median_m": 1113.1495436920982,
+                "maximum_m": 18170.11643738922
+              },
+              "val": {
+                "minimum_m": 25.374136434106354,
+                "median_m": 133.76026156658025,
+                "maximum_m": 884.5991109870452
+              }
+            },
+            "threshold_m": 25.0,
+            "within_threshold_pair_count": 0,
+            "within_threshold_sample_count": 0,
+            "within_threshold_sample_count_by_split": {
+              "train": 0,
+              "val": 0
+            },
+            "leakage_found": false
+          },
+          "train_test": {
+            "splits": [
+              "train",
+              "test"
+            ],
+            "available": true,
+            "valid_coordinate_count_by_split": {
+              "train": 3253,
+              "test": 415
+            },
+            "minimum_distance_m": 25.19155417386509,
+            "nearest_distance_by_split": {
+              "train": {
+                "minimum_m": 25.19155417386509,
+                "median_m": 1101.0795014559988,
+                "maximum_m": 30252.20056605599
+              },
+              "test": {
+                "minimum_m": 25.19155417386509,
+                "median_m": 168.39853748917758,
+                "maximum_m": 650.8401615025049
+              }
+            },
+            "threshold_m": 25.0,
+            "within_threshold_pair_count": 0,
+            "within_threshold_sample_count": 0,
+            "within_threshold_sample_count_by_split": {
+              "train": 0,
+              "test": 0
+            },
+            "leakage_found": false
+          },
+          "val_test": {
+            "splits": [
+              "val",
+              "test"
+            ],
+            "available": true,
+            "valid_coordinate_count_by_split": {
+              "val": 410,
+              "test": 415
+            },
+            "minimum_distance_m": 26.25735136563018,
+            "nearest_distance_by_split": {
+              "val": {
+                "minimum_m": 26.25735136563018,
+                "median_m": 336.588457758769,
+                "maximum_m": 14853.319756086674
+              },
+              "test": {
+                "minimum_m": 26.25735136563018,
+                "median_m": 353.8893822251608,
+                "maximum_m": 5900.369682921949
+              }
+            },
+            "threshold_m": 25.0,
+            "within_threshold_pair_count": 0,
+            "within_threshold_sample_count": 0,
+            "within_threshold_sample_count_by_split": {
+              "val": 0,
+              "test": 0
+            },
+            "leakage_found": false
+          }
+        },
+        "available": true,
+        "complete": true,
+        "leakage_found": false
+      },
+      "audit_complete": true,
+      "leakage_found": false,
+      "split_paths": {
+        "train": "data\\splits\\ian_hurricane_original\\train.csv",
+        "val": "data\\splits\\ian_hurricane_original\\val.csv",
+        "test": "data\\splits\\ian_hurricane_original\\test.csv"
+      }
+    }
+  ],
+  "leakage_found": false,
+  "audit_complete": true
+}

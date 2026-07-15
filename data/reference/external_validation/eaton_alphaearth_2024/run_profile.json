@@ -1,0 +1,17 @@
+{
+  "schema_version": "eaton-alphaearth-validation-v1",
+  "feature_set": "alphaearth_overhead",
+  "split_dir": "data/reference/external_validation/eaton_component_direction_v1",
+  "features_csv": "data/reference/external_validation/eaton_alphaearth_2024.csv",
+  "output_dir": "data/reference/external_validation/eaton_alphaearth_2024",
+  "embedding_year": 2024,
+  "seed": 13,
+  "n_samples": 15057,
+  "n_feature_columns": 128,
+  "missing_rows": 0,
+  "files": {
+    "metrics": "data/reference/external_validation/eaton_alphaearth_2024/metrics.csv",
+    "predictions": "data/reference/external_validation/eaton_alphaearth_2024/predictions.csv",
+    "summary": "data/reference/external_validation/eaton_alphaearth_2024/summary.md"
+  }
+}

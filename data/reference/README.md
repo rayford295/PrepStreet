@@ -40,6 +40,14 @@ data/reference/
     label_audit_profile.json
   modeling_features/
     sample_hazard_features.csv
+  external_validation/
+    ian_hurricane_original/
+    eaton_component_direction_v1/
+    ian_alphaearth_2021.csv
+    eaton_alphaearth_2024.csv
+    ian_alphaearth_2021/
+    eaton_alphaearth_2024/
+    alphaearth_post_street_comparison/
 ```
 
 Raw street-view PNG files are intentionally not included. They remain in the local dataset root:
@@ -127,6 +135,28 @@ Current spatial inventory:
 | Environmental feature rows | 2,556 |
 | Spatial split rows | 2,556 |
 | Street-segment risk rows | 45 |
+
+## AlphaEarth External Validation
+
+`external_validation/` contains the portable pieces needed to reproduce the
+Ian hurricane and Eaton wildfire AlphaEarth-only validation without re-querying
+Earth Engine:
+
+- frozen split/protocol CSVs;
+- sampled 2021 Ian and 2024 Eaton AlphaEarth feature tables;
+- location tables used for Earth Engine sampling;
+- metrics, predictions, run profiles, and comparison tables.
+
+The corresponding scripts are:
+
+```powershell
+python scripts\ian_alphaearth_validation.py
+python scripts\eaton_alphaearth_validation.py
+```
+
+See `docs/alphaearth_api_usage.md` and
+`docs/results/alphaearth_external_validation.md` for project setup,
+leakage rules, and interpretation.
 
 ## Sources
 

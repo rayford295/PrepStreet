@@ -1,0 +1,1490 @@
+pair_id,category,exclusion_reason
+sample_00074,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_00074\street_view.jpg
+sample_02296,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_02296\street_view.jpg
+sample_02297,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_02297\street_view.jpg
+sample_02298,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_02298\street_view.jpg
+sample_02854,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_02854\street_view.jpg
+sample_02855,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_02855\street_view.jpg
+sample_02856,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_02856\street_view.jpg
+sample_02857,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_02857\street_view.jpg
+sample_02858,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_02858\street_view.jpg
+sample_03699,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_03699\street_view.jpg
+sample_03746,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_03746\street_view.jpg
+sample_04099,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04099\street_view.jpg
+sample_04252,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04252\street_view.jpg
+sample_04279,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04279\street_view.jpg
+sample_04306,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04306\street_view.jpg
+sample_04491,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04491\street_view.jpg
+sample_04492,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04492\street_view.jpg
+sample_04493,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04493\street_view.jpg
+sample_04494,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04494\street_view.jpg
+sample_04693,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_04693\street_view.jpg
+sample_05106,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_05106\street_view.jpg
+sample_06732,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_06732\street_view.jpg
+sample_06943,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_06943\street_view.jpg
+sample_08061,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_08061\street_view.jpg
+sample_08062,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_08062\street_view.jpg
+sample_08087,Destroyed (>50%),unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_08087\remote_sensing.jpg
+sample_08088,Destroyed (>50%),unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_08088\remote_sensing.jpg
+sample_08089,Destroyed (>50%),unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_08089\remote_sensing.jpg
+sample_08332,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_08332\street_view.jpg
+sample_08954,Destroyed (>50%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_08954\street_view.jpg
+sample_09437,Destroyed (>50%),unusable_media:FileNotFoundError:blank media path
+sample_09438,Destroyed (>50%),unusable_media:FileNotFoundError:blank media path
+sample_09585,Major (26-50%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09585\street_view.jpg
+sample_09630,Major (26-50%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09630\street_view.jpg
+sample_09650,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09650\street_view.jpg
+sample_09651,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09651\street_view.jpg
+sample_09687,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09687\street_view.jpg
+sample_09741,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09741\street_view.jpg
+sample_09742,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09742\street_view.jpg
+sample_09777,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09777\street_view.jpg
+sample_09854,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09854\street_view.jpg
+sample_09855,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09855\street_view.jpg
+sample_09880,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09880\street_view.jpg
+sample_09898,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09898\street_view.jpg
+sample_09899,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09899\street_view.jpg
+sample_09900,Minor (10-25%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09900\street_view.jpg
+sample_09996,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_09996\street_view.jpg
+sample_10067,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10067\street_view.jpg
+sample_10085,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10085\street_view.jpg
+sample_10087,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10087\street_view.jpg
+sample_10114,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10114\street_view.jpg
+sample_10135,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10135\street_view.jpg
+sample_10137,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10137\street_view.jpg
+sample_10145,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10145\street_view.jpg
+sample_10147,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10147\street_view.jpg
+sample_10162,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10162\street_view.jpg
+sample_10231,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10231\street_view.jpg
+sample_10267,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10267\street_view.jpg
+sample_10315,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10315\street_view.jpg
+sample_10342,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10342\street_view.jpg
+sample_10368,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10368\street_view.jpg
+sample_10370,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10370\street_view.jpg
+sample_10388,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10388\street_view.jpg
+sample_10404,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10404\street_view.jpg
+sample_10451,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10451\street_view.jpg
+sample_10452,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10452\street_view.jpg
+sample_10462,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10462\street_view.jpg
+sample_10463,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10463\street_view.jpg
+sample_10466,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10466\street_view.jpg
+sample_10486,Affected (1-9%),unusable_media:UnidentifiedImageError:cannot identify image file 'C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\Altadena_Images\\Eaton_Fire_attachments_index_output\\dataset\\sample_10486\\street_view.jpg'
+sample_10601,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10601\street_view.jpg
+sample_10635,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10635\street_view.jpg
+sample_10662,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10662\street_view.jpg
+sample_10934,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10934\street_view.jpg
+sample_10947,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10947\street_view.jpg
+sample_10990,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_10990\street_view.jpg
+sample_11002,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11002\street_view.jpg
+sample_11009,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11009\street_view.jpg
+sample_11018,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11018\street_view.jpg
+sample_11107,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11107\street_view.jpg
+sample_11158,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11158\street_view.jpg
+sample_11163,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11163\street_view.jpg
+sample_11165,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11165\street_view.jpg
+sample_11187,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11187\street_view.jpg
+sample_11220,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11220\street_view.jpg
+sample_11270,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11270\street_view.jpg
+sample_11395,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11395\street_view.jpg
+sample_11439,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11439\street_view.jpg
+sample_11481,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11481\street_view.jpg
+sample_11539,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11539\street_view.jpg
+sample_11624,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11624\street_view.jpg
+sample_11636,Affected (1-9%),unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11636\street_view.jpg
+sample_11667,Affected (1-9%),unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11667\remote_sensing.jpg
+sample_11668,Affected (1-9%),unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11668\remote_sensing.jpg
+sample_11671,Affected (1-9%),unusable_media:FileNotFoundError:blank media path
+sample_11672,Affected (1-9%),unusable_media:FileNotFoundError:blank media path
+sample_11707,Affected (1-9%),unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11707\remote_sensing.jpg
+sample_11708,Affected (1-9%),unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_11708\remote_sensing.jpg
+sample_11767,Inaccessible,non_ordinal_inaccessible
+sample_11768,Inaccessible,non_ordinal_inaccessible
+sample_11769,Inaccessible,non_ordinal_inaccessible
+sample_11770,Inaccessible,non_ordinal_inaccessible
+sample_11771,Inaccessible,non_ordinal_inaccessible
+sample_11772,Inaccessible,non_ordinal_inaccessible
+sample_11773,Inaccessible,non_ordinal_inaccessible
+sample_11774,Inaccessible,non_ordinal_inaccessible
+sample_11775,Inaccessible,non_ordinal_inaccessible
+sample_11776,Inaccessible,non_ordinal_inaccessible
+sample_11777,Inaccessible,non_ordinal_inaccessible
+sample_11778,Inaccessible,non_ordinal_inaccessible
+sample_11779,Inaccessible,non_ordinal_inaccessible
+sample_11780,Inaccessible,non_ordinal_inaccessible
+sample_11781,Inaccessible,non_ordinal_inaccessible
+sample_11782,Inaccessible,non_ordinal_inaccessible
+sample_11783,Inaccessible,non_ordinal_inaccessible
+sample_11784,Inaccessible,non_ordinal_inaccessible
+sample_11785,Inaccessible,non_ordinal_inaccessible
+sample_11786,Inaccessible,non_ordinal_inaccessible
+sample_11787,Inaccessible,non_ordinal_inaccessible
+sample_11788,Inaccessible,non_ordinal_inaccessible
+sample_11789,Inaccessible,non_ordinal_inaccessible
+sample_11790,Inaccessible,non_ordinal_inaccessible
+sample_11791,Inaccessible,non_ordinal_inaccessible
+sample_11792,Inaccessible,non_ordinal_inaccessible
+sample_11793,Inaccessible,non_ordinal_inaccessible
+sample_11794,Inaccessible,non_ordinal_inaccessible
+sample_11795,Inaccessible,non_ordinal_inaccessible
+sample_11796,Inaccessible,non_ordinal_inaccessible
+sample_11797,Inaccessible,non_ordinal_inaccessible
+sample_11798,Inaccessible,non_ordinal_inaccessible
+sample_11799,Inaccessible,non_ordinal_inaccessible
+sample_12096,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_12096\street_view.jpg
+sample_12352,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_12352\street_view.jpg
+sample_12506,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_12506\street_view.jpg
+sample_12646,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_12646\street_view.jpg
+sample_12817,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_12817\street_view.jpg
+sample_12930,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_12930\street_view.jpg
+sample_13468,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_13468\street_view.jpg
+sample_14091,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_14091\street_view.jpg
+sample_14375,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_14375\street_view.jpg
+sample_14529,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_14529\street_view.jpg
+sample_15416,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_15416\street_view.jpg
+sample_15604,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_15604\street_view.jpg
+sample_15643,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_15643\street_view.jpg
+sample_15975,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_15975\street_view.jpg
+sample_16103,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16103\street_view.jpg
+sample_16248,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16248\street_view.jpg
+sample_16520,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16520\street_view.jpg
+sample_16521,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16521\street_view.jpg
+sample_16805,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16805\street_view.jpg
+sample_16946,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16946\street_view.jpg
+sample_16959,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16959\street_view.jpg
+sample_16960,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16960\street_view.jpg
+sample_16961,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16961\street_view.jpg
+sample_16962,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16962\street_view.jpg
+sample_16964,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_16964\street_view.jpg
+sample_17031,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_17031\street_view.jpg
+sample_17035,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_17035\street_view.jpg
+sample_17039,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_17039\street_view.jpg
+sample_17896,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_17896\street_view.jpg
+sample_17900,No Damage,unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_17900\remote_sensing.jpg
+sample_17976,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_17976\street_view.jpg
+sample_17998,No Damage,unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_17998\remote_sensing.jpg
+sample_18050,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=6 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_18050\street_view.jpg
+sample_18069,No Damage,unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_18069\remote_sensing.jpg
+sample_18073,No Damage,unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_18073\remote_sensing.jpg
+sample_18074,No Damage,unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_18074\remote_sensing.jpg
+sample_18353,No Damage,unusable_media:ValueError:non-upright EXIF Orientation=3 is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_18353\street_view.jpg
+sample_18371,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18372,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18373,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18374,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18375,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18376,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18377,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18378,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18379,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18380,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18381,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18382,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18386,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18387,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18388,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18389,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18390,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18391,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18392,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18393,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18620,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18621,No Damage,unusable_media:FileNotFoundError:blank media path
+sample_18622,No Damage,unusable_media:ValueError:constant-content media is excluded: disaster-dataset-Yifan-all\Altadena_Images\Eaton_Fire_attachments_index_output\dataset\sample_18622\remote_sensing.jpg
+sample_11426,Affected (1-9%),noncanonical_structure_attachment
+sample_12614,No Damage,noncanonical_structure_attachment
+sample_11673,Affected (1-9%),noncanonical_structure_attachment
+sample_11612,Affected (1-9%),noncanonical_structure_attachment
+sample_10826,Affected (1-9%),noncanonical_structure_attachment
+sample_03109,Destroyed (>50%),noncanonical_structure_attachment
+sample_09783,Minor (10-25%),noncanonical_structure_attachment
+sample_11744,Affected (1-9%),noncanonical_structure_attachment
+sample_11183,Affected (1-9%),noncanonical_structure_attachment
+sample_09803,Minor (10-25%),noncanonical_structure_attachment
+sample_10291,Affected (1-9%),noncanonical_structure_attachment
+sample_10907,Affected (1-9%),noncanonical_structure_attachment
+sample_11095,Affected (1-9%),noncanonical_structure_attachment
+sample_10853,Affected (1-9%),noncanonical_structure_attachment
+sample_10424,Affected (1-9%),noncanonical_structure_attachment
+sample_10425,Affected (1-9%),noncanonical_structure_attachment
+sample_09710,Minor (10-25%),noncanonical_structure_attachment
+sample_09711,Minor (10-25%),noncanonical_structure_attachment
+sample_09953,Minor (10-25%),noncanonical_structure_attachment
+sample_10119,Affected (1-9%),noncanonical_structure_attachment
+sample_10777,Affected (1-9%),noncanonical_structure_attachment
+sample_09920,Minor (10-25%),noncanonical_structure_attachment
+sample_10672,Affected (1-9%),noncanonical_structure_attachment
+sample_10851,Affected (1-9%),noncanonical_structure_attachment
+sample_09503,Major (26-50%),noncanonical_structure_attachment
+sample_09504,Major (26-50%),noncanonical_structure_attachment
+sample_09776,Minor (10-25%),noncanonical_structure_attachment
+sample_13744,No Damage,noncanonical_structure_attachment
+sample_09850,Minor (10-25%),noncanonical_structure_attachment
+sample_11350,Affected (1-9%),noncanonical_structure_attachment
+sample_11690,Affected (1-9%),noncanonical_structure_attachment
+sample_10650,Affected (1-9%),noncanonical_structure_attachment
+sample_10347,Affected (1-9%),noncanonical_structure_attachment
+sample_10348,Affected (1-9%),noncanonical_structure_attachment
+sample_09914,Minor (10-25%),noncanonical_structure_attachment
+sample_10955,Affected (1-9%),noncanonical_structure_attachment
+sample_14653,No Damage,noncanonical_structure_attachment
+sample_14654,No Damage,noncanonical_structure_attachment
+sample_14968,No Damage,noncanonical_structure_attachment
+sample_11209,Affected (1-9%),noncanonical_structure_attachment
+sample_11195,Affected (1-9%),noncanonical_structure_attachment
+sample_10582,Affected (1-9%),noncanonical_structure_attachment
+sample_10889,Affected (1-9%),noncanonical_structure_attachment
+sample_09801,Minor (10-25%),noncanonical_structure_attachment
+sample_10003,Affected (1-9%),noncanonical_structure_attachment
+sample_11726,Affected (1-9%),noncanonical_structure_attachment
+sample_11580,Affected (1-9%),noncanonical_structure_attachment
+sample_10512,Affected (1-9%),noncanonical_structure_attachment
+sample_10513,Affected (1-9%),noncanonical_structure_attachment
+sample_11714,Affected (1-9%),noncanonical_structure_attachment
+sample_09884,Minor (10-25%),noncanonical_structure_attachment
+sample_11723,Affected (1-9%),noncanonical_structure_attachment
+sample_10099,Affected (1-9%),noncanonical_structure_attachment
+sample_10101,Affected (1-9%),noncanonical_structure_attachment
+sample_10100,Affected (1-9%),noncanonical_structure_attachment
+sample_10500,Affected (1-9%),noncanonical_structure_attachment
+sample_10572,Affected (1-9%),noncanonical_structure_attachment
+sample_14852,No Damage,noncanonical_structure_attachment
+sample_14664,No Damage,noncanonical_structure_attachment
+sample_14665,No Damage,noncanonical_structure_attachment
+sample_14666,No Damage,noncanonical_structure_attachment
+sample_10465,Affected (1-9%),noncanonical_structure_attachment
+sample_10467,Affected (1-9%),noncanonical_structure_attachment
+sample_10468,Affected (1-9%),noncanonical_structure_attachment
+sample_11410,Affected (1-9%),noncanonical_structure_attachment
+sample_10313,Affected (1-9%),noncanonical_structure_attachment
+sample_11566,Affected (1-9%),noncanonical_structure_attachment
+sample_08622,Destroyed (>50%),noncanonical_structure_attachment
+sample_10117,Affected (1-9%),noncanonical_structure_attachment
+sample_11716,Affected (1-9%),noncanonical_structure_attachment
+sample_10798,Affected (1-9%),noncanonical_structure_attachment
+sample_10233,Affected (1-9%),noncanonical_structure_attachment
+sample_09830,Minor (10-25%),noncanonical_structure_attachment
+sample_11367,Affected (1-9%),noncanonical_structure_attachment
+sample_10194,Affected (1-9%),noncanonical_structure_attachment
+sample_10558,Affected (1-9%),noncanonical_structure_attachment
+sample_11252,Affected (1-9%),noncanonical_structure_attachment
+sample_14656,No Damage,noncanonical_structure_attachment
+sample_14657,No Damage,noncanonical_structure_attachment
+sample_14658,No Damage,noncanonical_structure_attachment
+sample_14659,No Damage,noncanonical_structure_attachment
+sample_11328,Affected (1-9%),noncanonical_structure_attachment
+sample_10269,Affected (1-9%),noncanonical_structure_attachment
+sample_11487,Affected (1-9%),noncanonical_structure_attachment
+sample_11111,Affected (1-9%),noncanonical_structure_attachment
+sample_09894,Minor (10-25%),noncanonical_structure_attachment
+sample_10932,Affected (1-9%),noncanonical_structure_attachment
+sample_10734,Affected (1-9%),noncanonical_structure_attachment
+sample_11317,Affected (1-9%),noncanonical_structure_attachment
+sample_11318,Affected (1-9%),noncanonical_structure_attachment
+sample_10475,Affected (1-9%),noncanonical_structure_attachment
+sample_11242,Affected (1-9%),noncanonical_structure_attachment
+sample_10295,Affected (1-9%),noncanonical_structure_attachment
+sample_10802,Affected (1-9%),noncanonical_structure_attachment
+sample_10803,Affected (1-9%),noncanonical_structure_attachment
+sample_10804,Affected (1-9%),noncanonical_structure_attachment
+sample_10805,Affected (1-9%),noncanonical_structure_attachment
+sample_11531,Affected (1-9%),noncanonical_structure_attachment
+sample_11030,Affected (1-9%),noncanonical_structure_attachment
+sample_09910,Minor (10-25%),noncanonical_structure_attachment
+sample_09596,Major (26-50%),noncanonical_structure_attachment
+sample_09798,Minor (10-25%),noncanonical_structure_attachment
+sample_09799,Minor (10-25%),noncanonical_structure_attachment
+sample_00370,Destroyed (>50%),noncanonical_structure_attachment
+sample_10168,Affected (1-9%),noncanonical_structure_attachment
+sample_09908,Minor (10-25%),noncanonical_structure_attachment
+sample_11232,Affected (1-9%),noncanonical_structure_attachment
+sample_10443,Affected (1-9%),noncanonical_structure_attachment
+sample_10519,Affected (1-9%),noncanonical_structure_attachment
+sample_10749,Affected (1-9%),noncanonical_structure_attachment
+sample_10297,Affected (1-9%),noncanonical_structure_attachment
+sample_11034,Affected (1-9%),noncanonical_structure_attachment
+sample_10225,Affected (1-9%),noncanonical_structure_attachment
+sample_11469,Affected (1-9%),noncanonical_structure_attachment
+sample_11574,Affected (1-9%),noncanonical_structure_attachment
+sample_11133,Affected (1-9%),noncanonical_structure_attachment
+sample_11230,Affected (1-9%),noncanonical_structure_attachment
+sample_10221,Affected (1-9%),noncanonical_structure_attachment
+sample_11288,Affected (1-9%),noncanonical_structure_attachment
+sample_09960,Affected (1-9%),noncanonical_structure_attachment
+sample_09677,Minor (10-25%),noncanonical_structure_attachment
+sample_10565,Affected (1-9%),noncanonical_structure_attachment
+sample_10566,Affected (1-9%),noncanonical_structure_attachment
+sample_09675,Minor (10-25%),noncanonical_structure_attachment
+sample_09685,Minor (10-25%),noncanonical_structure_attachment
+sample_11098,Affected (1-9%),noncanonical_structure_attachment
+sample_11224,Affected (1-9%),noncanonical_structure_attachment
+sample_10887,Affected (1-9%),noncanonical_structure_attachment
+sample_11298,Affected (1-9%),noncanonical_structure_attachment
+sample_11465,Affected (1-9%),noncanonical_structure_attachment
+sample_10981,Affected (1-9%),noncanonical_structure_attachment
+sample_09522,Major (26-50%),noncanonical_structure_attachment
+sample_09520,Major (26-50%),noncanonical_structure_attachment
+sample_11449,Affected (1-9%),noncanonical_structure_attachment
+sample_09563,Major (26-50%),noncanonical_structure_attachment
+sample_11000,Affected (1-9%),noncanonical_structure_attachment
+sample_10637,Affected (1-9%),noncanonical_structure_attachment
+sample_10914,Affected (1-9%),noncanonical_structure_attachment
+sample_09748,Minor (10-25%),noncanonical_structure_attachment
+sample_11495,Affected (1-9%),noncanonical_structure_attachment
+sample_10110,Affected (1-9%),noncanonical_structure_attachment
+sample_11404,Affected (1-9%),noncanonical_structure_attachment
+sample_16099,No Damage,noncanonical_structure_attachment
+sample_12849,No Damage,noncanonical_structure_attachment
+sample_12850,No Damage,noncanonical_structure_attachment
+sample_12851,No Damage,noncanonical_structure_attachment
+sample_11402,Affected (1-9%),noncanonical_structure_attachment
+sample_10309,Affected (1-9%),noncanonical_structure_attachment
+sample_10307,Affected (1-9%),noncanonical_structure_attachment
+sample_10876,Affected (1-9%),noncanonical_structure_attachment
+sample_11712,Affected (1-9%),noncanonical_structure_attachment
+sample_06743,Destroyed (>50%),noncanonical_structure_attachment
+sample_11078,Affected (1-9%),noncanonical_structure_attachment
+sample_11079,Affected (1-9%),noncanonical_structure_attachment
+sample_00147,Destroyed (>50%),noncanonical_structure_attachment
+sample_00148,Destroyed (>50%),noncanonical_structure_attachment
+sample_10256,Affected (1-9%),noncanonical_structure_attachment
+sample_09916,Minor (10-25%),noncanonical_structure_attachment
+sample_09939,Minor (10-25%),noncanonical_structure_attachment
+sample_11527,Affected (1-9%),noncanonical_structure_attachment
+sample_10788,Affected (1-9%),noncanonical_structure_attachment
+sample_03114,Destroyed (>50%),noncanonical_structure_attachment
+sample_09492,Major (26-50%),noncanonical_structure_attachment
+sample_09493,Major (26-50%),noncanonical_structure_attachment
+sample_09494,Major (26-50%),noncanonical_structure_attachment
+sample_09495,Major (26-50%),noncanonical_structure_attachment
+sample_09496,Major (26-50%),noncanonical_structure_attachment
+sample_09497,Major (26-50%),noncanonical_structure_attachment
+sample_09606,Major (26-50%),noncanonical_structure_attachment
+sample_11149,Affected (1-9%),noncanonical_structure_attachment
+sample_11633,Affected (1-9%),noncanonical_structure_attachment
+sample_11308,Affected (1-9%),noncanonical_structure_attachment
+sample_13871,No Damage,noncanonical_structure_attachment
+sample_09944,Minor (10-25%),noncanonical_structure_attachment
+sample_10301,Affected (1-9%),noncanonical_structure_attachment
+sample_09530,Major (26-50%),noncanonical_structure_attachment
+sample_11113,Affected (1-9%),noncanonical_structure_attachment
+sample_11294,Affected (1-9%),noncanonical_structure_attachment
+sample_09720,Minor (10-25%),noncanonical_structure_attachment
+sample_10611,Affected (1-9%),noncanonical_structure_attachment
+sample_09846,Minor (10-25%),noncanonical_structure_attachment
+sample_11408,Affected (1-9%),noncanonical_structure_attachment
+sample_10618,Affected (1-9%),noncanonical_structure_attachment
+sample_05466,Destroyed (>50%),noncanonical_structure_attachment
+sample_10970,Affected (1-9%),noncanonical_structure_attachment
+sample_10045,Affected (1-9%),noncanonical_structure_attachment
+sample_11703,Affected (1-9%),noncanonical_structure_attachment
+sample_11344,Affected (1-9%),noncanonical_structure_attachment
+sample_11377,Affected (1-9%),noncanonical_structure_attachment
+sample_11722,Affected (1-9%),noncanonical_structure_attachment
+sample_10766,Affected (1-9%),noncanonical_structure_attachment
+sample_10714,Affected (1-9%),noncanonical_structure_attachment
+sample_12140,No Damage,noncanonical_structure_attachment
+sample_10284,Affected (1-9%),noncanonical_structure_attachment
+sample_10285,Affected (1-9%),noncanonical_structure_attachment
+sample_11618,Affected (1-9%),noncanonical_structure_attachment
+sample_00904,Destroyed (>50%),noncanonical_structure_attachment
+sample_00905,Destroyed (>50%),noncanonical_structure_attachment
+sample_00906,Destroyed (>50%),noncanonical_structure_attachment
+sample_10610,Affected (1-9%),noncanonical_structure_attachment
+sample_09566,Major (26-50%),noncanonical_structure_attachment
+sample_11040,Affected (1-9%),noncanonical_structure_attachment
+sample_00916,Destroyed (>50%),noncanonical_structure_attachment
+sample_11216,Affected (1-9%),noncanonical_structure_attachment
+sample_11171,Affected (1-9%),noncanonical_structure_attachment
+sample_11340,Affected (1-9%),noncanonical_structure_attachment
+sample_11052,Affected (1-9%),noncanonical_structure_attachment
+sample_10545,Affected (1-9%),noncanonical_structure_attachment
+sample_11064,Affected (1-9%),noncanonical_structure_attachment
+sample_11036,Affected (1-9%),noncanonical_structure_attachment
+sample_10303,Affected (1-9%),noncanonical_structure_attachment
+sample_11733,Affected (1-9%),noncanonical_structure_attachment
+sample_14095,No Damage,noncanonical_structure_attachment
+sample_01314,Destroyed (>50%),noncanonical_structure_attachment
+sample_11361,Affected (1-9%),noncanonical_structure_attachment
+sample_09890,Minor (10-25%),noncanonical_structure_attachment
+sample_11760,Affected (1-9%),noncanonical_structure_attachment
+sample_10885,Affected (1-9%),noncanonical_structure_attachment
+sample_10400,Affected (1-9%),noncanonical_structure_attachment
+sample_10855,Affected (1-9%),noncanonical_structure_attachment
+sample_00096,Destroyed (>50%),noncanonical_structure_attachment
+sample_10384,Affected (1-9%),noncanonical_structure_attachment
+sample_17710,No Damage,noncanonical_structure_attachment
+sample_11555,Affected (1-9%),noncanonical_structure_attachment
+sample_10249,Affected (1-9%),noncanonical_structure_attachment
+sample_10250,Affected (1-9%),noncanonical_structure_attachment
+sample_10251,Affected (1-9%),noncanonical_structure_attachment
+sample_10252,Affected (1-9%),noncanonical_structure_attachment
+sample_10219,Affected (1-9%),noncanonical_structure_attachment
+sample_11497,Affected (1-9%),noncanonical_structure_attachment
+sample_10644,Affected (1-9%),noncanonical_structure_attachment
+sample_10620,Affected (1-9%),noncanonical_structure_attachment
+sample_11650,Affected (1-9%),noncanonical_structure_attachment
+sample_10533,Affected (1-9%),noncanonical_structure_attachment
+sample_10813,Affected (1-9%),noncanonical_structure_attachment
+sample_11379,Affected (1-9%),noncanonical_structure_attachment
+sample_01702,Destroyed (>50%),noncanonical_structure_attachment
+sample_09565,Major (26-50%),noncanonical_structure_attachment
+sample_10209,Affected (1-9%),noncanonical_structure_attachment
+sample_10402,Affected (1-9%),noncanonical_structure_attachment
+sample_10264,Affected (1-9%),noncanonical_structure_attachment
+sample_10265,Affected (1-9%),noncanonical_structure_attachment
+sample_10738,Affected (1-9%),noncanonical_structure_attachment
+sample_11576,Affected (1-9%),noncanonical_structure_attachment
+sample_10891,Affected (1-9%),noncanonical_structure_attachment
+sample_00628,Destroyed (>50%),noncanonical_structure_attachment
+sample_09844,Minor (10-25%),noncanonical_structure_attachment
+sample_10562,Affected (1-9%),noncanonical_structure_attachment
+sample_10563,Affected (1-9%),noncanonical_structure_attachment
+sample_11199,Affected (1-9%),noncanonical_structure_attachment
+sample_11013,Affected (1-9%),noncanonical_structure_attachment
+sample_10920,Affected (1-9%),noncanonical_structure_attachment
+sample_10629,Affected (1-9%),noncanonical_structure_attachment
+sample_10944,Affected (1-9%),noncanonical_structure_attachment
+sample_09511,Major (26-50%),noncanonical_structure_attachment
+sample_09510,Major (26-50%),noncanonical_structure_attachment
+sample_11684,Affected (1-9%),noncanonical_structure_attachment
+sample_11202,Affected (1-9%),noncanonical_structure_attachment
+sample_10035,Affected (1-9%),noncanonical_structure_attachment
+sample_09570,Major (26-50%),noncanonical_structure_attachment
+sample_09760,Minor (10-25%),noncanonical_structure_attachment
+sample_09761,Minor (10-25%),noncanonical_structure_attachment
+sample_10849,Affected (1-9%),noncanonical_structure_attachment
+sample_09886,Minor (10-25%),noncanonical_structure_attachment
+sample_11248,Affected (1-9%),noncanonical_structure_attachment
+sample_11238,Affected (1-9%),noncanonical_structure_attachment
+sample_10815,Affected (1-9%),noncanonical_structure_attachment
+sample_11048,Affected (1-9%),noncanonical_structure_attachment
+sample_10357,Affected (1-9%),noncanonical_structure_attachment
+sample_10481,Affected (1-9%),noncanonical_structure_attachment
+sample_10482,Affected (1-9%),noncanonical_structure_attachment
+sample_11424,Affected (1-9%),noncanonical_structure_attachment
+sample_19414,No Damage,noncanonical_structure_attachment
+sample_00827,Destroyed (>50%),noncanonical_structure_attachment
+sample_13248,No Damage,noncanonical_structure_attachment
+sample_10170,Affected (1-9%),noncanonical_structure_attachment
+sample_09957,Minor (10-25%),noncanonical_structure_attachment
+sample_12865,No Damage,noncanonical_structure_attachment
+sample_09572,Major (26-50%),noncanonical_structure_attachment
+sample_10377,Affected (1-9%),noncanonical_structure_attachment
+sample_11127,Affected (1-9%),noncanonical_structure_attachment
+sample_11459,Affected (1-9%),noncanonical_structure_attachment
+sample_11276,Affected (1-9%),noncanonical_structure_attachment
+sample_09627,Major (26-50%),noncanonical_structure_attachment
+sample_00052,Destroyed (>50%),noncanonical_structure_attachment
+sample_10882,Affected (1-9%),noncanonical_structure_attachment
+sample_10883,Affected (1-9%),noncanonical_structure_attachment
+sample_11754,Affected (1-9%),noncanonical_structure_attachment
+sample_10477,Affected (1-9%),noncanonical_structure_attachment
+sample_10478,Affected (1-9%),noncanonical_structure_attachment
+sample_10479,Affected (1-9%),noncanonical_structure_attachment
+sample_10172,Affected (1-9%),noncanonical_structure_attachment
+sample_11508,Affected (1-9%),noncanonical_structure_attachment
+sample_11244,Affected (1-9%),noncanonical_structure_attachment
+sample_09664,Minor (10-25%),noncanonical_structure_attachment
+sample_09726,Minor (10-25%),noncanonical_structure_attachment
+sample_13564,No Damage,noncanonical_structure_attachment
+sample_09995,Affected (1-9%),noncanonical_structure_attachment
+sample_11292,Affected (1-9%),noncanonical_structure_attachment
+sample_10926,Affected (1-9%),noncanonical_structure_attachment
+sample_10352,Affected (1-9%),noncanonical_structure_attachment
+sample_10353,Affected (1-9%),noncanonical_structure_attachment
+sample_09666,Minor (10-25%),noncanonical_structure_attachment
+sample_17326,No Damage,noncanonical_structure_attachment
+sample_11296,Affected (1-9%),noncanonical_structure_attachment
+sample_09981,Affected (1-9%),noncanonical_structure_attachment
+sample_11326,Affected (1-9%),noncanonical_structure_attachment
+sample_11606,Affected (1-9%),noncanonical_structure_attachment
+sample_09653,Minor (10-25%),noncanonical_structure_attachment
+sample_09654,Minor (10-25%),noncanonical_structure_attachment
+sample_09655,Minor (10-25%),noncanonical_structure_attachment
+sample_11026,Affected (1-9%),noncanonical_structure_attachment
+sample_11131,Affected (1-9%),noncanonical_structure_attachment
+sample_09922,Minor (10-25%),noncanonical_structure_attachment
+sample_09738,Minor (10-25%),noncanonical_structure_attachment
+sample_09739,Minor (10-25%),noncanonical_structure_attachment
+sample_10059,Affected (1-9%),noncanonical_structure_attachment
+sample_10847,Affected (1-9%),noncanonical_structure_attachment
+sample_11889,No Damage,noncanonical_structure_attachment
+sample_17486,No Damage,noncanonical_structure_attachment
+sample_11092,Affected (1-9%),noncanonical_structure_attachment
+sample_09977,Affected (1-9%),noncanonical_structure_attachment
+sample_10019,Affected (1-9%),noncanonical_structure_attachment
+sample_10020,Affected (1-9%),noncanonical_structure_attachment
+sample_11050,Affected (1-9%),noncanonical_structure_attachment
+sample_09765,Minor (10-25%),noncanonical_structure_attachment
+sample_11505,Affected (1-9%),noncanonical_structure_attachment
+sample_10166,Affected (1-9%),noncanonical_structure_attachment
+sample_10029,Affected (1-9%),noncanonical_structure_attachment
+sample_10299,Affected (1-9%),noncanonical_structure_attachment
+sample_11352,Affected (1-9%),noncanonical_structure_attachment
+sample_11226,Affected (1-9%),noncanonical_structure_attachment
+sample_11543,Affected (1-9%),noncanonical_structure_attachment
+sample_10196,Affected (1-9%),noncanonical_structure_attachment
+sample_12315,No Damage,noncanonical_structure_attachment
+sample_12316,No Damage,noncanonical_structure_attachment
+sample_10320,Affected (1-9%),noncanonical_structure_attachment
+sample_10841,Affected (1-9%),noncanonical_structure_attachment
+sample_10390,Affected (1-9%),noncanonical_structure_attachment
+sample_10391,Affected (1-9%),noncanonical_structure_attachment
+sample_10694,Affected (1-9%),noncanonical_structure_attachment
+sample_09734,Minor (10-25%),noncanonical_structure_attachment
+sample_09735,Minor (10-25%),noncanonical_structure_attachment
+sample_09875,Minor (10-25%),noncanonical_structure_attachment
+sample_11661,Affected (1-9%),noncanonical_structure_attachment
+sample_10386,Affected (1-9%),noncanonical_structure_attachment
+sample_11178,Affected (1-9%),noncanonical_structure_attachment
+sample_11167,Affected (1-9%),noncanonical_structure_attachment
+sample_11499,Affected (1-9%),noncanonical_structure_attachment
+sample_10260,Affected (1-9%),noncanonical_structure_attachment
+sample_10515,Affected (1-9%),noncanonical_structure_attachment
+sample_10633,Affected (1-9%),noncanonical_structure_attachment
+sample_09934,Minor (10-25%),noncanonical_structure_attachment
+sample_14668,No Damage,noncanonical_structure_attachment
+sample_11205,Affected (1-9%),noncanonical_structure_attachment
+sample_12470,No Damage,noncanonical_structure_attachment
+sample_09926,Minor (10-25%),noncanonical_structure_attachment
+sample_00100,Destroyed (>50%),noncanonical_structure_attachment
+sample_00101,Destroyed (>50%),noncanonical_structure_attachment
+sample_10382,Affected (1-9%),noncanonical_structure_attachment
+sample_10736,Affected (1-9%),noncanonical_structure_attachment
+sample_10115,Affected (1-9%),noncanonical_structure_attachment
+sample_10326,Affected (1-9%),noncanonical_structure_attachment
+sample_11484,Affected (1-9%),noncanonical_structure_attachment
+sample_10978,Affected (1-9%),noncanonical_structure_attachment
+sample_10979,Affected (1-9%),noncanonical_structure_attachment
+sample_06390,Destroyed (>50%),noncanonical_structure_attachment
+sample_10956,Affected (1-9%),noncanonical_structure_attachment
+sample_10484,Affected (1-9%),noncanonical_structure_attachment
+sample_11491,Affected (1-9%),noncanonical_structure_attachment
+sample_09728,Minor (10-25%),noncanonical_structure_attachment
+sample_11533,Affected (1-9%),noncanonical_structure_attachment
+sample_11646,Affected (1-9%),noncanonical_structure_attachment
+sample_11740,Affected (1-9%),noncanonical_structure_attachment
+sample_09708,Minor (10-25%),noncanonical_structure_attachment
+sample_09933,Minor (10-25%),noncanonical_structure_attachment
+sample_12951,No Damage,noncanonical_structure_attachment
+sample_11066,Affected (1-9%),noncanonical_structure_attachment
+sample_09695,Minor (10-25%),noncanonical_structure_attachment
+sample_11189,Affected (1-9%),noncanonical_structure_attachment
+sample_09805,Minor (10-25%),noncanonical_structure_attachment
+sample_00191,Destroyed (>50%),noncanonical_structure_attachment
+sample_00192,Destroyed (>50%),noncanonical_structure_attachment
+sample_00193,Destroyed (>50%),noncanonical_structure_attachment
+sample_11670,Affected (1-9%),noncanonical_structure_attachment
+sample_11570,Affected (1-9%),noncanonical_structure_attachment
+sample_09745,Minor (10-25%),noncanonical_structure_attachment
+sample_09746,Minor (10-25%),noncanonical_structure_attachment
+sample_11154,Affected (1-9%),noncanonical_structure_attachment
+sample_10592,Affected (1-9%),noncanonical_structure_attachment
+sample_10593,Affected (1-9%),noncanonical_structure_attachment
+sample_11139,Affected (1-9%),noncanonical_structure_attachment
+sample_09649,Minor (10-25%),noncanonical_structure_attachment
+sample_10524,Affected (1-9%),noncanonical_structure_attachment
+sample_11007,Affected (1-9%),noncanonical_structure_attachment
+sample_00421,Destroyed (>50%),noncanonical_structure_attachment
+sample_14310,No Damage,noncanonical_structure_attachment
+sample_11630,Affected (1-9%),noncanonical_structure_attachment
+sample_11762,Affected (1-9%),noncanonical_structure_attachment
+sample_11578,Affected (1-9%),noncanonical_structure_attachment
+sample_10041,Affected (1-9%),noncanonical_structure_attachment
+sample_11483,Affected (1-9%),noncanonical_structure_attachment
+sample_11315,Affected (1-9%),noncanonical_structure_attachment
+sample_09580,Major (26-50%),noncanonical_structure_attachment
+sample_09859,Minor (10-25%),noncanonical_structure_attachment
+sample_10761,Affected (1-9%),noncanonical_structure_attachment
+sample_10762,Affected (1-9%),noncanonical_structure_attachment
+sample_10930,Affected (1-9%),noncanonical_structure_attachment
+sample_10223,Affected (1-9%),noncanonical_structure_attachment
+sample_11489,Affected (1-9%),noncanonical_structure_attachment
+sample_11738,Affected (1-9%),noncanonical_structure_attachment
+sample_13123,No Damage,noncanonical_structure_attachment
+sample_10775,Affected (1-9%),noncanonical_structure_attachment
+sample_10254,Affected (1-9%),noncanonical_structure_attachment
+sample_09821,Minor (10-25%),noncanonical_structure_attachment
+sample_09661,Minor (10-25%),noncanonical_structure_attachment
+sample_13144,No Damage,noncanonical_structure_attachment
+sample_10755,Affected (1-9%),noncanonical_structure_attachment
+sample_09971,Affected (1-9%),noncanonical_structure_attachment
+sample_11175,Affected (1-9%),noncanonical_structure_attachment
+sample_11176,Affected (1-9%),noncanonical_structure_attachment
+sample_11177,Affected (1-9%),noncanonical_structure_attachment
+sample_11011,Affected (1-9%),noncanonical_structure_attachment
+sample_10104,Affected (1-9%),noncanonical_structure_attachment
+sample_11162,Affected (1-9%),noncanonical_structure_attachment
+sample_13146,No Damage,noncanonical_structure_attachment
+sample_10712,Affected (1-9%),noncanonical_structure_attachment
+sample_11324,Affected (1-9%),noncanonical_structure_attachment
+sample_10123,Affected (1-9%),noncanonical_structure_attachment
+sample_09610,Major (26-50%),noncanonical_structure_attachment
+sample_09616,Major (26-50%),noncanonical_structure_attachment
+sample_11056,Affected (1-9%),noncanonical_structure_attachment
+sample_10152,Affected (1-9%),noncanonical_structure_attachment
+sample_11545,Affected (1-9%),noncanonical_structure_attachment
+sample_11628,Affected (1-9%),noncanonical_structure_attachment
+sample_10590,Affected (1-9%),noncanonical_structure_attachment
+sample_10413,Affected (1-9%),noncanonical_structure_attachment
+sample_10047,Affected (1-9%),noncanonical_structure_attachment
+sample_10089,Affected (1-9%),noncanonical_structure_attachment
+sample_10090,Affected (1-9%),noncanonical_structure_attachment
+sample_11282,Affected (1-9%),noncanonical_structure_attachment
+sample_09582,Major (26-50%),noncanonical_structure_attachment
+sample_13501,No Damage,noncanonical_structure_attachment
+sample_10033,Affected (1-9%),noncanonical_structure_attachment
+sample_09819,Minor (10-25%),noncanonical_structure_attachment
+sample_10537,Affected (1-9%),noncanonical_structure_attachment
+sample_10198,Affected (1-9%),noncanonical_structure_attachment
+sample_17202,No Damage,noncanonical_structure_attachment
+sample_10053,Affected (1-9%),noncanonical_structure_attachment
+sample_11659,Affected (1-9%),noncanonical_structure_attachment
+sample_09534,Major (26-50%),noncanonical_structure_attachment
+sample_09535,Major (26-50%),noncanonical_structure_attachment
+sample_09536,Major (26-50%),noncanonical_structure_attachment
+sample_02585,Destroyed (>50%),noncanonical_structure_attachment
+sample_11622,Affected (1-9%),noncanonical_structure_attachment
+sample_11084,Affected (1-9%),noncanonical_structure_attachment
+sample_09789,Minor (10-25%),noncanonical_structure_attachment
+sample_10324,Affected (1-9%),noncanonical_structure_attachment
+sample_10069,Affected (1-9%),noncanonical_structure_attachment
+sample_10859,Affected (1-9%),noncanonical_structure_attachment
+sample_09873,Minor (10-25%),noncanonical_structure_attachment
+sample_11272,Affected (1-9%),noncanonical_structure_attachment
+sample_10791,Affected (1-9%),noncanonical_structure_attachment
+sample_10149,Affected (1-9%),noncanonical_structure_attachment
+sample_10150,Affected (1-9%),noncanonical_structure_attachment
+sample_11322,Affected (1-9%),noncanonical_structure_attachment
+sample_06136,Destroyed (>50%),noncanonical_structure_attachment
+sample_11594,Affected (1-9%),noncanonical_structure_attachment
+sample_10131,Affected (1-9%),noncanonical_structure_attachment
+sample_13581,No Damage,noncanonical_structure_attachment
+sample_10121,Affected (1-9%),noncanonical_structure_attachment
+sample_09817,Minor (10-25%),noncanonical_structure_attachment
+sample_11752,Affected (1-9%),noncanonical_structure_attachment
+sample_11284,Affected (1-9%),noncanonical_structure_attachment
+sample_09969,Affected (1-9%),noncanonical_structure_attachment
+sample_10726,Affected (1-9%),noncanonical_structure_attachment
+sample_10415,Affected (1-9%),noncanonical_structure_attachment
+sample_10435,Affected (1-9%),noncanonical_structure_attachment
+sample_13505,No Damage,noncanonical_structure_attachment
+sample_13506,No Damage,noncanonical_structure_attachment
+sample_10429,Affected (1-9%),noncanonical_structure_attachment
+sample_10055,Affected (1-9%),noncanonical_structure_attachment
+sample_11054,Affected (1-9%),noncanonical_structure_attachment
+sample_11338,Affected (1-9%),noncanonical_structure_attachment
+sample_11613,Affected (1-9%),noncanonical_structure_attachment
+sample_11657,Affected (1-9%),noncanonical_structure_attachment
+sample_11596,Affected (1-9%),noncanonical_structure_attachment
+sample_11572,Affected (1-9%),noncanonical_structure_attachment
+sample_09732,Minor (10-25%),noncanonical_structure_attachment
+sample_11696,Affected (1-9%),noncanonical_structure_attachment
+sample_09787,Minor (10-25%),noncanonical_structure_attachment
+sample_14661,No Damage,noncanonical_structure_attachment
+sample_14662,No Damage,noncanonical_structure_attachment
+sample_10125,Affected (1-9%),noncanonical_structure_attachment
+sample_09730,Minor (10-25%),noncanonical_structure_attachment
+sample_10097,Affected (1-9%),noncanonical_structure_attachment
+sample_10293,Affected (1-9%),noncanonical_structure_attachment
+sample_09810,Minor (10-25%),noncanonical_structure_attachment
+sample_10845,Affected (1-9%),noncanonical_structure_attachment
+sample_10548,Affected (1-9%),noncanonical_structure_attachment
+sample_11756,Affected (1-9%),noncanonical_structure_attachment
+sample_10870,Affected (1-9%),noncanonical_structure_attachment
+sample_11015,Affected (1-9%),noncanonical_structure_attachment
+sample_11016,Affected (1-9%),noncanonical_structure_attachment
+sample_10427,Affected (1-9%),noncanonical_structure_attachment
+sample_11642,Affected (1-9%),noncanonical_structure_attachment
+sample_10274,Affected (1-9%),noncanonical_structure_attachment
+sample_09623,Major (26-50%),noncanonical_structure_attachment
+sample_00415,Destroyed (>50%),noncanonical_structure_attachment
+sample_09793,Minor (10-25%),noncanonical_structure_attachment
+sample_11700,Affected (1-9%),noncanonical_structure_attachment
+sample_10065,Affected (1-9%),noncanonical_structure_attachment
+sample_10867,Affected (1-9%),noncanonical_structure_attachment
+sample_10868,Affected (1-9%),noncanonical_structure_attachment
+sample_11758,Affected (1-9%),noncanonical_structure_attachment
+sample_10367,Affected (1-9%),noncanonical_structure_attachment
+sample_10839,Affected (1-9%),noncanonical_structure_attachment
+sample_09809,Minor (10-25%),noncanonical_structure_attachment
+sample_10918,Affected (1-9%),noncanonical_structure_attachment
+sample_11236,Affected (1-9%),noncanonical_structure_attachment
+sample_15718,No Damage,noncanonical_structure_attachment
+sample_15719,No Damage,noncanonical_structure_attachment
+sample_15720,No Damage,noncanonical_structure_attachment
+sample_10768,Affected (1-9%),noncanonical_structure_attachment
+sample_11159,Affected (1-9%),noncanonical_structure_attachment
+sample_11160,Affected (1-9%),noncanonical_structure_attachment
+sample_03501,Destroyed (>50%),noncanonical_structure_attachment
+sample_11475,Affected (1-9%),noncanonical_structure_attachment
+sample_09645,Major (26-50%),noncanonical_structure_attachment
+sample_12498,No Damage,noncanonical_structure_attachment
+sample_09657,Minor (10-25%),noncanonical_structure_attachment
+sample_09658,Minor (10-25%),noncanonical_structure_attachment
+sample_09659,Minor (10-25%),noncanonical_structure_attachment
+sample_00988,Destroyed (>50%),noncanonical_structure_attachment
+sample_10603,Affected (1-9%),noncanonical_structure_attachment
+sample_09647,Minor (10-25%),noncanonical_structure_attachment
+sample_11434,Affected (1-9%),noncanonical_structure_attachment
+sample_09838,Minor (10-25%),noncanonical_structure_attachment
+sample_10276,Affected (1-9%),noncanonical_structure_attachment
+sample_10701,Affected (1-9%),noncanonical_structure_attachment
+sample_09591,Major (26-50%),noncanonical_structure_attachment
+sample_09592,Major (26-50%),noncanonical_structure_attachment
+sample_09593,Major (26-50%),noncanonical_structure_attachment
+sample_09594,Major (26-50%),noncanonical_structure_attachment
+sample_00250,Destroyed (>50%),noncanonical_structure_attachment
+sample_09508,Major (26-50%),noncanonical_structure_attachment
+sample_10716,Affected (1-9%),noncanonical_structure_attachment
+sample_10732,Affected (1-9%),noncanonical_structure_attachment
+sample_10554,Affected (1-9%),noncanonical_structure_attachment
+sample_09625,Major (26-50%),noncanonical_structure_attachment
+sample_11246,Affected (1-9%),noncanonical_structure_attachment
+sample_09554,Major (26-50%),noncanonical_structure_attachment
+sample_09555,Major (26-50%),noncanonical_structure_attachment
+sample_10491,Affected (1-9%),noncanonical_structure_attachment
+sample_10817,Affected (1-9%),noncanonical_structure_attachment
+sample_09863,Minor (10-25%),noncanonical_structure_attachment
+sample_11313,Affected (1-9%),noncanonical_structure_attachment
+sample_11563,Affected (1-9%),noncanonical_structure_attachment
+sample_00346,Destroyed (>50%),noncanonical_structure_attachment
+sample_10764,Affected (1-9%),noncanonical_structure_attachment
+sample_00500,Destroyed (>50%),noncanonical_structure_attachment
+sample_11648,Affected (1-9%),noncanonical_structure_attachment
+sample_09861,Minor (10-25%),noncanonical_structure_attachment
+sample_10622,Affected (1-9%),noncanonical_structure_attachment
+sample_10704,Affected (1-9%),noncanonical_structure_attachment
+sample_11044,Affected (1-9%),noncanonical_structure_attachment
+sample_10010,Affected (1-9%),noncanonical_structure_attachment
+sample_10022,Affected (1-9%),noncanonical_structure_attachment
+sample_10182,Affected (1-9%),noncanonical_structure_attachment
+sample_09779,Minor (10-25%),noncanonical_structure_attachment
+sample_10164,Affected (1-9%),noncanonical_structure_attachment
+sample_11109,Affected (1-9%),noncanonical_structure_attachment
+sample_11032,Affected (1-9%),noncanonical_structure_attachment
+sample_10338,Affected (1-9%),noncanonical_structure_attachment
+sample_10339,Affected (1-9%),noncanonical_structure_attachment
+sample_10865,Affected (1-9%),noncanonical_structure_attachment
+sample_11720,Affected (1-9%),noncanonical_structure_attachment
+sample_09558,Major (26-50%),noncanonical_structure_attachment
+sample_11479,Affected (1-9%),noncanonical_structure_attachment
+sample_14559,No Damage,noncanonical_structure_attachment
+sample_11068,Affected (1-9%),noncanonical_structure_attachment
+sample_06913,Destroyed (>50%),noncanonical_structure_attachment
+sample_11310,Affected (1-9%),noncanonical_structure_attachment
+sample_11311,Affected (1-9%),noncanonical_structure_attachment
+sample_11058,Affected (1-9%),noncanonical_structure_attachment
+sample_10596,Affected (1-9%),noncanonical_structure_attachment
+sample_10597,Affected (1-9%),noncanonical_structure_attachment
+sample_11430,Affected (1-9%),noncanonical_structure_attachment
+sample_11259,Affected (1-9%),noncanonical_structure_attachment
+sample_11654,Affected (1-9%),noncanonical_structure_attachment
+sample_10678,Affected (1-9%),noncanonical_structure_attachment
+sample_10705,Affected (1-9%),noncanonical_structure_attachment
+sample_11442,Affected (1-9%),noncanonical_structure_attachment
+sample_09679,Minor (10-25%),noncanonical_structure_attachment
+sample_09769,Minor (10-25%),noncanonical_structure_attachment
+sample_09770,Minor (10-25%),noncanonical_structure_attachment
+sample_11568,Affected (1-9%),noncanonical_structure_attachment
+sample_10282,Affected (1-9%),noncanonical_structure_attachment
+sample_10949,Affected (1-9%),noncanonical_structure_attachment
+sample_10796,Affected (1-9%),noncanonical_structure_attachment
+sample_09959,Affected (1-9%),noncanonical_structure_attachment
+sample_11414,Affected (1-9%),noncanonical_structure_attachment
+sample_11346,Affected (1-9%),noncanonical_structure_attachment
+sample_11151,Affected (1-9%),noncanonical_structure_attachment
+sample_11152,Affected (1-9%),noncanonical_structure_attachment
+sample_09892,Minor (10-25%),noncanonical_structure_attachment
+sample_09904,Minor (10-25%),noncanonical_structure_attachment
+sample_11088,Affected (1-9%),noncanonical_structure_attachment
+sample_09743,Minor (10-25%),noncanonical_structure_attachment
+sample_10341,Affected (1-9%),noncanonical_structure_attachment
+sample_11105,Affected (1-9%),noncanonical_structure_attachment
+sample_10539,Affected (1-9%),noncanonical_structure_attachment
+sample_10540,Affected (1-9%),noncanonical_structure_attachment
+sample_10614,Affected (1-9%),noncanonical_structure_attachment
+sample_10497,Affected (1-9%),noncanonical_structure_attachment
+sample_11129,Affected (1-9%),noncanonical_structure_attachment
+sample_10330,Affected (1-9%),noncanonical_structure_attachment
+sample_10331,Affected (1-9%),noncanonical_structure_attachment
+sample_11860,No Damage,noncanonical_structure_attachment
+sample_11301,Affected (1-9%),noncanonical_structure_attachment
+sample_11207,Affected (1-9%),noncanonical_structure_attachment
+sample_14023,No Damage,noncanonical_structure_attachment
+sample_10607,Affected (1-9%),noncanonical_structure_attachment
+sample_05607,Destroyed (>50%),noncanonical_structure_attachment
+sample_11386,Affected (1-9%),noncanonical_structure_attachment
+sample_03168,Destroyed (>50%),noncanonical_structure_attachment
+sample_09542,Major (26-50%),noncanonical_structure_attachment
+sample_10823,Affected (1-9%),noncanonical_structure_attachment
+sample_09706,Minor (10-25%),noncanonical_structure_attachment
+sample_11441,Affected (1-9%),noncanonical_structure_attachment
+sample_10106,Affected (1-9%),noncanonical_structure_attachment
+sample_10396,Affected (1-9%),noncanonical_structure_attachment
+sample_10397,Affected (1-9%),noncanonical_structure_attachment
+sample_14718,No Damage,noncanonical_structure_attachment
+sample_14719,No Damage,noncanonical_structure_attachment
+sample_14720,No Damage,noncanonical_structure_attachment
+sample_10631,Affected (1-9%),noncanonical_structure_attachment
+sample_09964,Affected (1-9%),noncanonical_structure_attachment
+sample_11455,Affected (1-9%),noncanonical_structure_attachment
+sample_11061,Affected (1-9%),noncanonical_structure_attachment
+sample_10355,Affected (1-9%),noncanonical_structure_attachment
+sample_10510,Affected (1-9%),noncanonical_structure_attachment
+sample_09834,Minor (10-25%),noncanonical_structure_attachment
+sample_09852,Minor (10-25%),noncanonical_structure_attachment
+sample_10108,Affected (1-9%),noncanonical_structure_attachment
+sample_10333,Affected (1-9%),noncanonical_structure_attachment
+sample_10708,Affected (1-9%),noncanonical_structure_attachment
+sample_09888,Minor (10-25%),noncanonical_structure_attachment
+sample_10897,Affected (1-9%),noncanonical_structure_attachment
+sample_11766,Affected (1-9%),noncanonical_structure_attachment
+sample_09901,Minor (10-25%),noncanonical_structure_attachment
+sample_10556,Affected (1-9%),noncanonical_structure_attachment
+sample_10994,Affected (1-9%),noncanonical_structure_attachment
+sample_10544,Affected (1-9%),noncanonical_structure_attachment
+sample_10670,Affected (1-9%),noncanonical_structure_attachment
+sample_11390,Affected (1-9%),noncanonical_structure_attachment
+sample_10155,Affected (1-9%),noncanonical_structure_attachment
+sample_10526,Affected (1-9%),noncanonical_structure_attachment
+sample_09716,Minor (10-25%),noncanonical_structure_attachment
+sample_11354,Affected (1-9%),noncanonical_structure_attachment
+sample_11418,Affected (1-9%),noncanonical_structure_attachment
+sample_00462,Destroyed (>50%),noncanonical_structure_attachment
+sample_11583,Affected (1-9%),noncanonical_structure_attachment
+sample_11222,Affected (1-9%),noncanonical_structure_attachment
+sample_11477,Affected (1-9%),noncanonical_structure_attachment
+sample_10666,Affected (1-9%),noncanonical_structure_attachment
+sample_10008,Affected (1-9%),noncanonical_structure_attachment
+sample_10759,Affected (1-9%),noncanonical_structure_attachment
+sample_14763,No Damage,noncanonical_structure_attachment
+sample_10528,Affected (1-9%),noncanonical_structure_attachment
+sample_11332,Affected (1-9%),noncanonical_structure_attachment
+sample_11173,Affected (1-9%),noncanonical_structure_attachment
+sample_10779,Affected (1-9%),noncanonical_structure_attachment
+sample_11266,Affected (1-9%),noncanonical_structure_attachment
+sample_10722,Affected (1-9%),noncanonical_structure_attachment
+sample_10599,Affected (1-9%),noncanonical_structure_attachment
+sample_10901,Affected (1-9%),noncanonical_structure_attachment
+sample_10938,Affected (1-9%),noncanonical_structure_attachment
+sample_09918,Minor (10-25%),noncanonical_structure_attachment
+sample_11510,Affected (1-9%),noncanonical_structure_attachment
+sample_00389,Destroyed (>50%),noncanonical_structure_attachment
+sample_11069,Affected (1-9%),noncanonical_structure_attachment
+sample_11447,Affected (1-9%),noncanonical_structure_attachment
+sample_10508,Affected (1-9%),noncanonical_structure_attachment
+sample_11697,Affected (1-9%),noncanonical_structure_attachment
+sample_10728,Affected (1-9%),noncanonical_structure_attachment
+sample_10724,Affected (1-9%),noncanonical_structure_attachment
+sample_11604,Affected (1-9%),noncanonical_structure_attachment
+sample_10061,Affected (1-9%),noncanonical_structure_attachment
+sample_11123,Affected (1-9%),noncanonical_structure_attachment
+sample_09767,Minor (10-25%),noncanonical_structure_attachment
+sample_11748,Affected (1-9%),noncanonical_structure_attachment
+sample_10811,Affected (1-9%),noncanonical_structure_attachment
+sample_00305,Destroyed (>50%),noncanonical_structure_attachment
+sample_10503,Affected (1-9%),noncanonical_structure_attachment
+sample_11590,Affected (1-9%),noncanonical_structure_attachment
+sample_10686,Affected (1-9%),noncanonical_structure_attachment
+sample_10188,Affected (1-9%),noncanonical_structure_attachment
+sample_09979,Affected (1-9%),noncanonical_structure_attachment
+sample_12770,No Damage,noncanonical_structure_attachment
+sample_09983,Affected (1-9%),noncanonical_structure_attachment
+sample_09993,Affected (1-9%),noncanonical_structure_attachment
+sample_10772,Affected (1-9%),noncanonical_structure_attachment
+sample_10773,Affected (1-9%),noncanonical_structure_attachment
+sample_10664,Affected (1-9%),noncanonical_structure_attachment
+sample_11529,Affected (1-9%),noncanonical_structure_attachment
+sample_10676,Affected (1-9%),noncanonical_structure_attachment
+sample_10831,Affected (1-9%),noncanonical_structure_attachment
+sample_10012,Affected (1-9%),noncanonical_structure_attachment
+sample_09704,Minor (10-25%),noncanonical_structure_attachment
+sample_09963,Affected (1-9%),noncanonical_structure_attachment
+sample_18395,No Damage,noncanonical_structure_attachment
+sample_09785,Minor (10-25%),noncanonical_structure_attachment
+sample_10328,Affected (1-9%),noncanonical_structure_attachment
+sample_00254,Destroyed (>50%),noncanonical_structure_attachment
+sample_10258,Affected (1-9%),noncanonical_structure_attachment
+sample_10361,Affected (1-9%),noncanonical_structure_attachment
+sample_15969,No Damage,noncanonical_structure_attachment
+sample_10372,Affected (1-9%),noncanonical_structure_attachment
+sample_11582,Affected (1-9%),noncanonical_structure_attachment
+sample_10311,Affected (1-9%),noncanonical_structure_attachment
+sample_11746,Affected (1-9%),noncanonical_structure_attachment
+sample_10439,Affected (1-9%),noncanonical_structure_attachment
+sample_11812,No Damage,noncanonical_structure_attachment
+sample_10380,Affected (1-9%),noncanonical_structure_attachment
+sample_10071,Affected (1-9%),noncanonical_structure_attachment
+sample_10014,Affected (1-9%),noncanonical_structure_attachment
+sample_10015,Affected (1-9%),noncanonical_structure_attachment
+sample_10016,Affected (1-9%),noncanonical_structure_attachment
+sample_10017,Affected (1-9%),noncanonical_structure_attachment
+sample_11072,Affected (1-9%),noncanonical_structure_attachment
+sample_09524,Major (26-50%),noncanonical_structure_attachment
+sample_09525,Major (26-50%),noncanonical_structure_attachment
+sample_09526,Major (26-50%),noncanonical_structure_attachment
+sample_09975,Affected (1-9%),noncanonical_structure_attachment
+sample_11750,Affected (1-9%),noncanonical_structure_attachment
+sample_09673,Minor (10-25%),noncanonical_structure_attachment
+sample_06162,Destroyed (>50%),noncanonical_structure_attachment
+sample_10421,Affected (1-9%),noncanonical_structure_attachment
+sample_11445,Affected (1-9%),noncanonical_structure_attachment
+sample_11730,Affected (1-9%),noncanonical_structure_attachment
+sample_11383,Affected (1-9%),noncanonical_structure_attachment
+sample_11694,Affected (1-9%),noncanonical_structure_attachment
+sample_10785,Affected (1-9%),noncanonical_structure_attachment
+sample_10786,Affected (1-9%),noncanonical_structure_attachment
+sample_10940,Affected (1-9%),noncanonical_structure_attachment
+sample_09643,Major (26-50%),noncanonical_structure_attachment
+sample_09538,Major (26-50%),noncanonical_structure_attachment
+sample_10063,Affected (1-9%),noncanonical_structure_attachment
+sample_11320,Affected (1-9%),noncanonical_structure_attachment
+sample_11678,Affected (1-9%),noncanonical_structure_attachment
+sample_10660,Affected (1-9%),noncanonical_structure_attachment
+sample_10781,Affected (1-9%),noncanonical_structure_attachment
+sample_11525,Affected (1-9%),noncanonical_structure_attachment
+sample_10216,Affected (1-9%),noncanonical_structure_attachment
+sample_10217,Affected (1-9%),noncanonical_structure_attachment
+sample_10127,Affected (1-9%),noncanonical_structure_attachment
+sample_11290,Affected (1-9%),noncanonical_structure_attachment
+sample_10051,Affected (1-9%),noncanonical_structure_attachment
+sample_09967,Affected (1-9%),noncanonical_structure_attachment
+sample_09588,Major (26-50%),noncanonical_structure_attachment
+sample_09589,Major (26-50%),noncanonical_structure_attachment
+sample_11728,Affected (1-9%),noncanonical_structure_attachment
+sample_09991,Affected (1-9%),noncanonical_structure_attachment
+sample_10393,Affected (1-9%),noncanonical_structure_attachment
+sample_10394,Affected (1-9%),noncanonical_structure_attachment
+sample_14725,No Damage,noncanonical_structure_attachment
+sample_14726,No Damage,noncanonical_structure_attachment
+sample_11181,Affected (1-9%),noncanonical_structure_attachment
+sample_11274,Affected (1-9%),noncanonical_structure_attachment
+sample_11562,Affected (1-9%),noncanonical_structure_attachment
+sample_12152,No Damage,noncanonical_structure_attachment
+sample_10656,Affected (1-9%),noncanonical_structure_attachment
+sample_09671,Minor (10-25%),noncanonical_structure_attachment
+sample_00958,Destroyed (>50%),noncanonical_structure_attachment
+sample_10363,Affected (1-9%),noncanonical_structure_attachment
+sample_10112,Affected (1-9%),noncanonical_structure_attachment
+sample_09724,Minor (10-25%),noncanonical_structure_attachment
+sample_09869,Minor (10-25%),noncanonical_structure_attachment
+sample_15964,No Damage,noncanonical_structure_attachment
+sample_10027,Affected (1-9%),noncanonical_structure_attachment
+sample_11451,Affected (1-9%),noncanonical_structure_attachment
+sample_09697,Minor (10-25%),noncanonical_structure_attachment
+sample_14425,No Damage,noncanonical_structure_attachment
+sample_10820,Affected (1-9%),noncanonical_structure_attachment
+sample_10821,Affected (1-9%),noncanonical_structure_attachment
+sample_09528,Major (26-50%),noncanonical_structure_attachment
+sample_10031,Affected (1-9%),noncanonical_structure_attachment
+sample_11024,Affected (1-9%),noncanonical_structure_attachment
+sample_09756,Minor (10-25%),noncanonical_structure_attachment
+sample_10819,Affected (1-9%),noncanonical_structure_attachment
+sample_11201,Affected (1-9%),noncanonical_structure_attachment
+sample_10433,Affected (1-9%),noncanonical_structure_attachment
+sample_10646,Affected (1-9%),noncanonical_structure_attachment
+sample_10718,Affected (1-9%),noncanonical_structure_attachment
+sample_09865,Minor (10-25%),noncanonical_structure_attachment
+sample_01783,Destroyed (>50%),noncanonical_structure_attachment
+sample_01781,Destroyed (>50%),noncanonical_structure_attachment
+sample_09946,Minor (10-25%),noncanonical_structure_attachment
+sample_10616,Affected (1-9%),noncanonical_structure_attachment
+sample_11463,Affected (1-9%),noncanonical_structure_attachment
+sample_10843,Affected (1-9%),noncanonical_structure_attachment
+sample_09937,Minor (10-25%),noncanonical_structure_attachment
+sample_11632,Affected (1-9%),noncanonical_structure_attachment
+sample_09545,Major (26-50%),noncanonical_structure_attachment
+sample_09543,Major (26-50%),noncanonical_structure_attachment
+sample_09546,Major (26-50%),noncanonical_structure_attachment
+sample_10499,Affected (1-9%),noncanonical_structure_attachment
+sample_11368,Affected (1-9%),noncanonical_structure_attachment
+sample_10576,Affected (1-9%),noncanonical_structure_attachment
+sample_09700,Minor (10-25%),noncanonical_structure_attachment
+sample_09540,Major (26-50%),noncanonical_structure_attachment
+sample_09506,Major (26-50%),noncanonical_structure_attachment
+sample_11558,Affected (1-9%),noncanonical_structure_attachment
+sample_09752,Minor (10-25%),noncanonical_structure_attachment
+sample_10431,Affected (1-9%),noncanonical_structure_attachment
+sample_10441,Affected (1-9%),noncanonical_structure_attachment
+sample_12536,No Damage,noncanonical_structure_attachment
+sample_11432,Affected (1-9%),noncanonical_structure_attachment
+sample_10928,Affected (1-9%),noncanonical_structure_attachment
+sample_11191,Affected (1-9%),noncanonical_structure_attachment
+sample_09518,Major (26-50%),noncanonical_structure_attachment
+sample_03006,Destroyed (>50%),noncanonical_structure_attachment
+sample_09867,Minor (10-25%),noncanonical_structure_attachment
+sample_09603,Major (26-50%),noncanonical_structure_attachment
+sample_10710,Affected (1-9%),noncanonical_structure_attachment
+sample_09832,Minor (10-25%),noncanonical_structure_attachment
+sample_11664,Affected (1-9%),noncanonical_structure_attachment
+sample_14519,No Damage,noncanonical_structure_attachment
+sample_10517,Affected (1-9%),noncanonical_structure_attachment
+sample_11535,Affected (1-9%),noncanonical_structure_attachment
+sample_11521,Affected (1-9%),noncanonical_structure_attachment
+sample_09561,Major (26-50%),noncanonical_structure_attachment
+sample_10262,Affected (1-9%),noncanonical_structure_attachment
+sample_09615,Major (26-50%),noncanonical_structure_attachment
+sample_10924,Affected (1-9%),noncanonical_structure_attachment
+sample_10447,Affected (1-9%),noncanonical_structure_attachment
+sample_11336,Affected (1-9%),noncanonical_structure_attachment
+sample_09857,Minor (10-25%),noncanonical_structure_attachment
+sample_10757,Affected (1-9%),noncanonical_structure_attachment
+sample_13466,No Damage,noncanonical_structure_attachment
+sample_10770,Affected (1-9%),noncanonical_structure_attachment
+sample_10154,Affected (1-9%),noncanonical_structure_attachment
+sample_09513,Major (26-50%),noncanonical_structure_attachment
+sample_09847,Minor (10-25%),noncanonical_structure_attachment
+sample_11493,Affected (1-9%),noncanonical_structure_attachment
+sample_10667,Affected (1-9%),noncanonical_structure_attachment
+sample_00505,Destroyed (>50%),noncanonical_structure_attachment
+sample_18645,No Damage,noncanonical_structure_attachment
+sample_11849,No Damage,noncanonical_structure_attachment
+sample_11406,Affected (1-9%),noncanonical_structure_attachment
+sample_09896,Minor (10-25%),noncanonical_structure_attachment
+sample_10974,Affected (1-9%),noncanonical_structure_attachment
+sample_10461,Affected (1-9%),noncanonical_structure_attachment
+sample_09750,Minor (10-25%),noncanonical_structure_attachment
+sample_04309,Destroyed (>50%),noncanonical_structure_attachment
+sample_10574,Affected (1-9%),noncanonical_structure_attachment
+sample_11732,Affected (1-9%),noncanonical_structure_attachment
+sample_10680,Affected (1-9%),noncanonical_structure_attachment
+sample_09906,Minor (10-25%),noncanonical_structure_attachment
+sample_09948,Minor (10-25%),noncanonical_structure_attachment
+sample_11608,Affected (1-9%),noncanonical_structure_attachment
+sample_02011,Destroyed (>50%),noncanonical_structure_attachment
+sample_10638,Affected (1-9%),noncanonical_structure_attachment
+sample_10531,Affected (1-9%),noncanonical_structure_attachment
+sample_10207,Affected (1-9%),noncanonical_structure_attachment
+sample_10417,Affected (1-9%),noncanonical_structure_attachment
+sample_11742,Affected (1-9%),noncanonical_structure_attachment
+sample_10903,Affected (1-9%),noncanonical_structure_attachment
+sample_10139,Affected (1-9%),noncanonical_structure_attachment
+sample_10140,Affected (1-9%),noncanonical_structure_attachment
+sample_10647,Affected (1-9%),noncanonical_structure_attachment
+sample_09754,Minor (10-25%),noncanonical_structure_attachment
+sample_09985,Affected (1-9%),noncanonical_structure_attachment
+sample_09668,Minor (10-25%),noncanonical_structure_attachment
+sample_09669,Minor (10-25%),noncanonical_structure_attachment
+sample_00543,Destroyed (>50%),noncanonical_structure_attachment
+sample_11076,Affected (1-9%),noncanonical_structure_attachment
+sample_11020,Affected (1-9%),noncanonical_structure_attachment
+sample_11228,Affected (1-9%),noncanonical_structure_attachment
+sample_09718,Minor (10-25%),noncanonical_structure_attachment
+sample_03022,Destroyed (>50%),noncanonical_structure_attachment
+sample_10789,Affected (1-9%),noncanonical_structure_attachment
+sample_11334,Affected (1-9%),noncanonical_structure_attachment
+sample_10895,Affected (1-9%),noncanonical_structure_attachment
+sample_09701,Minor (10-25%),noncanonical_structure_attachment
+sample_10247,Affected (1-9%),noncanonical_structure_attachment
+sample_11038,Affected (1-9%),noncanonical_structure_attachment
+sample_10075,Affected (1-9%),noncanonical_structure_attachment
+sample_11371,Affected (1-9%),noncanonical_structure_attachment
+sample_09842,Minor (10-25%),noncanonical_structure_attachment
+sample_11471,Affected (1-9%),noncanonical_structure_attachment
+sample_10809,Affected (1-9%),noncanonical_structure_attachment
+sample_11028,Affected (1-9%),noncanonical_structure_attachment
+sample_03244,Destroyed (>50%),noncanonical_structure_attachment
+sample_10037,Affected (1-9%),noncanonical_structure_attachment
+sample_10365,Affected (1-9%),noncanonical_structure_attachment
+sample_09973,Affected (1-9%),noncanonical_structure_attachment
+sample_09584,Major (26-50%),noncanonical_structure_attachment
+sample_10057,Affected (1-9%),noncanonical_structure_attachment
+sample_09813,Minor (10-25%),noncanonical_structure_attachment
+sample_12190,No Damage,noncanonical_structure_attachment
+sample_10691,Affected (1-9%),noncanonical_structure_attachment
+sample_00431,Destroyed (>50%),noncanonical_structure_attachment
+sample_11375,Affected (1-9%),noncanonical_structure_attachment
+sample_10317,Affected (1-9%),noncanonical_structure_attachment
+sample_10318,Affected (1-9%),noncanonical_structure_attachment
+sample_10794,Affected (1-9%),noncanonical_structure_attachment
+sample_11125,Affected (1-9%),noncanonical_structure_attachment
+sample_10654,Affected (1-9%),noncanonical_structure_attachment
+sample_10684,Affected (1-9%),noncanonical_structure_attachment
+sample_11610,Affected (1-9%),noncanonical_structure_attachment
+sample_10278,Affected (1-9%),noncanonical_structure_attachment
+sample_10966,Affected (1-9%),noncanonical_structure_attachment
+sample_11137,Affected (1-9%),noncanonical_structure_attachment
+sample_11240,Affected (1-9%),noncanonical_structure_attachment
+sample_09772,Minor (10-25%),noncanonical_structure_attachment
+sample_11342,Affected (1-9%),noncanonical_structure_attachment
+sample_14471,No Damage,noncanonical_structure_attachment
+sample_11357,Affected (1-9%),noncanonical_structure_attachment
+sample_11519,Affected (1-9%),noncanonical_structure_attachment
+sample_10453,Affected (1-9%),noncanonical_structure_attachment
+sample_10454,Affected (1-9%),noncanonical_structure_attachment
+sample_10455,Affected (1-9%),noncanonical_structure_attachment
+sample_11392,Affected (1-9%),noncanonical_structure_attachment
+sample_11507,Affected (1-9%),noncanonical_structure_attachment
+sample_10800,Affected (1-9%),noncanonical_structure_attachment
+sample_10345,Affected (1-9%),noncanonical_structure_attachment
+sample_09501,Major (26-50%),noncanonical_structure_attachment
+sample_09557,Major (26-50%),noncanonical_structure_attachment
+sample_10912,Affected (1-9%),noncanonical_structure_attachment
+sample_10641,Affected (1-9%),noncanonical_structure_attachment
+sample_11412,Affected (1-9%),noncanonical_structure_attachment
+sample_10240,Affected (1-9%),noncanonical_structure_attachment
+sample_10241,Affected (1-9%),noncanonical_structure_attachment
+sample_10242,Affected (1-9%),noncanonical_structure_attachment
+sample_10243,Affected (1-9%),noncanonical_structure_attachment
+sample_10244,Affected (1-9%),noncanonical_structure_attachment
+sample_10245,Affected (1-9%),noncanonical_structure_attachment
+sample_10129,Affected (1-9%),noncanonical_structure_attachment
+sample_09613,Major (26-50%),noncanonical_structure_attachment
+sample_10968,Affected (1-9%),noncanonical_structure_attachment
+sample_10936,Affected (1-9%),noncanonical_structure_attachment
+sample_09791,Minor (10-25%),noncanonical_structure_attachment
+sample_10627,Affected (1-9%),noncanonical_structure_attachment
+sample_10039,Affected (1-9%),noncanonical_structure_attachment
+sample_11305,Affected (1-9%),noncanonical_structure_attachment
+sample_10305,Affected (1-9%),noncanonical_structure_attachment
+sample_10306,Affected (1-9%),noncanonical_structure_attachment
+sample_11135,Affected (1-9%),noncanonical_structure_attachment
+sample_11268,Affected (1-9%),noncanonical_structure_attachment
+sample_11141,Affected (1-9%),noncanonical_structure_attachment
+sample_10740,Affected (1-9%),noncanonical_structure_attachment
+sample_11680,Affected (1-9%),noncanonical_structure_attachment
+sample_09641,Major (26-50%),noncanonical_structure_attachment
+sample_10658,Affected (1-9%),noncanonical_structure_attachment
+sample_14037,No Damage,noncanonical_structure_attachment
+sample_10335,Affected (1-9%),noncanonical_structure_attachment
+sample_10336,Affected (1-9%),noncanonical_structure_attachment
+sample_09781,Minor (10-25%),noncanonical_structure_attachment
+sample_11588,Affected (1-9%),noncanonical_structure_attachment
+sample_11373,Affected (1-9%),noncanonical_structure_attachment
+sample_10742,Affected (1-9%),noncanonical_structure_attachment
+sample_10200,Affected (1-9%),noncanonical_structure_attachment
+sample_10201,Affected (1-9%),noncanonical_structure_attachment
+sample_10202,Affected (1-9%),noncanonical_structure_attachment
+sample_10203,Affected (1-9%),noncanonical_structure_attachment
+sample_11074,Affected (1-9%),noncanonical_structure_attachment
+sample_10878,Affected (1-9%),noncanonical_structure_attachment
+sample_10690,Affected (1-9%),noncanonical_structure_attachment
+sample_11086,Affected (1-9%),noncanonical_structure_attachment
+sample_00385,Destroyed (>50%),noncanonical_structure_attachment
+sample_11280,Affected (1-9%),noncanonical_structure_attachment
+sample_10073,Affected (1-9%),noncanonical_structure_attachment
+sample_10179,Affected (1-9%),noncanonical_structure_attachment
+sample_10180,Affected (1-9%),noncanonical_structure_attachment
+sample_09532,Major (26-50%),noncanonical_structure_attachment
+sample_11264,Affected (1-9%),noncanonical_structure_attachment
+sample_11512,Affected (1-9%),noncanonical_structure_attachment
+sample_09763,Minor (10-25%),noncanonical_structure_attachment
+sample_10560,Affected (1-9%),noncanonical_structure_attachment
+sample_10961,Affected (1-9%),noncanonical_structure_attachment
+sample_10962,Affected (1-9%),noncanonical_structure_attachment
+sample_11250,Affected (1-9%),noncanonical_structure_attachment
+sample_10959,Affected (1-9%),noncanonical_structure_attachment
+sample_11515,Affected (1-9%),noncanonical_structure_attachment
+sample_10521,Affected (1-9%),noncanonical_structure_attachment
+sample_10522,Affected (1-9%),noncanonical_structure_attachment
+sample_09987,Affected (1-9%),noncanonical_structure_attachment
+sample_09988,Affected (1-9%),noncanonical_structure_attachment
+sample_09989,Affected (1-9%),noncanonical_structure_attachment
+sample_10972,Affected (1-9%),noncanonical_structure_attachment
+sample_10579,Affected (1-9%),noncanonical_structure_attachment
+sample_10580,Affected (1-9%),noncanonical_structure_attachment
+sample_11592,Affected (1-9%),noncanonical_structure_attachment
+sample_11119,Affected (1-9%),noncanonical_structure_attachment
+sample_11437,Affected (1-9%),noncanonical_structure_attachment
+sample_10922,Affected (1-9%),noncanonical_structure_attachment
+sample_11735,Affected (1-9%),noncanonical_structure_attachment
+sample_11736,Affected (1-9%),noncanonical_structure_attachment
+sample_09689,Minor (10-25%),noncanonical_structure_attachment
+sample_09690,Minor (10-25%),noncanonical_structure_attachment
+sample_10992,Affected (1-9%),noncanonical_structure_attachment
+sample_10872,Affected (1-9%),noncanonical_structure_attachment
+sample_10976,Affected (1-9%),noncanonical_structure_attachment
+sample_10445,Affected (1-9%),noncanonical_structure_attachment
+sample_10550,Affected (1-9%),noncanonical_structure_attachment
+sample_10998,Affected (1-9%),noncanonical_structure_attachment
+sample_00372,Destroyed (>50%),noncanonical_structure_attachment
+sample_09569,Major (26-50%),noncanonical_structure_attachment
+sample_11644,Affected (1-9%),noncanonical_structure_attachment
+sample_11396,Affected (1-9%),noncanonical_structure_attachment
+sample_11218,Affected (1-9%),noncanonical_structure_attachment
+sample_10205,Affected (1-9%),noncanonical_structure_attachment
+sample_11638,Affected (1-9%),noncanonical_structure_attachment
+sample_09714,Minor (10-25%),noncanonical_structure_attachment
+sample_10494,Affected (1-9%),noncanonical_structure_attachment
+sample_10495,Affected (1-9%),noncanonical_structure_attachment
+sample_10605,Affected (1-9%),noncanonical_structure_attachment
+sample_10094,Affected (1-9%),noncanonical_structure_attachment
+sample_10095,Affected (1-9%),noncanonical_structure_attachment
+sample_10235,Affected (1-9%),noncanonical_structure_attachment
+sample_10584,Affected (1-9%),noncanonical_structure_attachment
+sample_11666,Affected (1-9%),noncanonical_structure_attachment
+sample_10916,Affected (1-9%),noncanonical_structure_attachment
+sample_11042,Affected (1-9%),noncanonical_structure_attachment
+sample_11362,Affected (1-9%),noncanonical_structure_attachment
+sample_11046,Affected (1-9%),noncanonical_structure_attachment
+sample_09548,Major (26-50%),noncanonical_structure_attachment
+sample_09549,Major (26-50%),noncanonical_structure_attachment
+sample_09550,Major (26-50%),noncanonical_structure_attachment
+sample_09551,Major (26-50%),noncanonical_structure_attachment
+sample_09552,Major (26-50%),noncanonical_structure_attachment
+sample_09633,Major (26-50%),noncanonical_structure_attachment
+sample_10214,Affected (1-9%),noncanonical_structure_attachment
+sample_10996,Affected (1-9%),noncanonical_structure_attachment
+sample_09825,Minor (10-25%),noncanonical_structure_attachment
+sample_10237,Affected (1-9%),noncanonical_structure_attachment
+sample_10238,Affected (1-9%),noncanonical_structure_attachment
+sample_10893,Affected (1-9%),noncanonical_structure_attachment
+sample_10807,Affected (1-9%),noncanonical_structure_attachment
+sample_05529,Destroyed (>50%),noncanonical_structure_attachment
+sample_09638,Major (26-50%),noncanonical_structure_attachment
+sample_09639,Major (26-50%),noncanonical_structure_attachment
+sample_11142,Affected (1-9%),noncanonical_structure_attachment
+sample_11473,Affected (1-9%),noncanonical_structure_attachment
+sample_10190,Affected (1-9%),noncanonical_structure_attachment
+sample_10899,Affected (1-9%),noncanonical_structure_attachment
+sample_11501,Affected (1-9%),noncanonical_structure_attachment
+sample_11185,Affected (1-9%),noncanonical_structure_attachment
+sample_10747,Affected (1-9%),noncanonical_structure_attachment
+sample_10411,Affected (1-9%),noncanonical_structure_attachment
+sample_09795,Minor (10-25%),noncanonical_structure_attachment
+sample_09796,Minor (10-25%),noncanonical_structure_attachment
+sample_10374,Affected (1-9%),noncanonical_structure_attachment
+sample_09601,Major (26-50%),noncanonical_structure_attachment
+sample_11094,Affected (1-9%),noncanonical_structure_attachment
+sample_09941,Minor (10-25%),noncanonical_structure_attachment
+sample_09951,Minor (10-25%),noncanonical_structure_attachment
+sample_10143,Affected (1-9%),noncanonical_structure_attachment
+sample_00524,Destroyed (>50%),noncanonical_structure_attachment
+sample_00525,Destroyed (>50%),noncanonical_structure_attachment
+sample_01762,Destroyed (>50%),noncanonical_structure_attachment
+sample_01763,Destroyed (>50%),noncanonical_structure_attachment
+sample_11156,Affected (1-9%),noncanonical_structure_attachment
+sample_01809,Destroyed (>50%),noncanonical_structure_attachment
+sample_11278,Affected (1-9%),noncanonical_structure_attachment
+sample_11686,Affected (1-9%),noncanonical_structure_attachment
+sample_10043,Affected (1-9%),noncanonical_structure_attachment
+sample_11640,Affected (1-9%),noncanonical_structure_attachment
+sample_09912,Minor (10-25%),noncanonical_structure_attachment
+sample_10192,Affected (1-9%),noncanonical_structure_attachment
+sample_10909,Affected (1-9%),noncanonical_structure_attachment
+sample_10910,Affected (1-9%),noncanonical_structure_attachment
+sample_00184,Destroyed (>50%),noncanonical_structure_attachment
+sample_11554,Affected (1-9%),noncanonical_structure_attachment
+sample_09499,Major (26-50%),noncanonical_structure_attachment
+sample_10024,Affected (1-9%),noncanonical_structure_attachment
+sample_10025,Affected (1-9%),noncanonical_structure_attachment
+sample_09692,Minor (10-25%),noncanonical_structure_attachment
+sample_09693,Minor (10-25%),noncanonical_structure_attachment
+sample_11718,Affected (1-9%),noncanonical_structure_attachment
+sample_09928,Minor (10-25%),noncanonical_structure_attachment
+sample_10688,Affected (1-9%),noncanonical_structure_attachment
+sample_10005,Affected (1-9%),noncanonical_structure_attachment
+sample_10006,Affected (1-9%),noncanonical_structure_attachment
+sample_09942,Minor (10-25%),noncanonical_structure_attachment
+sample_09599,Major (26-50%),noncanonical_structure_attachment
+sample_10857,Affected (1-9%),noncanonical_structure_attachment
+sample_10700,Affected (1-9%),noncanonical_structure_attachment
+sample_18279,No Damage,noncanonical_structure_attachment
+sample_10746,Affected (1-9%),noncanonical_structure_attachment
+sample_10568,Affected (1-9%),noncanonical_structure_attachment
+sample_09681,Minor (10-25%),noncanonical_structure_attachment
+sample_10280,Affected (1-9%),noncanonical_structure_attachment
+sample_11381,Affected (1-9%),noncanonical_structure_attachment
+sample_10227,Affected (1-9%),noncanonical_structure_attachment
+sample_10228,Affected (1-9%),noncanonical_structure_attachment
+sample_11145,Affected (1-9%),noncanonical_structure_attachment
+sample_09836,Minor (10-25%),noncanonical_structure_attachment
+sample_11602,Affected (1-9%),noncanonical_structure_attachment
+sample_11120,Affected (1-9%),noncanonical_structure_attachment
+sample_01786,Destroyed (>50%),noncanonical_structure_attachment
+sample_11261,Affected (1-9%),noncanonical_structure_attachment
+sample_11262,Affected (1-9%),noncanonical_structure_attachment
+sample_11620,Affected (1-9%),noncanonical_structure_attachment
+sample_10437,Affected (1-9%),noncanonical_structure_attachment
+sample_10988,Affected (1-9%),noncanonical_structure_attachment
+sample_11090,Affected (1-9%),noncanonical_structure_attachment
+sample_11060,Affected (1-9%),noncanonical_structure_attachment
+sample_11211,Affected (1-9%),noncanonical_structure_attachment
+sample_11212,Affected (1-9%),noncanonical_structure_attachment
+sample_11502,Affected (1-9%),noncanonical_structure_attachment
+sample_11656,Affected (1-9%),noncanonical_structure_attachment
+sample_10408,Affected (1-9%),noncanonical_structure_attachment
+sample_10409,Affected (1-9%),noncanonical_structure_attachment
+sample_10720,Affected (1-9%),noncanonical_structure_attachment
+sample_11304,Affected (1-9%),noncanonical_structure_attachment
+sample_09577,Major (26-50%),noncanonical_structure_attachment
+sample_09578,Major (26-50%),noncanonical_structure_attachment
+sample_10271,Affected (1-9%),noncanonical_structure_attachment
+sample_10272,Affected (1-9%),noncanonical_structure_attachment
+sample_10951,Affected (1-9%),noncanonical_structure_attachment
+sample_11676,Affected (1-9%),noncanonical_structure_attachment
+sample_10964,Affected (1-9%),noncanonical_structure_attachment
+sample_09823,Minor (10-25%),noncanonical_structure_attachment
+sample_10905,Affected (1-9%),noncanonical_structure_attachment
+sample_10942,Affected (1-9%),noncanonical_structure_attachment
+sample_14722,No Damage,noncanonical_structure_attachment
+sample_14723,No Damage,noncanonical_structure_attachment
+sample_10158,Affected (1-9%),noncanonical_structure_attachment
+sample_09828,Minor (10-25%),noncanonical_structure_attachment
+sample_10682,Affected (1-9%),noncanonical_structure_attachment
+sample_10674,Affected (1-9%),noncanonical_structure_attachment
+sample_12101,No Damage,noncanonical_structure_attachment
+sample_09998,Affected (1-9%),noncanonical_structure_attachment
+sample_11115,Affected (1-9%),noncanonical_structure_attachment
+sample_10457,Affected (1-9%),noncanonical_structure_attachment
+sample_11706,Affected (1-9%),noncanonical_structure_attachment
+sample_00645,Destroyed (>50%),noncanonical_structure_attachment
+sample_11169,Affected (1-9%),noncanonical_structure_attachment
+sample_11299,Affected (1-9%),noncanonical_structure_attachment
+sample_10174,Affected (1-9%),noncanonical_structure_attachment
+sample_10175,Affected (1-9%),noncanonical_structure_attachment
+sample_10176,Affected (1-9%),noncanonical_structure_attachment
+sample_10177,Affected (1-9%),noncanonical_structure_attachment
+sample_11626,Affected (1-9%),noncanonical_structure_attachment
+sample_11234,Affected (1-9%),noncanonical_structure_attachment
+sample_10133,Affected (1-9%),noncanonical_structure_attachment
+sample_00551,Destroyed (>50%),noncanonical_structure_attachment
+sample_09815,Minor (10-25%),noncanonical_structure_attachment
+sample_10570,Affected (1-9%),noncanonical_structure_attachment
+sample_10049,Affected (1-9%),noncanonical_structure_attachment
+sample_10000,Affected (1-9%),noncanonical_structure_attachment
+sample_10586,Affected (1-9%),noncanonical_structure_attachment
+sample_10696,Affected (1-9%),noncanonical_structure_attachment
+sample_12689,No Damage,noncanonical_structure_attachment
+sample_14649,No Damage,noncanonical_structure_attachment
+sample_14650,No Damage,noncanonical_structure_attachment
+sample_14651,No Damage,noncanonical_structure_attachment
+sample_11764,Affected (1-9%),noncanonical_structure_attachment
+sample_11552,Affected (1-9%),noncanonical_structure_attachment
+sample_10488,Affected (1-9%),noncanonical_structure_attachment
+sample_10588,Affected (1-9%),noncanonical_structure_attachment
+sample_10079,Affected (1-9%),noncanonical_structure_attachment
+sample_10080,Affected (1-9%),noncanonical_structure_attachment
+sample_11466,Affected (1-9%),noncanonical_structure_attachment
+sample_10082,Affected (1-9%),noncanonical_structure_attachment
+sample_10083,Affected (1-9%),noncanonical_structure_attachment
+sample_09628,Major (26-50%),noncanonical_structure_attachment
+sample_11600,Affected (1-9%),noncanonical_structure_attachment
+sample_04700,Destroyed (>50%),noncanonical_structure_attachment
+sample_11560,Affected (1-9%),noncanonical_structure_attachment
+sample_10697,Affected (1-9%),noncanonical_structure_attachment
+sample_10874,Affected (1-9%),noncanonical_structure_attachment
+sample_11004,Affected (1-9%),noncanonical_structure_attachment
+sample_11005,Affected (1-9%),noncanonical_structure_attachment
+sample_11428,Affected (1-9%),noncanonical_structure_attachment
+sample_00383,Destroyed (>50%),noncanonical_structure_attachment
+sample_10473,Affected (1-9%),noncanonical_structure_attachment
+sample_11214,Affected (1-9%),noncanonical_structure_attachment
+sample_09682,Minor (10-25%),noncanonical_structure_attachment
+sample_09575,Major (26-50%),noncanonical_structure_attachment
+sample_11400,Affected (1-9%),noncanonical_structure_attachment
+sample_10542,Affected (1-9%),noncanonical_structure_attachment
+sample_14645,No Damage,noncanonical_structure_attachment
+sample_14646,No Damage,noncanonical_structure_attachment
+sample_11100,Affected (1-9%),noncanonical_structure_attachment
+sample_11256,Affected (1-9%),noncanonical_structure_attachment
+sample_11257,Affected (1-9%),noncanonical_structure_attachment
+sample_11365,Affected (1-9%),noncanonical_structure_attachment
+sample_11102,Affected (1-9%),noncanonical_structure_attachment
+sample_11103,Affected (1-9%),noncanonical_structure_attachment
+sample_13099,No Damage,noncanonical_structure_attachment
+sample_09840,Minor (10-25%),noncanonical_structure_attachment
+sample_10752,Affected (1-9%),noncanonical_structure_attachment
+sample_10753,Affected (1-9%),noncanonical_structure_attachment
+sample_06392,Destroyed (>50%),noncanonical_structure_attachment
+sample_05430,Destroyed (>50%),noncanonical_structure_attachment
+sample_10184,Affected (1-9%),noncanonical_structure_attachment
+sample_09955,Minor (10-25%),noncanonical_structure_attachment
+sample_11147,Affected (1-9%),noncanonical_structure_attachment
+sample_11254,Affected (1-9%),noncanonical_structure_attachment
+sample_10490,Affected (1-9%),noncanonical_structure_attachment
+sample_10861,Affected (1-9%),noncanonical_structure_attachment
+sample_11192,Affected (1-9%),noncanonical_structure_attachment
+sample_11329,Affected (1-9%),noncanonical_structure_attachment
+sample_11420,Affected (1-9%),noncanonical_structure_attachment
+sample_11457,Affected (1-9%),noncanonical_structure_attachment
+sample_10946,Affected (1-9%),noncanonical_structure_attachment
+sample_11598,Affected (1-9%),noncanonical_structure_attachment
+sample_10449,Affected (1-9%),noncanonical_structure_attachment
+sample_11688,Affected (1-9%),noncanonical_structure_attachment
+sample_09879,Minor (10-25%),noncanonical_structure_attachment
+sample_10535,Affected (1-9%),noncanonical_structure_attachment
+sample_10552,Affected (1-9%),noncanonical_structure_attachment
+sample_11385,Affected (1-9%),noncanonical_structure_attachment
+sample_13677,No Damage,noncanonical_structure_attachment
+sample_11517,Affected (1-9%),noncanonical_structure_attachment
+sample_11702,Affected (1-9%),noncanonical_structure_attachment
+sample_11682,Affected (1-9%),noncanonical_structure_attachment
+sample_11652,Affected (1-9%),noncanonical_structure_attachment
+sample_10160,Affected (1-9%),noncanonical_structure_attachment
+sample_09516,Major (26-50%),noncanonical_structure_attachment
+sample_10459,Affected (1-9%),noncanonical_structure_attachment
+sample_10186,Affected (1-9%),noncanonical_structure_attachment
+sample_11416,Affected (1-9%),noncanonical_structure_attachment
+sample_10953,Affected (1-9%),noncanonical_structure_attachment
+sample_10350,Affected (1-9%),noncanonical_structure_attachment
+sample_09486,Destroyed (>50%),noncanonical_structure_attachment
+sample_11921,No Damage,noncanonical_structure_attachment
+sample_09608,Major (26-50%),noncanonical_structure_attachment
+sample_11586,Affected (1-9%),noncanonical_structure_attachment
+sample_09774,Minor (10-25%),noncanonical_structure_attachment
+sample_02997,Destroyed (>50%),noncanonical_structure_attachment
+sample_09807,Minor (10-25%),noncanonical_structure_attachment
+sample_15967,No Damage,noncanonical_structure_attachment
+sample_11348,Affected (1-9%),noncanonical_structure_attachment
+sample_10506,Affected (1-9%),noncanonical_structure_attachment
+sample_10880,Affected (1-9%),noncanonical_structure_attachment
+sample_02339,Destroyed (>50%),noncanonical_structure_attachment
+sample_11389,Affected (1-9%),noncanonical_structure_attachment
+sample_11461,Affected (1-9%),noncanonical_structure_attachment
+sample_11549,Affected (1-9%),noncanonical_structure_attachment
+sample_11550,Affected (1-9%),noncanonical_structure_attachment
+sample_10863,Affected (1-9%),noncanonical_structure_attachment
+sample_10828,Affected (1-9%),noncanonical_structure_attachment
+sample_11536,Affected (1-9%),noncanonical_structure_attachment
+sample_10983,Affected (1-9%),noncanonical_structure_attachment
+sample_10984,Affected (1-9%),noncanonical_structure_attachment
+sample_10985,Affected (1-9%),noncanonical_structure_attachment
+sample_10986,Affected (1-9%),noncanonical_structure_attachment
+sample_09882,Minor (10-25%),noncanonical_structure_attachment
+sample_11422,Affected (1-9%),noncanonical_structure_attachment
+sample_10624,Affected (1-9%),noncanonical_structure_attachment
+sample_10625,Affected (1-9%),noncanonical_structure_attachment
+sample_18239,No Damage,noncanonical_structure_attachment
+sample_10835,Affected (1-9%),noncanonical_structure_attachment
+sample_10092,Affected (1-9%),noncanonical_structure_attachment
+sample_10322,Affected (1-9%),noncanonical_structure_attachment
+sample_09924,Minor (10-25%),noncanonical_structure_attachment
+sample_09870,Minor (10-25%),noncanonical_structure_attachment
+sample_09931,Minor (10-25%),noncanonical_structure_attachment
+sample_09635,Major (26-50%),noncanonical_structure_attachment
+sample_11453,Affected (1-9%),noncanonical_structure_attachment
+sample_02800,Destroyed (>50%),noncanonical_structure_attachment
+sample_10837,Affected (1-9%),noncanonical_structure_attachment
+sample_11286,Affected (1-9%),noncanonical_structure_attachment
+sample_10743,Affected (1-9%),noncanonical_structure_attachment
+sample_11022,Affected (1-9%),noncanonical_structure_attachment
+sample_10833,Affected (1-9%),noncanonical_structure_attachment
+sample_09876,Minor (10-25%),noncanonical_structure_attachment
+sample_09758,Minor (10-25%),noncanonical_structure_attachment
+sample_11710,Affected (1-9%),noncanonical_structure_attachment
+sample_11197,Affected (1-9%),noncanonical_structure_attachment
+sample_10077,Affected (1-9%),noncanonical_structure_attachment
+sample_10652,Affected (1-9%),noncanonical_structure_attachment
+sample_10287,Affected (1-9%),noncanonical_structure_attachment
+sample_10288,Affected (1-9%),noncanonical_structure_attachment
+sample_10289,Affected (1-9%),noncanonical_structure_attachment
+sample_11541,Affected (1-9%),noncanonical_structure_attachment
+sample_11616,Affected (1-9%),noncanonical_structure_attachment
+sample_11081,Affected (1-9%),noncanonical_structure_attachment
+sample_11082,Affected (1-9%),noncanonical_structure_attachment
+sample_10406,Affected (1-9%),noncanonical_structure_attachment
+sample_10730,Affected (1-9%),noncanonical_structure_attachment
+sample_10419,Affected (1-9%),noncanonical_structure_attachment
+sample_10470,Affected (1-9%),noncanonical_structure_attachment
+sample_10471,Affected (1-9%),noncanonical_structure_attachment
+sample_10211,Affected (1-9%),noncanonical_structure_attachment
+sample_10212,Affected (1-9%),noncanonical_structure_attachment
+sample_10359,Affected (1-9%),noncanonical_structure_attachment
+sample_11692,Affected (1-9%),noncanonical_structure_attachment
+sample_09722,Minor (10-25%),noncanonical_structure_attachment
+sample_11359,Affected (1-9%),noncanonical_structure_attachment
+sample_11117,Affected (1-9%),noncanonical_structure_attachment
+sample_10783,Affected (1-9%),noncanonical_structure_attachment
+sample_11523,Affected (1-9%),noncanonical_structure_attachment

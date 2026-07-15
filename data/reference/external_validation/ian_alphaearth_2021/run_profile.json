@@ -1,0 +1,17 @@
+{
+  "schema_version": "ian-alphaearth-validation-v1",
+  "feature_set": "alphaearth_overhead",
+  "split_dir": "data/reference/external_validation/ian_hurricane_original",
+  "features_csv": "data/reference/external_validation/ian_alphaearth_2021.csv",
+  "output_dir": "data/reference/external_validation/ian_alphaearth_2021",
+  "embedding_year": 2021,
+  "seed": 13,
+  "n_samples": 4078,
+  "n_feature_columns": 128,
+  "missing_rows": 0,
+  "files": {
+    "metrics": "data/reference/external_validation/ian_alphaearth_2021/metrics.csv",
+    "predictions": "data/reference/external_validation/ian_alphaearth_2021/predictions.csv",
+    "summary": "data/reference/external_validation/ian_alphaearth_2021/summary.md"
+  }
+}
