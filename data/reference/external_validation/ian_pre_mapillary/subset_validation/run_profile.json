@@ -1,0 +1,35 @@
+{
+  "schema_version": "ian-mapillary-subset-validation-v1",
+  "split_dir": "data/reference/external_validation/ian_hurricane_original",
+  "matches_csv": "data/reference/external_validation/ian_pre_mapillary/best_matches.csv",
+  "output_dir": "data/reference/external_validation/ian_pre_mapillary/subset_validation",
+  "backbone": "dinov2_vitb14",
+  "seed": 13,
+  "subsets": {
+    "good": {
+      "train": 572,
+      "val": 32,
+      "test": 47
+    },
+    "matched": {
+      "train": 797,
+      "val": 39,
+      "test": 50
+    }
+  },
+  "files": {
+    "pre_mapillary_image_manifest": "data/reference/external_validation/ian_pre_mapillary/subset_validation/pre_mapillary_image_manifest.csv",
+    "subset_counts": "data/reference/external_validation/ian_pre_mapillary/subset_validation/subset_counts.csv",
+    "subset_fit_metrics": "data/reference/external_validation/ian_pre_mapillary/subset_validation/subset_fit_metrics.csv",
+    "subset_fit_val_selected_test_metrics": "data/reference/external_validation/ian_pre_mapillary/subset_validation/subset_fit_val_selected_test_metrics.csv",
+    "feature_inventory": "data/reference/external_validation/ian_pre_mapillary/subset_validation/feature_inventory.csv",
+    "existing_nonstreet_subset_metrics": "data/reference/external_validation/ian_pre_mapillary/subset_validation/existing_nonstreet_subset_metrics.csv",
+    "crossview_post_subset_metrics": "data/reference/external_validation/ian_pre_mapillary/subset_validation/crossview_post_subset_metrics.csv",
+    "crossview_post_subset_summary": "data/reference/external_validation/ian_pre_mapillary/subset_validation/crossview_post_subset_summary.csv",
+    "main_comparison": "data/reference/external_validation/ian_pre_mapillary/subset_validation/main_comparison.csv",
+    "summary": "data/reference/external_validation/ian_pre_mapillary/subset_validation/summary.md",
+    "run_profile": "data/reference/external_validation/ian_pre_mapillary/subset_validation/run_profile.json"
+  },
+  "pre_embedding_cache": "outputs/features/ian_mapillary_pre_image_deep_embeddings.csv",
+  "crossview_predictions_root": "../CrossViewGate/outputs/multiseed_ian_spatial_v1/ian_original"
+}

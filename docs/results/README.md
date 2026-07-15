@@ -30,6 +30,7 @@ outputs/
 | 2026-07-03 | `baseline_initial_full` | [20260703_initial_baselines.md](20260703_initial_baselines.md) | `outputs/experiments/baseline_initial_full` | Completed |
 | 2026-07-15 | `alphaearth_external_validation` | [alphaearth_external_validation.md](alphaearth_external_validation.md) | `data/reference/external_validation` | Completed |
 | 2026-07-15 | `ian_nonstreet_stack_validation` | [ian_nonstreet_stack_validation.md](ian_nonstreet_stack_validation.md) | `data/reference/external_validation/ian_full_stack/nonstreet_stack` | Completed |
+| 2026-07-15 | `ian_mapillary_subset_validation` | [ian_mapillary_subset_validation.md](ian_mapillary_subset_validation.md) | `data/reference/external_validation/ian_pre_mapillary/subset_validation` | Completed |
 
 ## What Gets Committed
 

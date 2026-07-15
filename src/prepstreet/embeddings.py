@@ -36,7 +36,7 @@ def extract_image_embeddings(
 
     sample_ids = manifest["sample_id"].tolist()
     if cache.exists() and not force:
-        cached = pd.read_csv(cache)
+        cached = pd.read_csv(cache, dtype={"sample_id": str})
         if set(sample_ids).issubset(set(cached["sample_id"])):
             return cached[cached["sample_id"].isin(set(sample_ids))].copy()
 
