@@ -1,0 +1,25 @@
+{
+  "schema_version": "eaton-mapillary-pre-event-v1",
+  "cutoff": "2025-01-07T00:00:00Z",
+  "start": "2010-01-01T00:00:00Z",
+  "radius_m": 100.0,
+  "limit_per_query": 50,
+  "max_pages": 2,
+  "n_samples": 13523,
+  "n_matched": 2244,
+  "match_rate": 0.1659,
+  "quality_counts": {
+    "missing": 11279,
+    "usable": 1167,
+    "good": 1077
+  },
+  "median_distance_m": 51.333,
+  "n_candidates": 45050,
+  "downloaded": true,
+  "files": {
+    "best_matches": "data/reference/external_validation/eaton_pre_mapillary/best_matches.csv",
+    "candidates": "data/reference/external_validation/eaton_pre_mapillary/candidates.csv",
+    "profile": "data/reference/external_validation/eaton_pre_mapillary/profile.json",
+    "summary": "data/reference/external_validation/eaton_pre_mapillary/summary.md"
+  }
+}
