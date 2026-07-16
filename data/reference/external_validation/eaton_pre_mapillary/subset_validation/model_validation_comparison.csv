@@ -1,0 +1,13 @@
+subset,source,feature_set,model,eval_role,n_eval,macro_f1,macro_f1_std,balanced_accuracy,accuracy
+good,post_disaster_crossviewgate,post_disaster_remote_only,remote_only,model_validation,170,0.7465000346990298,0.016581863080893922,0.8011851851851853,0.9282352941176472
+good,post_disaster_crossviewgate,post_disaster_street_only,street_only,model_validation,170,0.6657943339738805,0.024271397515304858,0.6742222222222223,0.9070588235294117
+good,subset_fit_pre_event,pre_mapillary_image_deep,logistic_balanced,model_validation,170,0.5068360556563823,,0.5133333333333333,0.7529411764705882
+good,subset_fit_pre_event,alphaearth_overhead,logistic_balanced,model_validation,170,0.4792993630573248,,0.4844444444444444,0.7058823529411765
+good,subset_fit_pre_event,pre_mapillary_alphaearth,logistic_balanced,model_validation,170,0.4773037069204695,,0.482962962962963,0.7058823529411765
+good,existing_full_fit_alphaearth,alphaearth_overhead,logistic_balanced,model_validation,170,0.4641897864817081,,0.48592592592592593,0.6294117647058823
+matched,post_disaster_crossviewgate,post_disaster_remote_only,remote_only,model_validation,320,0.7481286497504719,0.01895405574518995,0.8268884497145367,0.9475
+matched,post_disaster_crossviewgate,post_disaster_street_only,street_only,model_validation,320,0.6638191648542742,0.019062508384214742,0.6812911725955204,0.920625
+matched,subset_fit_pre_event,pre_mapillary_image_deep,logistic_balanced,model_validation,320,0.530098997724897,,0.531181379007466,0.784375
+matched,subset_fit_pre_event,pre_mapillary_alphaearth,random_forest_balanced,model_validation,320,0.5185276815657814,,0.5211352657004831,0.778125
+matched,subset_fit_pre_event,alphaearth_overhead,logistic_balanced,model_validation,320,0.48621595011486707,,0.48704435660957396,0.721875
+matched,existing_full_fit_alphaearth,alphaearth_overhead,logistic_balanced,model_validation,320,0.4442593212455824,,0.5032938076416337,0.6

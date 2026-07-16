@@ -1,0 +1,37 @@
+{
+  "schema_version": "eaton-mapillary-subset-validation-v1",
+  "split_dir": "data/reference/external_validation/eaton_component_direction_v1",
+  "matches_csv": "data/reference/external_validation/eaton_pre_mapillary/best_matches.csv",
+  "output_dir": "data/reference/external_validation/eaton_pre_mapillary/subset_validation",
+  "backbone": "dinov2_vitb14",
+  "seed": 13,
+  "subsets": {
+    "good": {
+      "model_fit": 504,
+      "model_validation": 170,
+      "spatial_confirmation": 403
+    },
+    "matched": {
+      "model_fit": 1072,
+      "model_validation": 320,
+      "spatial_confirmation": 852
+    }
+  },
+  "files": {
+    "subset_counts": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/subset_counts.csv",
+    "pre_mapillary_image_manifest": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/pre_mapillary_image_manifest.csv",
+    "subset_fit_metrics": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/subset_fit_metrics.csv",
+    "subset_fit_val_selected_metrics": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/subset_fit_val_selected_metrics.csv",
+    "subset_fit_predictions": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/subset_fit_predictions.csv",
+    "feature_inventory": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/feature_inventory.csv",
+    "existing_alphaearth_subset_metrics": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/existing_alphaearth_subset_metrics.csv",
+    "post_baseline_subset_metrics": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/post_baseline_subset_metrics.csv",
+    "post_baseline_subset_summary": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/post_baseline_subset_summary.csv",
+    "model_validation_comparison": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/model_validation_comparison.csv",
+    "spatial_confirmation_pre_event": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/spatial_confirmation_pre_event.csv",
+    "summary": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/summary.md",
+    "run_profile": "data/reference/external_validation/eaton_pre_mapillary/subset_validation/run_profile.json"
+  },
+  "pre_embedding_cache": "outputs/features/eaton_mapillary_pre_image_deep_embeddings.csv",
+  "crossview_models_root": "../CrossViewGate/outputs/eaton_component_direction_v1/development_models_protocol_v1/models"
+}

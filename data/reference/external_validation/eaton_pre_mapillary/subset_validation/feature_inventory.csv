@@ -1,0 +1,7 @@
+protocol,subset,feature_set,n_feature_columns,missing_all_rows
+subset_fit,good,pre_mapillary_image_deep,1536,0
+subset_fit,good,alphaearth_overhead,128,0
+subset_fit,good,pre_mapillary_alphaearth,1664,0
+subset_fit,matched,pre_mapillary_image_deep,1536,0
+subset_fit,matched,alphaearth_overhead,128,0
+subset_fit,matched,pre_mapillary_alphaearth,1664,0
