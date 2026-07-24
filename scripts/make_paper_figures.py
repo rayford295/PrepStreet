@@ -296,6 +296,39 @@ def fig4_error_ladder():
     save(fig, "fig4_error_ladder")
 
 
+# ---------------------------------------------------------------- Fig 8: cross-event recovery
+def fig8_crossevent():
+    events = [
+        ("Hurricane Milton\n(2024, in-domain CV)", 0.5972, 0.6457, "92.5%"),
+        ("Hurricane Ian\n(2022, external)", 0.5687, 0.6500, "87.5%"),
+        ("Eaton Fire\n(2025, exploratory)", 0.4825, 0.6856, "70.4%"),
+    ]
+    fig, ax = plt.subplots(figsize=(5.8, 3.3))
+    xs = np.arange(len(events))
+    width = 0.36
+    pre = ax.bar(xs - width / 2, [e[1] for e in events], width, color="#3987e5", zorder=3,
+                 label="Pre-event AlphaEarth (10 m)")
+    post = ax.bar(xs + width / 2, [e[2] for e in events], width, color="#0d366b", zorder=3,
+                  label="Post-disaster image baseline")
+    for bar, event in zip(pre, events):
+        ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.014, f"{event[1]:.3f}",
+                ha="center", fontsize=8, color=INK, fontweight="bold")
+        ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() / 2, event[3],
+                ha="center", fontsize=8.5, color="white", fontweight="bold")
+    for bar, event in zip(post, events):
+        ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.014, f"{event[2]:.3f}",
+                ha="center", fontsize=8, color=INK, fontweight="bold")
+    ax.set_ylim(0, 0.80)
+    ax.set_xticks(xs, [e[0] for e in events], fontsize=8)
+    ax.set_ylabel("Severity macro-F1")
+    ax.set_title("Pre-event AlphaEarth recovery of the post-disaster baseline")
+    ax.legend(frameon=False, fontsize=8, loc="upper left")
+    ax.yaxis.grid(True, color=GRID, lw=0.7, zorder=0)
+    despine(ax, keep=("bottom",))
+    ax.tick_params(left=False)
+    save(fig, "fig8_crossevent")
+
+
 # ---------------------------------------------------------------- Fig 5: segment maps
 def fig5_segment_maps():
     seg = pd.read_csv(ROOT / "outputs/experiments/v2_full/segment_risk_table.csv", dtype={"nearest_street_segment_id": str})
@@ -442,6 +475,7 @@ if __name__ == "__main__":
     fig2_study_area()
     fig3_qualitative()
     fig4_error_ladder()
+    fig8_crossevent()
     fig5_segment_maps()
     fig6_controllability()
     fig7_importance_semantics()
