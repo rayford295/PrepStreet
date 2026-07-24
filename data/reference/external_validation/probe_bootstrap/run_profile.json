@@ -1,0 +1,5 @@
+{
+  "schema_version": "external-probe-bootstrap-v1",
+  "n_boot": 2000,
+  "seed": 13
+}

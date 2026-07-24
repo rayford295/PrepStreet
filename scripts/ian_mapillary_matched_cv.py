@@ -81,11 +81,16 @@ def grouped_cv_metrics(
         x = feature_matrix(features)
         for model_name in ("logistic_balanced", "random_forest_balanced"):
             oof_pred = np.empty(len(data), dtype=object)
+            oof_proba = np.full((len(data), len(CLASS_ORDER)), np.nan)
             for fold, (train_idx, test_idx) in enumerate(splitter.split(x, y, groups)):
                 model = base.classification_models(seed)[model_name]
                 model.fit(x[train_idx], y[train_idx])
                 pred = model.predict(x[test_idx])
                 oof_pred[test_idx] = pred
+                proba = model.predict_proba(x[test_idx])
+                class_index = {label: i for i, label in enumerate(model.classes_)}
+                for j, label in enumerate(CLASS_ORDER):
+                    oof_proba[test_idx, j] = proba[:, class_index[label]]
                 row = {
                     "feature_set": feature_set,
                     "model": model_name,
@@ -106,17 +111,19 @@ def grouped_cv_metrics(
             }
             oof_row.update(base.metrics_from_labels(y, oof_pred.astype(str)))
             oof_rows.append(oof_row)
-            prediction_rows.append(
-                pd.DataFrame(
-                    {
-                        "sample_id": data["sample_id"].to_numpy(),
-                        "feature_set": feature_set,
-                        "model": model_name,
-                        "target": y,
-                        "oof_prediction": oof_pred.astype(str),
-                    }
-                )
+            frame = pd.DataFrame(
+                {
+                    "sample_id": data["sample_id"].to_numpy(),
+                    "spatial_block_id": data["spatial_block_id"].to_numpy(),
+                    "feature_set": feature_set,
+                    "model": model_name,
+                    "target": y,
+                    "oof_prediction": oof_pred.astype(str),
+                }
             )
+            for j, label in enumerate(CLASS_ORDER):
+                frame[f"oof_prob_{label}"] = oof_proba[:, j]
+            prediction_rows.append(frame)
 
     folds = pd.DataFrame(fold_rows)
     summary = (
