@@ -41,6 +41,7 @@ SEV_COLOR = {"mild": "#86b6ef", "Moderate": "#2a78d6", "Severe": "#104281"}  # b
 BLUE_SEQ = ["#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#256abf", "#184f95", "#0d366b"]  # 100->700
 AQUA_SEQ = ["#d7f2e7", "#a8e2cb", "#6cc9a4", "#1baf7a", "#128a5f", "#0c5e42"]
 LADDER = ["#86b6ef", "#3987e5", "#1c5cab", "#0d366b"]  # ordinal blue 250/400/550/700
+LADDER5 = ["#86b6ef", "#6da7ec", "#3987e5", "#1c5cab", "#0d366b"]  # ordinal blue, five rungs
 CMAP_BLUE = LinearSegmentedColormap.from_list("seq_blue", BLUE_SEQ)
 CMAP_AQUA = LinearSegmentedColormap.from_list("seq_aqua", AQUA_SEQ)
 
@@ -261,14 +262,15 @@ def fig3_qualitative():
 def fig4_error_ladder():
     stages = [
         ("Unconditioned\ngeneration", 0.3133),
-        ("Predicted-severity\n(deployable)", 0.3658),
+        ("Predicted\n(street view)", 0.3658),
+        ("Predicted\n(AlphaEarth 10 m)", 0.3961),
         ("GT-severity\n(conditioning ceiling)", 0.4830),
         ("Real post image\n(probe ceiling)", 0.6457),
     ]
-    fig, ax = plt.subplots(figsize=(5.4, 3.4))
+    fig, ax = plt.subplots(figsize=(6.2, 3.4))
     xs = np.arange(len(stages))
     vals = [v for _, v in stages]
-    bars = ax.bar(xs, vals, width=0.58, color=LADDER, zorder=3)
+    bars = ax.bar(xs, vals, width=0.58, color=LADDER5, zorder=3)
     for b, v in zip(bars, vals):
         ax.text(b.get_x() + b.get_width() / 2, v + 0.012, f"{v:.3f}", ha="center", fontsize=8.5,
                 color=INK, fontweight="bold")
@@ -280,9 +282,9 @@ def fig4_error_ladder():
                     arrowprops=dict(arrowstyle="<->", color=INK2, lw=0.9))
         ax.text((i + j) / 2, y + 0.013, text, ha="center", fontsize=7.3, color=INK2)
 
-    bracket(0, 2, 0.615, "conditioning channel  +0.17")
-    bracket(1, 2, 0.545, "severity-predictor gap")
-    bracket(2, 3, 0.725, "conditioning headroom")
+    bracket(0, 3, 0.615, "conditioning channel  +0.17")
+    bracket(1, 2, 0.545, "predictor transfer  +2.9 cls → +3.0 gen")
+    bracket(3, 4, 0.725, "conditioning headroom")
 
     ax.set_ylim(0, 0.80)
     ax.set_xticks(xs, [s for s, _ in stages], fontsize=7.6)
