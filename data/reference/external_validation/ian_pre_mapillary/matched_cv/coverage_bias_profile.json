@@ -1,0 +1,12 @@
+{
+  "schema_version": "ian-mapillary-coverage-bias-v1",
+  "files": {
+    "coverage_bias_csv": "data/reference/external_validation/ian_pre_mapillary/matched_cv/coverage_bias.csv",
+    "coverage_bias_md": "data/reference/external_validation/ian_pre_mapillary/matched_cv/coverage_bias.md"
+  },
+  "scopes": {
+    "full": 4078,
+    "matched": 886,
+    "good": 651
+  }
+}

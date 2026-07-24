@@ -1,0 +1,31 @@
+{
+  "schema_version": "ian-mapillary-matched-cv-v1",
+  "split_dir": "data/reference/external_validation/ian_hurricane_original",
+  "matches_csv": "data/reference/external_validation/ian_pre_mapillary/best_matches.csv",
+  "output_dir": "data/reference/external_validation/ian_pre_mapillary/matched_cv",
+  "backbone": "dinov2_vitb14",
+  "seed": 13,
+  "n_splits": 5,
+  "subset_counts": {
+    "good": {
+      "mild": 387,
+      "Moderate": 191,
+      "Severe": 73
+    },
+    "matched": {
+      "mild": 512,
+      "Moderate": 288,
+      "Severe": 86
+    }
+  },
+  "files": {
+    "good_cv_fold_metrics": "data/reference/external_validation/ian_pre_mapillary/matched_cv/good_cv_fold_metrics.csv",
+    "good_cv_summary": "data/reference/external_validation/ian_pre_mapillary/matched_cv/good_cv_summary.csv",
+    "good_oof_predictions": "data/reference/external_validation/ian_pre_mapillary/matched_cv/good_oof_predictions.csv",
+    "matched_cv_fold_metrics": "data/reference/external_validation/ian_pre_mapillary/matched_cv/matched_cv_fold_metrics.csv",
+    "matched_cv_summary": "data/reference/external_validation/ian_pre_mapillary/matched_cv/matched_cv_summary.csv",
+    "matched_oof_predictions": "data/reference/external_validation/ian_pre_mapillary/matched_cv/matched_oof_predictions.csv",
+    "summary": "data/reference/external_validation/ian_pre_mapillary/matched_cv/summary.md",
+    "run_profile": "data/reference/external_validation/ian_pre_mapillary/matched_cv/run_profile.json"
+  }
+}
