@@ -312,6 +312,28 @@ def build_parser() -> argparse.ArgumentParser:
     surge.add_argument("--out", default="data/reference/modeling_features/sample_surge_features.csv")
     surge.add_argument("--metadata-out", default="metadata/sample_surge_features_profile.json")
 
+    train_probe = subparsers.add_parser(
+        "train-site-probe",
+        help="Fit the deployable AlphaEarth-only severity probe and save JSON coefficients.",
+    )
+    train_probe.add_argument(
+        "--embeddings-csv", default="data/reference/spatial_context/sample_alphaearth_embeddings.csv"
+    )
+    train_probe.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    train_probe.add_argument("--out", default="data/reference/site_model/site_probe_alphaearth.json")
+
+    assess = subparsers.add_parser(
+        "assess-address",
+        help="Address -> geocode -> AlphaEarth -> severity prior + report (research prototype).",
+    )
+    assess.add_argument("--address", required=True)
+    assess.add_argument("--out", default="outputs/site_assessments/latest")
+    assess.add_argument("--probe-json", default="data/reference/site_model/site_probe_alphaearth.json")
+    assess.add_argument("--year", default=2023, type=int)
+    assess.add_argument("--ee-project", default=None)
+    assess.add_argument("--google-maps-api-key", default=None, help="Falls back to GOOGLE_MAPS_API_KEY env var.")
+    assess.add_argument("--allow-event-year", action="store_true")
+
     return parser
 
 
@@ -611,6 +633,45 @@ def main(argv: list[str] | None = None) -> int:
             metadata_out=args.metadata_out,
         )
         print(f"Sampled surge features for {payload['sample_count']} samples.")
+        return 0
+
+    if args.command == "train-site-probe":
+        from .site_assessment import train_site_probe
+
+        payload = train_site_probe(
+            embeddings_csv=args.embeddings_csv,
+            locations_csv=args.locations_csv,
+            out_json=args.out,
+        )
+        print(
+            f"Trained {payload['feature_set']} probe on {payload['n_train']} samples "
+            f"(in-sample macro-F1 {payload['train_macro_f1_in_sample']:.4f}); saved to {args.out}"
+        )
+        return 0
+
+    if args.command == "assess-address":
+        import os
+
+        from .site_assessment import assess_address
+
+        assessment = assess_address(
+            address=args.address,
+            out_dir=args.out,
+            probe_json=args.probe_json,
+            year=args.year,
+            ee_project=args.ee_project,
+            google_maps_api_key=args.google_maps_api_key or os.environ.get("GOOGLE_MAPS_API_KEY"),
+            allow_event_year=args.allow_event_year,
+        )
+        prediction = assessment.get("prediction")
+        if prediction:
+            probs = ", ".join(
+                f"{cls} {prediction['probabilities'][cls]:.1%}" for cls in prediction["probabilities"]
+            )
+            print(f"Predicted severity: {prediction['predicted_severity']} ({probs})")
+        else:
+            print(f"Prediction unavailable: {assessment.get('prediction_error')}")
+        print(f"Report: {assessment['report_path']}")
         return 0
 
     if args.command == "evaluate-generation":
