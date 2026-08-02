@@ -295,6 +295,9 @@ code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-si
 pre { background: var(--pre-bg); color: var(--pre-ink); padding: 14px 16px;
   border-radius: 8px; overflow-x: auto; font-size: .88rem; }
 ol { line-height: 1.55; }
+.attribution { font-size: .78rem; color: var(--muted); margin-top: 30px;
+  border-top: 1px solid var(--line); padding-top: 14px; }
+.attribution a { color: var(--muted); }
 @media (max-width: 980px) { .stages.cols-3, .stages.cols-4, .dial-pair {
   grid-template-columns: 1fr; } }
 """
@@ -363,6 +366,11 @@ prepstreet assess-address --address "150 Main St, Horseshoe Beach, FL 32648"</pr
       <li>Reference skill on the training event is grouped-CV macro-F1 0.5972;
           wildfire transfer is substantially weaker (Eaton: 70% recovery).</li>
   </ol></div>
+  <p class="attribution">Street-level imagery &copy; Mapillary contributors,
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+  (downscaled excerpts shown for research demonstration). Generated scenes are
+  model outputs, not photographs. Code:
+  <a href="https://github.com/rayford295/PrepStreet">github.com/rayford295/PrepStreet</a>.</p>
 </main>
 </body></html>"""
 
