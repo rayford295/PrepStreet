@@ -349,6 +349,8 @@ def build_parser() -> argparse.ArgumentParser:
     site_demo.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
     site_demo.add_argument("--probe-json", default="data/reference/site_model/site_probe_alphaearth.json")
     site_demo.add_argument("--per-class", default=2, type=int)
+    site_demo.add_argument("--generated-dir", default="outputs/generation/ip2p_milton/generated_test")
+    site_demo.add_argument("--controllability-dir", default="outputs/generation/controllability")
 
     return parser
 
@@ -700,8 +702,13 @@ def main(argv: list[str] | None = None) -> int:
             locations_csv=args.locations_csv,
             probe_json=args.probe_json,
             per_class=args.per_class,
+            generated_dir=args.generated_dir,
+            controllability_dir=args.controllability_dir,
         )
-        print(f"Wrote {payload['n_examples']}-example demo site to {payload['index_html']}")
+        print(
+            f"Wrote {payload['n_examples']}-example demo site "
+            f"({payload['n_with_generation']} with generated scenes) to {payload['index_html']}"
+        )
         return 0
 
     if args.command == "evaluate-generation":
