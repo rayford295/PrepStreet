@@ -72,11 +72,22 @@ address ──geocode──> lon/lat ──Earth Engine──> AlphaEarth 2023 (
 
 ## Phase 3 — web demo
 
-- Thin service wrapping `assess_address()` (FastAPI backend + single-page
-  frontend, or Gradio for speed); async job per address since EE + geocode
-  take seconds.
-- Server holds the EE service-account credential and Maps key; clients
-  never see keys. Cache embeddings by rounded coordinate.
+- **Offline demo site — shipped.** `prepstreet build-site-demo` generates a
+  self-contained `outputs/site_demo/index.html` from LOCAL example imagery
+  and the committed embeddings + probe: per severity class, the two
+  highest-confidence correct predictions, each card showing pre-event image
+  -> probability bars -> observed post-event ground truth, plus a
+  bring-your-own-APIs section and the caveats block. No network, no keys;
+  raw imagery stays out of git (the page lives under gitignored `outputs/`).
+- Reuse model: the demo is the shareable showcase; anyone wanting live
+  address lookups wires their own credentials (`earthengine authenticate`,
+  `GOOGLE_MAPS_API_KEY`) and uses `assess-address` — the demo page
+  documents exactly this.
+- Later interactive version: thin service wrapping `assess_address()`
+  (FastAPI backend + single-page frontend, or Gradio); async job per
+  address since EE + geocode take seconds. Server holds the EE
+  service-account credential and Maps key; clients never see keys. Cache
+  embeddings by rounded coordinate.
 - **Imagery licensing**: Google Street View tiles may be *displayed* via
   the official API but Google ToS restricts storing/deriving from them —
   for model-input imagery prefer Mapillary (CC-BY-SA) and use Google only

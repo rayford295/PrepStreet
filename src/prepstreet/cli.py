@@ -334,6 +334,22 @@ def build_parser() -> argparse.ArgumentParser:
     assess.add_argument("--google-maps-api-key", default=None, help="Falls back to GOOGLE_MAPS_API_KEY env var.")
     assess.add_argument("--allow-event-year", action="store_true")
 
+    site_demo = subparsers.add_parser(
+        "build-site-demo",
+        help="Generate a self-contained offline demo website from local example imagery.",
+    )
+    site_demo.add_argument(
+        "--data-root",
+        default="disaster-dataset-Yifan-all/Bi-temporal_hurricane",
+    )
+    site_demo.add_argument("--out", default="outputs/site_demo")
+    site_demo.add_argument(
+        "--embeddings-csv", default="data/reference/spatial_context/sample_alphaearth_embeddings.csv"
+    )
+    site_demo.add_argument("--locations-csv", default="data/reference/bi_temporal_hurricane/Location.csv")
+    site_demo.add_argument("--probe-json", default="data/reference/site_model/site_probe_alphaearth.json")
+    site_demo.add_argument("--per-class", default=2, type=int)
+
     return parser
 
 
@@ -672,6 +688,20 @@ def main(argv: list[str] | None = None) -> int:
         else:
             print(f"Prediction unavailable: {assessment.get('prediction_error')}")
         print(f"Report: {assessment['report_path']}")
+        return 0
+
+    if args.command == "build-site-demo":
+        from .site_demo import build_site_demo
+
+        payload = build_site_demo(
+            data_root=args.data_root,
+            out_dir=args.out,
+            embeddings_csv=args.embeddings_csv,
+            locations_csv=args.locations_csv,
+            probe_json=args.probe_json,
+            per_class=args.per_class,
+        )
+        print(f"Wrote {payload['n_examples']}-example demo site to {payload['index_html']}")
         return 0
 
     if args.command == "evaluate-generation":
