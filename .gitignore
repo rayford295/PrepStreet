@@ -54,3 +54,4 @@ paper/*.docx
 Thumbs.db
 .vscode/
 .idea/
+data/reference/fema_benchmark/nfhl_ian.geojson
