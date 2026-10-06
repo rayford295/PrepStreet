@@ -31,3 +31,21 @@ Produced by `scripts/make_figures_abstract2027.py` (run from the repo root). The
 | fig7_crossevent | Fig. 7 Cross-event recovery | Fig. 9 |
 
 Fig. 5 drops the "+ FEMA zone as feature" rows shown in the manuscript version; the model rows are labeled by their exact feature sets (Milton: AlphaEarth + hazard + context, ρ = 0.77; Ian: AlphaEarth + hazard, ρ = 0.83).
+
+## Manuscript v6 figures (`v7/`, 2026-10-06)
+
+Produced by `scripts/make_paper_figures_v7.py` (run from the repo root); the methodology figure comes from `scripts/make_method_figure.py`. Same style rules as `abstract2027/`. Figures 1, 3, 4 and 6 are identical to the abstract versions; the others are manuscript-specific.
+
+| File | Manuscript figure |
+| --- | --- |
+| fig1_study_area | Fig. 1 Study area and Milton best track |
+| fig2_method | Fig. 2 Methodological framework (new: inputs with feature dimensions, Stage A with segment-grouped validation feeding Stage B and Stage C, training-only supervision, external validation) |
+| fig3_importance | Fig. 3 Permutation importance and damage types by viewpoint |
+| fig4_segment_maps | Fig. 4 Street-segment maps |
+| fig5_fema | Fig. 5 FEMA benchmark, all Ian zones with >= 20 samples and the "+ FEMA as feature" rows |
+| fig6_generation | Fig. 6 Qualitative generation grid |
+| fig7_error_ladder | Fig. 7 Generation error ladder |
+| fig8_controllability | Fig. 8 Scenario controllability |
+| fig9_crossevent | Fig. 9 Cross-event recovery; black marks show the share after reweighting |
+
+Build the Word manuscript with `python scripts/build_manuscript_docx_v6.py paper/manuscript.md <out.docx> paper/figures/v7`.
