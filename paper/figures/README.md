@@ -15,3 +15,19 @@ Current (manuscript v5, figures v6, 2026-10-03), produced by `scripts/make_paper
 | fig9_crossevent | Fig. 9 Cross-event recovery and Ian matched subset |
 
 `archive_v4/` holds the superseded v4 figures (old numbering); `docx_media/` holds the images extracted from the 2026-09-30 Word draft.
+
+## 2027 extended abstract (`abstract2027/`, 2026-10-06)
+
+Produced by `scripts/make_figures_abstract2027.py` (run from the repo root). These figures follow a stricter style than v6: all text is pure black, with no footnotes, sample-size labels, or colored text, and only three color roles: a warm ramp for damage severity, deep blue (#1f5f99) for our model, and neutral gray (#8f8f8f) for reference products (FEMA flood zones, heuristics). Each figure is drawn at its printed width (6.5 in), so font sizes (8–9 pt, Arial) are true on paper.
+
+| File | Abstract figure | Source in the manuscript |
+| --- | --- | --- |
+| fig1_study_area | Fig. 1 Study area | Fig. 1 |
+| fig2_framework | Fig. 2 Framework (redrawn; adds the AlphaEarth input and the training-only boundary) | Fig. 2 |
+| fig3_importance | Fig. 3 Feature importance and damage types by viewpoint | Fig. 3 |
+| fig4_segment_maps | Fig. 4 Street-segment risk maps | Fig. 4 |
+| fig5_fema | Fig. 5 FEMA flood zones versus observed damage and rankings | Fig. 5 |
+| fig6_generation | Fig. 6 Generation grid (panoramas cropped from `docx_media/image5.png`, relabeled) | Fig. 6 |
+| fig7_crossevent | Fig. 7 Cross-event recovery | Fig. 9 |
+
+Fig. 5 drops the "+ FEMA zone as feature" rows shown in the manuscript version; the model rows are labeled by their exact feature sets (Milton: AlphaEarth + hazard + context, ρ = 0.77; Ian: AlphaEarth + hazard, ρ = 0.83).
