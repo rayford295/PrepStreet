@@ -169,7 +169,7 @@ PrepStreet/
 
 ## Research Direction
 
-**Canonical storyline (2026-10-10):** the 2027 extended abstract in [paper/abstract2027](paper/abstract2027/README.md) — two hurricanes (Milton, Ian) and a predict–generate–integrate framework. Later writing follows its framing and numbers.
+**Canonical storyline (2026-10-10):** the 2027 extended abstract in [paper/abstract2027](paper/abstract2027/README.md) — two hurricanes (Milton, Ian) and a predict–generate–integrate framework. Later writing follows its framing and numbers. The current full manuscript is v7.1 (`paper/manuscript_v7.reviewed.md`, built to `paper/reports/2026-10-10_manuscript_v7.1.docx`), which follows the abstract: two research questions, Hurricanes Milton and Ian, Stage A predict → B generate → C integrate.
 
 The project is organized around three tasks:
 
