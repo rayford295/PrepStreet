@@ -169,6 +169,8 @@ PrepStreet/
 
 ## Research Direction
 
+**Canonical storyline (2026-10-10):** the 2027 extended abstract in [paper/abstract2027](paper/abstract2027/README.md) — two hurricanes (Milton, Ian) and a predict–generate–integrate framework. Later writing follows its framing and numbers.
+
 The project is organized around three tasks:
 
 1. Damage severity prediction from pre-disaster imagery and hazard/spatial features.
