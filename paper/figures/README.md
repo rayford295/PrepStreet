@@ -1,5 +1,7 @@
 # Paper figures
 
+> **2026-10-10:** the canonical storyline is now the 2027 extended abstract in [`../abstract2027/`](../abstract2027/README.md). Its Fig. 2 is the author's hand-drawn framework (`../abstract2027/fig2_framework.png`), which supersedes `abstract2027_v2/fig2_framework`.
+
 Current (manuscript v5, figures v6, 2026-10-03), produced by `scripts/make_paper_figures_v6.py`:
 
 | File | Manuscript figure |
