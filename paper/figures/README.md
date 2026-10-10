@@ -18,6 +18,10 @@ Current (manuscript v5, figures v6, 2026-10-03), produced by `scripts/make_paper
 
 `archive_v4/` holds the superseded v4 figures (old numbering); `docx_media/` holds the images extracted from the 2026-09-30 Word draft.
 
+## Manuscript v7 (`manuscript_v7/`, 2026-10-10)
+
+Manuscript v7 (`paper/manuscript_v7.md`) follows the 2027 abstract storyline, so it reuses the abstract figures one-to-one: `fig1, fig3–fig7` are copies of `abstract2027_v2/`, and `fig2_framework.png` is the author's hand-drawn framework from `../abstract2027/`. Build: `python scripts/build_manuscript_docx_v6.py paper/manuscript_v7.md paper/reports/2026-10-10_manuscript_v7.docx paper/figures/manuscript_v7`.
+
 ## 2027 extended abstract (`abstract2027/`, 2026-10-06)
 
 Produced by `scripts/make_figures_abstract2027.py` (run from the repo root). These figures follow a stricter style than v6: all text is pure black, with no footnotes, sample-size labels, or colored text, and only three color roles: a warm ramp for damage severity, deep blue (#1f5f99) for our model, and neutral gray (#8f8f8f) for reference products (FEMA flood zones, heuristics). Each figure is drawn at its printed width (6.5 in), so font sizes (8–9 pt, Arial) are true on paper.
