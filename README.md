@@ -6,7 +6,7 @@
 *Multimodal GeoAI for street-level prediction and visualization*
 
 [![Abstract](https://img.shields.io/badge/abstract-2027-2c6fb7)](paper/abstract2027/2026-10-13_abstract2027_extended_abstract_final.pdf)
-[![Manuscript](https://img.shields.io/badge/manuscript-v7.1%20%C2%B7%20in%20preparation-b31b1b)](paper/reports/2026-10-10_manuscript_v7.1.pdf)
+[![Manuscript](https://img.shields.io/badge/manuscript-v7.2%20%C2%B7%20in%20preparation-b31b1b)](paper/reports/2026-10-13_manuscript_v7.2.pdf)
 [![Demo](https://img.shields.io/badge/demo-project%20page-500000)](https://rayford295.github.io/PrepStreet/)
 [![Results](https://img.shields.io/badge/results-run%20log-168a58)](docs/results/README.md)
 

@@ -18,7 +18,10 @@ Current (manuscript v5, figures v6, 2026-10-03), produced by `scripts/make_paper
 
 `archive_v4/` holds the superseded v4 figures (old numbering); `docx_media/` holds the images extracted from the 2026-09-30 Word draft.
 
-## Manuscript v7 (`manuscript_v7/`, 2026-10-10)
+## Manuscript v7 (`manuscript_v7/`, 2026-10-10; updated 2026-10-13 for v7.2)
+
+**2026-10-13 (v7.2):** `fig2_framework.png` replaced by the author's final icon-style framework from `../abstract2027/fig2_framework.png`; `fig6_unit_maps.png` (copy of `abstract2027_v3/fig6_unit_maps.png`, Milton segments + Ian blocks vs FEMA) replaces `fig6_segment_maps.png` as Fig. 6. Source: `paper/manuscript_v7.2.md`; build: `python scripts/build_manuscript_docx_v6.py paper/manuscript_v7.2.md paper/reports/2026-10-13_manuscript_v7.2.docx paper/figures/manuscript_v7`.
+
 
 Manuscript v7 (`paper/manuscript_v7.md`) follows the 2027 abstract storyline, so it reuses the abstract figures one-to-one: `fig1, fig3–fig7` are copies of `abstract2027_v2/`, and `fig2_framework.png` is the author's hand-drawn framework from `../abstract2027/`. Build: `python scripts/build_manuscript_docx_v6.py paper/manuscript_v7.md paper/reports/2026-10-10_manuscript_v7.docx paper/figures/manuscript_v7`.
 
