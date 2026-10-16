@@ -6,7 +6,7 @@
 *Multimodal GeoAI for street-level prediction and visualization*
 
 [![Abstract](https://img.shields.io/badge/abstract-2027-2c6fb7)](paper/abstract2027/2026-10-13_abstract2027_extended_abstract_final.pdf)
-[![Manuscript](https://img.shields.io/badge/manuscript-v7.2%20%C2%B7%20in%20preparation-b31b1b)](paper/reports/2026-10-13_manuscript_v7.2.pdf)
+[![Manuscript](https://img.shields.io/badge/manuscript-1st%20draft%20%C2%B7%202026--10--16-b31b1b)](paper/reports/2026-10-16_manuscript_1st_draft.pdf)
 [![Demo](https://img.shields.io/badge/demo-project%20page-500000)](https://rayford295.github.io/PrepStreet/)
 [![Results](https://img.shields.io/badge/results-run%20log-168a58)](docs/results/README.md)
 
@@ -14,8 +14,9 @@
 
 </div>
 
-> Extended abstract submitted to the AAG 2027 GeoAI for Disaster Resilience II session; full manuscript in preparation.
-> Yifan Yang and Lei Zou, Department of Geography, Texas A&M University.
+> Extended abstract submitted to the AAG 2027 GeoAI for Disaster Resilience II session. Full manuscript: first complete draft
+> (2026-10-16), Yifan Yang, Lei Zou, Heng Cai, and Andrew Klein,
+> Department of Geography, Texas A&M University.
 
 Street-view damage assessment is retrospective: it needs the post-disaster
 photo. PrepStreet asks how much of that damage is already legible **before
@@ -126,9 +127,9 @@ docs/                 design notes, research logs, results/
 @misc{yang2026prepstreet,
   title  = {Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for
             Street-Level Prediction and Visualization},
-  author = {Yang, Yifan and Zou, Lei},
+  author = {Yang, Yifan and Zou, Lei and Cai, Heng and Klein, Andrew},
   year   = {2026},
-  note   = {Extended abstract, 2027. Code: https://github.com/rayford295/PrepStreet}
+  note   = {Manuscript in preparation. Code: https://github.com/rayford295/PrepStreet}
 }
 ```
 
