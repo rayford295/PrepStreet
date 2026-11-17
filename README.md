@@ -5,7 +5,7 @@
 **Seeing Hurricane Damage Before It Happens**<br>
 *Multimodal GeoAI for street-level prediction and visualization*
 
-[![Abstract](https://img.shields.io/badge/abstract-2027-2c6fb7)](paper/abstract2027/2026-10-13_abstract2027_extended_abstract_final.pdf)
+[![Abstract](https://img.shields.io/badge/extended%20abstract-2026--10--13-2c6fb7)](paper/abstract2027/2026-10-13_extended_abstract_final.pdf)
 [![Manuscript](https://img.shields.io/badge/manuscript-1st%20draft%20%C2%B7%202026--10--16-b31b1b)](paper/reports/2026-10-16_manuscript_1st_draft.pdf)
 [![Demo](https://img.shields.io/badge/demo-project%20page-500000)](https://rayford295.github.io/PrepStreet/)
 [![Results](https://img.shields.io/badge/results-run%20log-168a58)](docs/results/README.md)
@@ -14,7 +14,7 @@
 
 </div>
 
-> Extended abstract submitted to the AAG 2027 GeoAI for Disaster Resilience II session. Full manuscript: first complete draft
+> Extended abstract (2026-10-13). Full manuscript: first complete draft
 > (2026-10-16), Yifan Yang, Lei Zou, Heng Cai, and Andrew Klein,
 > Department of Geography, Texas A&M University.
 

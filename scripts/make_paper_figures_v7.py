@@ -12,10 +12,10 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
 
-spec = importlib.util.spec_from_file_location("sam", "scripts/make_figures_abstract2027.py"); sam = importlib.util.module_from_spec(spec); spec.loader.exec_module(sam)
-OUT = "paper/figures/v7"; os.makedirs(OUT, exist_ok=True); sam.OUT = OUT
-K, AX, GRID, SEV, SEV_LAB, BLUE, GRAY, LGRAY, W = sam.K, sam.AX, sam.GRID, sam.SEV, sam.SEV_LAB, sam.BLUE, sam.GRAY, sam.LGRAY, sam.W
-save, vgrid, clean_y = sam.save, sam.vgrid, sam.clean_y
+spec = importlib.util.spec_from_file_location("abs1", "scripts/make_figures_abstract2027.py"); abs1 = importlib.util.module_from_spec(spec); spec.loader.exec_module(abs1)
+OUT = "paper/figures/v7"; os.makedirs(OUT, exist_ok=True); abs1.OUT = OUT
+K, AX, GRID, SEV, SEV_LAB, BLUE, GRAY, LGRAY, W = abs1.K, abs1.AX, abs1.GRID, abs1.SEV, abs1.SEV_LAB, abs1.BLUE, abs1.GRAY, abs1.LGRAY, abs1.W
+save, vgrid, clean_y = abs1.save, abs1.vgrid, abs1.clean_y
 
 def fig2():
     subprocess.run([sys.executable, "scripts/make_method_figure.py", f"{OUT}/fig2_method"], check=True)
@@ -23,8 +23,8 @@ def fig2():
 def fig5():
     """Full FEMA benchmark: all zones with >= 20 samples, and the '+ FEMA as feature' rows."""
     from matplotlib.patches import Patch as P
-    mz = pd.read_csv(f"{sam.FB}/milton_fema_zones.csv"); iz = pd.read_csv(f"{sam.FB}/ian_fema_zones.csv")
-    mseg = pd.read_csv(f"{sam.FB}/fema_milton_segment_ranking.csv"); iblk = pd.read_csv(f"{sam.FB}/fema_ian_block_ranking.csv")
+    mz = pd.read_csv(f"{abs1.FB}/milton_fema_zones.csv"); iz = pd.read_csv(f"{abs1.FB}/ian_fema_zones.csv")
+    mseg = pd.read_csv(f"{abs1.FB}/fema_milton_segment_ranking.csv"); iblk = pd.read_csv(f"{abs1.FB}/fema_ian_block_ranking.csv")
     fig = plt.figure(figsize=(W, 5.6)); gs = fig.add_gridspec(2, 2, height_ratios=[1.1, 1], width_ratios=[1.1, 1], hspace=0.45, wspace=0.75)
     ax = fig.add_subplot(gs[0, 0]); sam_map_panel(ax, mz)
     axb = fig.add_subplot(gs[0, 1]); rows = []
@@ -62,18 +62,18 @@ def fig5():
 def sam_map_panel(ax, mz):
     import geopandas as gpd
     from shapely.geometry import MultiPoint
-    fema = gpd.read_file(f"{sam.FB}/nfhl_hsb.geojson"); ZC = {"AE": "#d4d4d4", "VE": "#8f8f8f"}
+    fema = gpd.read_file(f"{abs1.FB}/nfhl_hsb.geojson"); ZC = {"AE": "#d4d4d4", "VE": "#8f8f8f"}
     fema["zc"] = fema.FLD_ZONE.where(fema.FLD_ZONE.isin(["AE", "VE"]), "other")
     mask = gpd.GeoSeries([MultiPoint(list(zip(mz.lon, mz.lat)))], crs=4326).to_crs(32617).iloc[0].convex_hull.buffer(90)
     mask = gpd.GeoSeries([mask], crs=32617).to_crs(4326).iloc[0]
     fc = fema.copy(); fc["geometry"] = fc.geometry.intersection(mask); fc = fc[~fc.geometry.is_empty]
-    ax.set_facecolor(sam.LAND); wp = sam.water[sam.water.geom_type.isin(["Polygon", "MultiPolygon"])]; wp.plot(ax=ax, color=sam.WATER, edgecolor="none", zorder=0.5)
+    ax.set_facecolor(abs1.LAND); wp = abs1.water[abs1.water.geom_type.isin(["Polygon", "MultiPolygon"])]; wp.plot(ax=ax, color=abs1.WATER, edgecolor="none", zorder=0.5)
     for z, g in fc[fc.zc != "other"].groupby("zc"): g.plot(ax=ax, color=ZC[z], edgecolor="none", zorder=1)
-    sam.roads.plot(ax=ax, color="white", lw=0.8, zorder=2)
+    abs1.roads.plot(ax=ax, color="white", lw=0.8, zorder=2)
     for s in (0, 1, 2): d = mz[mz.y == s]; ax.scatter(d.lon, d.lat, s=2.2, c=SEV[s], linewidths=0, zorder=3 + s)
-    ax.set_xlim(*sam.XL); ax.set_ylim(*sam.YL); ax.set_aspect(sam.ASPECT); ax.set_xticks([]); ax.set_yticks([]); [sp.set_visible(False) for sp in ax.spines.values()]
-    ax.set_title("(a) Flood zones and damage", pad=14); sam.scalebar(ax); ax.set_anchor("N")
-    ax.legend(handles=[Patch(fc=ZC["AE"], label="Zone AE"), Patch(fc=ZC["VE"], label="Zone VE")] + sam.sev_handles(4.5),
+    ax.set_xlim(*abs1.XL); ax.set_ylim(*abs1.YL); ax.set_aspect(abs1.ASPECT); ax.set_xticks([]); ax.set_yticks([]); [sp.set_visible(False) for sp in ax.spines.values()]
+    ax.set_title("(a) Flood zones and damage", pad=14); abs1.scalebar(ax); ax.set_anchor("N")
+    ax.legend(handles=[Patch(fc=ZC["AE"], label="Zone AE"), Patch(fc=ZC["VE"], label="Zone VE")] + abs1.sev_handles(4.5),
               loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=5, handlelength=1.0, handletextpad=0.3, columnspacing=0.8, fontsize=7.5)
 
 def fig7():
@@ -132,8 +132,8 @@ def fig9():
     save(fig, "fig9_crossevent")
 
 def reuse():
-    """Figures 1, 3, 4 and 6 are identical to the 2027 abstract versions."""
-    sam.fig1(); sam.fig3(); sam.fig4(); sam.fig6()
+    """Figures 1, 3, 4 and 6 are identical to the abstract versions."""
+    abs1.fig1(); abs1.fig3(); abs1.fig4(); abs1.fig6()
 
 if __name__ == "__main__":
     which = sys.argv[1:] or ["reuse", "fig2", "fig5", "fig7", "fig8", "fig9"]
