@@ -6,7 +6,7 @@
 *Multimodal GeoAI for street-level prediction and visualization*
 
 [![Abstract](https://img.shields.io/badge/extended%20abstract-2026--10--13-2c6fb7)](paper/abstract2027/2026-10-13_extended_abstract_final.pdf)
-[![Manuscript](https://img.shields.io/badge/manuscript-1st%20draft%20%C2%B7%202026--10--16-b31b1b)](paper/reports/2026-10-16_manuscript_1st_draft.pdf)
+[![Manuscript](https://img.shields.io/badge/manuscript-revision%20%C2%B7%202026--11--30-b31b1b)](paper/reports/2026-11-30_manuscript_revision.pdf)
 [![Demo](https://img.shields.io/badge/demo-project%20page-500000)](https://rayford295.github.io/PrepStreet/)
 [![Results](https://img.shields.io/badge/results-run%20log-168a58)](docs/results/README.md)
 
@@ -14,8 +14,8 @@
 
 </div>
 
-> Extended abstract (2026-10-13). Full manuscript: first complete draft
-> (2026-10-16), Yifan Yang, Lei Zou, Heng Cai, and Andrew Klein,
+> Extended abstract (2026-10-13). Full manuscript: revision of 2026-11-30
+> ([changes in blue](paper/reports/2026-11-30_manuscript_revision_changes_in_blue.docx)), Yifan Yang, Lei Zou, Heng Cai, and Andrew Klein,
 > Department of Geography, Texas A&M University.
 
 Street-view damage assessment is retrospective: it needs the post-disaster
@@ -48,13 +48,18 @@ leakage-audited and grouped by segment or block.
   complementary (embedding for fallen trees and structural damage, street view
   for power lines).
 - **Learned rankings beat flood maps at the street scale.** Segment ranking
-  reaches Spearman ρ = 0.79 on Milton while FEMA zones rank damage in
-  reverse (ρ = −0.27); on Ian, blocks rank at ρ = 0.83 against 0.47 for
+  reaches Spearman ρ = 0.79 on Milton while FEMA zones show no positive
+  association with damage (ρ = −0.27, 95% CI −0.57 to 0.06); on Ian, blocks rank at ρ = 0.83 against 0.47 for
   flood zones. Adding FEMA zones as features changes macro-F1 by < 0.01.
 - **Flood maps behave like forecasts**: a scale-dependent global condition,
   uninformative or inverted within one town (Horseshoe Beach is 99.8% inside
   the SFHA and the VE zone was *less* damaged than AE), weakly positive across
   a county.
+- **Rankings transfer across hurricanes; class labels do not.** A model
+  trained only on Ian ranks Milton's segments at ρ = 0.70–0.72. Within one
+  event, coordinates alone rank units at ρ ≈ 0.8, but when whole regions are
+  held out they fall to 0.29–0.41 while the embedding keeps 0.62–0.63
+  ([robustness notes](docs/results/robustness_spatial_crossevent.md)).
 - **Generated scenarios keep the depicted street** (LPIPS 0.37–0.39, SSIM
   0.46–0.47) and grow more faithful to observed damage as the severity
   condition improves (probe consistency 0.31 → 0.40 → 0.48 for none /
@@ -106,6 +111,7 @@ prepstreet alphaearth-prepare --locations-csv data/reference/bi_temporal_hurrica
     --out data/reference/spatial_context/sample_alphaearth_embeddings.csv
 prepstreet run-experiments-v2 --help                                 # Stage A, all feature sets, grouped CV, oracle
 python scripts/fema_benchmark/fema_milton.py && python scripts/fema_benchmark/fema_ian.py   # Stage C benchmark
+python scripts/robustness_rank_ci_crossevent.py && python scripts/robustness_region_blocked_cv.py   # robustness (Table 8)
 python scripts/make_fig6_abstract2027_v3.py                               # figures
 ```
 
