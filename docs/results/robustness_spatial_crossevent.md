@@ -74,3 +74,54 @@ thresholds need recalibration for each event.
 - One seed; repeat with several seeds before final submission.
 - Ian's five regions are unbalanced (the largest holds 3,023 of 4,078 samples).
 - Milton -> Ian transfer trains on a 1.4-km town and is sensitive to the classifier.
+
+## Round 2 (2026-11-30, after external review): Stricter Checks
+
+Command: `python scripts/robustness_strict_spatial.py`. This supersedes the
+region-blocked rows above, which split 14 Horseshoe Beach segments and 2 Ian
+blocks across regions and left test samples within 60 m of training samples.
+
+Whole units are assigned to five contiguous regions (k-means on unit
+centroids, no unit split); training samples within 60 m of any test sample are
+dropped. Intervals are from a spatial block bootstrap over ten blocks of units.
+
+| Case | Features | Macro-F1 | Unit rho | Block-bootstrap 95% CI | Within-region rho |
+| --- | --- | ---: | ---: | --- | --- |
+| Horseshoe Beach | Coordinates | 0.216 +/- 0.110 | 0.14 | [-0.48, 0.58] | -0.81 to 0.68 |
+| Horseshoe Beach | AlphaEarth | 0.402 +/- 0.046 | 0.61 | [0.19, 0.84] | 0.13 to 0.90 |
+| Ian | Coordinates | 0.235 +/- 0.040 | 0.46 | [0.18, 0.62] | -0.30 to 0.26 |
+| Ian | AlphaEarth | 0.410 +/- 0.032 | 0.64 | [0.44, 0.78] | 0.37 to 0.82 |
+
+AlphaEarth minus coordinates: Horseshoe Beach [-0.17, 1.18] (not separable
+from zero); Ian [0.01, 0.47]. Model minus FEMA under the block bootstrap:
+Horseshoe Beach [0.39, 1.39]; Ian [0.22, 0.56].
+
+Cross-event diagnostics:
+
+| Direction | Model | Macro-F1 | Best constant | Predicted Mild / Moderate / Severe | Prevalence-matched macro-F1 | Unit rho |
+| --- | --- | ---: | ---: | --- | ---: | ---: |
+| Ian -> Horseshoe Beach | LR | 0.174 | 0.213 | 18 / 53 / 2,485 | 0.500 | 0.72 |
+| Ian -> Horseshoe Beach | RF | 0.312 | 0.213 | 813 / 1,743 / 0 | 0.470 | 0.70 |
+| Horseshoe Beach -> Ian | LR | 0.206 | 0.181 | 3,752 / 1 / 325 | 0.363 | 0.37 |
+| Horseshoe Beach -> Ian | RF | 0.181 | 0.181 | 0 / 4,078 / 0 | 0.465 | 0.65 |
+
+Class shares are similar (Horseshoe Beach 26/47/28%; Ian 34/37/29%), so label
+prevalence does not explain the collapse of class assignments. The earlier
+reading in Section 3 above ("because the label distributions differ") is
+withdrawn; the causes are not separated.
+
+## Known Data Problems Confirmed in Round 2
+
+- **Horseshoe Beach labels are multi-storm.** The captures date from
+  2023-08-29 and 2024-10-17 (Yang et al., 2025) and span Hurricanes Idalia,
+  Helene, and Milton. Results there are not specific to Milton.
+- **Time boundary.** `hazard_features.py` aggregates every archived advisory,
+  including products issued after Milton's landfall (the affected columns are
+  constant across the town); Ian context features use NLCD 2023; the 2023
+  AlphaEarth composite includes about four months after Idalia.
+- **Stage B protocol.** Stage A predictions that drive generation are
+  out-of-fold CV predictions, and 223 to 351 of the 384 test samples enter the
+  training of the fold models; the "real image" value in Table 5 is the Table 3
+  CV result, not the probe on the test split.
+- **Fig. 3** is redrawn from one run by `scripts/make_fig3_same_run.py`
+  (`paper/figures/manuscript_v8/`).
