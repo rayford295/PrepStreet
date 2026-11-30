@@ -6,7 +6,7 @@
 *Multimodal GeoAI for street-level prediction and visualization*
 
 [![Abstract](https://img.shields.io/badge/extended%20abstract-2026--10--13-2c6fb7)](paper/abstract2027/2026-10-13_extended_abstract_final.pdf)
-[![Manuscript](https://img.shields.io/badge/manuscript-revision%203%20%C2%B7%202026--11--30-b31b1b)](paper/reports/2026-11-30_manuscript_revision3.pdf)
+[![Manuscript](https://img.shields.io/badge/manuscript-arXiv%20version%20%C2%B7%202026--11--30-b31b1b)](paper/arxiv/main.pdf)
 [![Demo](https://img.shields.io/badge/demo-project%20page-500000)](https://rayford295.github.io/PrepStreet/)
 [![Results](https://img.shields.io/badge/results-run%20log-168a58)](docs/results/README.md)
 
@@ -14,9 +14,10 @@
 
 </div>
 
-> Extended abstract (2026-10-13). Full manuscript: third revision of 2026-11-30
-> ([changes in blue](paper/reports/2026-11-30_manuscript_revision3_changes_in_blue.docx)), Yifan Yang, Lei Zou, Heng Cai, and Andrew Klein,
-> Department of Geography, Texas A&M University.
+> Extended abstract (2026-10-13). Full manuscript (2026-11-30):
+> [PDF](paper/arxiv/main.pdf), [LaTeX source](paper/arxiv/), and
+> [Word version](paper/reports/2026-11-30_manuscript_revision3.docx).
+> Yifan Yang and Lei Zou, Department of Geography, Texas A&M University.
 
 Street-view damage assessment is retrospective: it needs the post-disaster
 photo. PrepStreet asks how much of that damage is already legible **before
@@ -131,7 +132,7 @@ tables) live under `data/reference/`; raw imagery does not. See
 src/prepstreet/       package: inventory, NHC / AlphaEarth / context features, experiments, generation
 scripts/              figures, FEMA benchmark, Ian replication, manuscript builders
 data/reference/       tracked non-image data
-paper/                2027 abstract (canonical storyline), manuscript sources, built reports
+paper/                2027 abstract, arXiv LaTeX source (paper/arxiv), built reports
 docs/                 design notes, research logs, results/
 ```
 
@@ -141,7 +142,7 @@ docs/                 design notes, research logs, results/
 @misc{yang2026prepstreet,
   title  = {Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for
             Street-Level Prediction and Visualization},
-  author = {Yang, Yifan and Zou, Lei and Cai, Heng and Klein, Andrew},
+  author = {Yang, Yifan and Zou, Lei},
   year   = {2026},
   note   = {Manuscript in preparation. Code: https://github.com/rayford295/PrepStreet}
 }
