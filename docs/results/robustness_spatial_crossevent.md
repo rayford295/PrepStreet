@@ -112,9 +112,12 @@ withdrawn; the causes are not separated.
 
 ## Known Data Problems Confirmed in Round 2
 
-- **Horseshoe Beach labels are multi-storm.** The captures date from
-  2023-08-29 and 2024-10-17 (Yang et al., 2025) and span Hurricanes Idalia,
-  Helene, and Milton. Results there are not specific to Milton.
+- **Horseshoe Beach capture dates.** The captures date from 2023-08-29 and
+  2024-10-17 (Yang et al., 2025) and span Hurricanes Idalia, Helene, and
+  Milton. The manuscript keeps the Milton case name for the post-event
+  observation and discloses the dates. NOAA aerial imagery from 2023-08-31 and
+  2024-10-02 covers the town (`scripts/noaa_aerial_mosaic.py`); the 2 October
+  mosaic already shows extensive destruction before Milton.
 - **Time boundary.** `hazard_features.py` aggregates every archived advisory,
   including products issued after Milton's landfall (the affected columns are
   constant across the town); Ian context features use NLCD 2023; the 2023
