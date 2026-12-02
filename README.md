@@ -6,7 +6,7 @@
 *Multimodal GeoAI for street-level prediction and visualization*
 
 [![Abstract](https://img.shields.io/badge/extended%20abstract-2026--10--13-2c6fb7)](paper/abstract2027/2026-10-13_extended_abstract_final.pdf)
-[![Manuscript](https://img.shields.io/badge/manuscript-arXiv%20version%20%C2%B7%202026--11--30-b31b1b)](paper/arxiv/main.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.00626-b31b1b)](https://arxiv.org/abs/2612.00626)
 [![Demo](https://img.shields.io/badge/demo-project%20page-500000)](https://rayford295.github.io/PrepStreet/)
 [![Results](https://img.shields.io/badge/results-run%20log-168a58)](docs/results/README.md)
 
@@ -14,9 +14,9 @@
 
 </div>
 
-> Extended abstract (2026-10-13). Full manuscript (2026-11-30):
-> [PDF](paper/arxiv/main.pdf), [LaTeX source](paper/arxiv/), and
-> [Word version](paper/reports/2026-11-30_manuscript_revision3.docx).
+> **Paper:** [arXiv:2612.00626](https://arxiv.org/abs/2612.00626) (cs.CV, 2026-12-01).
+> Local copies: [PDF](paper/arxiv/main.pdf), [LaTeX source](paper/arxiv/), and
+> [Word version](paper/reports/2026-11-30_manuscript_revision3.docx); extended abstract (2026-10-13).
 > Yifan Yang and Lei Zou, Department of Geography, Texas A&M University.
 
 Street-view damage assessment is retrospective: it needs the post-disaster
@@ -140,11 +140,15 @@ docs/                 design notes, research logs, results/
 
 ```bibtex
 @misc{yang2026prepstreet,
-  title  = {Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for
-            Street-Level Prediction and Visualization},
-  author = {Yang, Yifan and Zou, Lei},
-  year   = {2026},
-  note   = {Manuscript in preparation. Code: https://github.com/rayford295/PrepStreet}
+  title         = {Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for
+                   Street-Level Prediction and Visualization},
+  author        = {Yang, Yifan and Zou, Lei},
+  year          = {2026},
+  eprint        = {2612.00626},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2612.00626},
+  url           = {https://arxiv.org/abs/2612.00626}
 }
 ```
 
