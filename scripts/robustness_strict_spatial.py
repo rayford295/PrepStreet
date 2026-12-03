@@ -1,4 +1,4 @@
-"""Stricter robustness checks (2026-12).
+"""Stricter robustness checks.
 
 1. Region-blocked CV with whole units: k-means on unit centroids, so no segment or
    block is split across regions; training samples within 60 m of any test sample

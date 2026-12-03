@@ -1,7 +1,5 @@
 # Paper figures
 
-> **2026-10-10:** the canonical storyline is now the 2027 extended abstract in [`../abstract2027/`](../abstract2027/README.md). Its Fig. 2 is the author's hand-drawn framework (`../abstract2027/fig2_framework.png`), which supersedes `abstract2027_v2/fig2_framework`.
-
 Current (manuscript v5, figures v6, 2026-10-03), produced by `scripts/make_paper_figures_v6.py`:
 
 | File | Manuscript figure |
@@ -20,12 +18,12 @@ Current (manuscript v5, figures v6, 2026-10-03), produced by `scripts/make_paper
 
 ## Manuscript v7 (`manuscript_v7/`, 2026-10-10; updated 2026-10-13 for v7.2)
 
-**2026-10-13 (v7.2):** `fig2_framework.png` replaced by the author's final icon-style framework from `../abstract2027/fig2_framework.png`; `fig6_unit_maps.png` (copy of `abstract2027_v3/fig6_unit_maps.png`, Milton segments + Ian blocks vs FEMA) replaces `fig6_segment_maps.png` as Fig. 6. Source: `paper/manuscript_v7.2.md`; build: `python scripts/build_manuscript_docx_v6.py paper/manuscript_v7.2.md paper/reports/2026-10-13_manuscript_v7.2.docx paper/figures/manuscript_v7`.
+`fig2_framework.png` is the author's hand-drawn framework; `fig6_unit_maps.png` (copy of `abstract2027_v3/fig6_unit_maps.png`, Milton segments + Ian blocks vs FEMA) replaces `fig6_segment_maps.png` as Fig. 6.
 
 
-Manuscript v7 (`paper/manuscript_v7.md`) follows the 2027 abstract storyline, so it reuses the abstract figures one-to-one: `fig1, fig3–fig7` are copies of `abstract2027_v2/`, and `fig2_framework.png` is the author's hand-drawn framework from `../abstract2027/`. Build: `python scripts/build_manuscript_docx_v6.py paper/manuscript_v7.md paper/reports/2026-10-10_manuscript_v7.docx paper/figures/manuscript_v7`.
+These figures reuse the 2027 figure set one-to-one: `fig1, fig3–fig7` are copies of `abstract2027_v2/`.
 
-## 2027 extended abstract (`abstract2027/`, 2026-10-06)
+## 2027 figure set (`abstract2027/`, 2026-10-06)
 
 Produced by `scripts/make_figures_abstract2027.py` (run from the repo root). These figures follow a stricter style than v6: all text is pure black, with no footnotes, sample-size labels, or colored text, and only three color roles: a warm ramp for damage severity, deep blue (#1f5f99) for our model, and neutral gray (#8f8f8f) for reference products (FEMA flood zones, heuristics). Each figure is drawn at its printed width (6.5 in), so font sizes (8–9 pt, Arial) are true on paper.
 
@@ -57,4 +55,3 @@ Produced by `scripts/make_paper_figures_v7.py` (run from the repo root); the met
 | fig8_controllability | Fig. 8 Scenario controllability |
 | fig9_crossevent | Fig. 9 Cross-event recovery; black marks show the share after reweighting |
 
-Build the Word manuscript with `python scripts/build_manuscript_docx_v6.py paper/manuscript.md <out.docx> paper/figures/v7`.

@@ -6,7 +6,7 @@ results that previously lived only in data-side summaries
 `data/reference/external_validation/eaton_pre_mapillary/subset_validation/summary.md`)
 so that the cross-hazard case has a reviewable narrative like the Ian docs.
 
-**Framing:** per `response_status_20260716.md`, Eaton is an
+**Framing:** Eaton is an
 *exploratory cross-hazard discussion case*, not a second primary validation
 event. Labels are three structure-level classes (no/trace, repairable,
 destroyed) with severe middle-class imbalance; macro-F1 is the primary score.

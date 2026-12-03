@@ -5,18 +5,17 @@
 **Seeing Hurricane Damage Before It Happens**<br>
 *Multimodal GeoAI for street-level prediction and visualization*
 
-[![Abstract](https://img.shields.io/badge/extended%20abstract-2026--10--13-2c6fb7)](paper/abstract2027/2026-10-13_extended_abstract_final.pdf)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.00626-b31b1b)](https://arxiv.org/abs/2612.00626)
 [![Demo](https://img.shields.io/badge/demo-project%20page-500000)](https://rayford295.github.io/PrepStreet/)
 [![Results](https://img.shields.io/badge/results-run%20log-168a58)](docs/results/README.md)
 
-<img src="paper/abstract2027/fig2_framework.png" alt="PrepStreet framework: multimodal pre-event inputs, A Predict, B Generate, C Integrate" width="820">
+<img src="paper/figures/manuscript_v7/fig2_framework.png" alt="PrepStreet framework: multimodal pre-event inputs, A Predict, B Generate, C Integrate" width="820">
 
 </div>
 
 > **Paper:** [arXiv:2612.00626](https://arxiv.org/abs/2612.00626) (cs.CV, 2026-12-01).
 > Local copies: [PDF](paper/arxiv/main.pdf), [LaTeX source](paper/arxiv/), and
-> [Word version](paper/reports/2026-11-30_manuscript_revision3.docx); extended abstract (2026-10-13).
+> [Word version](paper/manuscript/PrepStreet_manuscript_2026-11-30.docx).
 > Yifan Yang and Lei Zou, Department of Geography, Texas A&M University.
 
 Street-view damage assessment is retrospective: it needs the post-disaster
@@ -130,10 +129,10 @@ tables) live under `data/reference/`; raw imagery does not. See
 
 ```text
 src/prepstreet/       package: inventory, NHC / AlphaEarth / context features, experiments, generation
-scripts/              figures, FEMA benchmark, Ian replication, manuscript builders
+scripts/              figures, FEMA benchmark, Ian replication
 data/reference/       tracked non-image data
-paper/                2027 abstract, arXiv LaTeX source (paper/arxiv), built reports
-docs/                 design notes, research logs, results/
+paper/                manuscript (Word/PDF), arXiv LaTeX source (paper/arxiv), figures
+docs/                 design notes, results/
 ```
 
 ## Citation

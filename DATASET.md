@@ -238,3 +238,15 @@ The tract-level socioeconomic context currently maps the study area to Census Tr
 
 The repository does not declare redistribution rights for the raw imagery. Keep raw images, shapefiles, and generated visual contact sheets local unless data licensing and privacy review permit sharing. Prefer publishing code, metadata schemas, aggregate statistics, and trained-model documentation separately from raw images.
 
+The tracked tables come from third-party sources, each under its own terms:
+
+| Source | Used for | Terms |
+| --- | --- | --- |
+| Yang et al. (2025), *Computers, Environment and Urban Systems* | Milton bi-temporal pairs, labels, annotations | Cite the paper; check with the authors before redistributing imagery |
+| CVIAN (Li et al., 2025, *ISPRS J. Photogramm.*) | Ian samples | Follow the CVIAN dataset license |
+| Mapillary | Pre-event street-view matches (image ids only) | Mapillary terms of use (CC BY-SA for imagery) |
+| NOAA NHC, FEMA NFHL, U.S. Census, USACE NSI, OpenStreetMap | Hazard and context features | Public-domain U.S. government data; OSM under ODbL |
+| Google Earth Engine AlphaEarth embeddings | Pre-event embeddings | Earth Engine terms of service |
+
+Sample coordinates point to individual streets and properties, and the labels describe damage to them. Use the coordinates and labels for research at the street-segment or block level. Do not use them to identify, contact, or assess individual residents or properties.
+

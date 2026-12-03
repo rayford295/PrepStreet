@@ -51,6 +51,10 @@ paper/*.docx
 
 # OS/editor
 .DS_Store
+# Office lock and temp files
+~$*
+.~lock.*
+.!*
 Thumbs.db
 .vscode/
 .idea/

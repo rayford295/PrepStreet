@@ -31,7 +31,6 @@ outputs/
 | 2026-07-15 | `alphaearth_external_validation` | [alphaearth_external_validation.md](alphaearth_external_validation.md) | `data/reference/external_validation` | Completed |
 | 2026-07-15 | `ian_nonstreet_stack_validation` | [ian_nonstreet_stack_validation.md](ian_nonstreet_stack_validation.md) | `data/reference/external_validation/ian_full_stack/nonstreet_stack` | Completed |
 | 2026-07-15 | `ian_mapillary_subset_validation` | [ian_mapillary_subset_validation.md](ian_mapillary_subset_validation.md) | `data/reference/external_validation/ian_pre_mapillary/subset_validation` | Completed |
-| 2026-07-16 | `response_status` | [response_status_20260716.md](response_status_20260716.md) | `docs/results` | Completed |
 | 2026-07-24 | `ian_mapillary_matched_cv` | [ian_mapillary_matched_cv.md](ian_mapillary_matched_cv.md) | `data/reference/external_validation/ian_pre_mapillary/matched_cv` | Completed |
 | 2026-07-24 | `eaton_external_validation` | [eaton_external_validation.md](eaton_external_validation.md) | `data/reference/external_validation/eaton_alphaearth_2024` | Completed |
 | 2026-07-24 | `external_validation_robustness` | [external_validation_robustness.md](external_validation_robustness.md) | `data/reference/external_validation/probe_bootstrap`, `ian_pre_mapillary/matched_cv` | Completed |
