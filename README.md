@@ -17,8 +17,9 @@
 > Latest manuscript (2026-12-09, revised after co-author review):
 > [PDF](paper/manuscript/PrepStreet_manuscript_2026-12-09.pdf) and
 > [Word](paper/manuscript/PrepStreet_manuscript_2026-12-09.docx).
-> The arXiv v1 source is kept in [paper/arxiv](paper/arxiv/).
-> Yifan Yang and Lei Zou, Department of Geography, Texas A&M University.
+> The matching LaTeX source and PDF are in [paper/arxiv](paper/arxiv/); the arXiv
+> listing still shows v1 until the replacement is posted.
+> Yifan Yang, Lei Zou, and Hao Tian, Department of Geography, Texas A&M University.
 
 Street-view damage assessment is retrospective: it needs the post-disaster
 photo. PrepStreet asks how much of that damage is already legible **before
@@ -143,7 +144,7 @@ docs/                 design notes, results/
 @misc{yang2026prepstreet,
   title         = {Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for
                    Street-Level Prediction and Visualization},
-  author        = {Yang, Yifan and Zou, Lei},
+  author        = {Yang, Yifan and Zou, Lei and Tian, Hao},
   year          = {2026},
   eprint        = {2612.00626},
   archivePrefix = {arXiv},
