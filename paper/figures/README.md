@@ -23,6 +23,10 @@ Current (manuscript v5, figures v6, 2026-10-03), produced by `scripts/make_paper
 
 These figures reuse the 2027 figure set one-to-one: `fig1, fig3–fig7` are copies of `abstract2027_v2/`.
 
+## Manuscript v9 (`manuscript_v9/`, 2026-12-09)
+
+Produced by `scripts/make_paper_figures_v9.py` after co-author review. `fig1_study_areas` adds north arrows, a wider overview, and landfall markers. `fig4_ian_replication` keeps one panel, because the former panel (b) repeated Table 4. The other manuscript figures are unchanged from `manuscript_v7/` and `manuscript_v8/`.
+
 ## 2027 figure set (`abstract2027/`, 2026-10-06)
 
 Produced by `scripts/make_figures_abstract2027.py` (run from the repo root). These figures follow a stricter style than v6: all text is pure black, with no footnotes, sample-size labels, or colored text, and only three color roles: a warm ramp for damage severity, deep blue (#1f5f99) for our model, and neutral gray (#8f8f8f) for reference products (FEMA flood zones, heuristics). Each figure is drawn at its printed width (6.5 in), so font sizes (8–9 pt, Arial) are true on paper.

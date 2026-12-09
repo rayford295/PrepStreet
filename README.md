@@ -14,8 +14,10 @@
 </div>
 
 > **Paper:** [arXiv:2612.00626](https://arxiv.org/abs/2612.00626) (cs.CV, 2026-12-01).
-> Local copies: [PDF](paper/arxiv/main.pdf), [LaTeX source](paper/arxiv/), and
-> [Word version](paper/manuscript/PrepStreet_manuscript_2026-11-30.docx).
+> Latest manuscript (2026-12-09, revised after co-author review):
+> [PDF](paper/manuscript/PrepStreet_manuscript_2026-12-09.pdf) and
+> [Word](paper/manuscript/PrepStreet_manuscript_2026-12-09.docx).
+> The arXiv v1 source is kept in [paper/arxiv](paper/arxiv/).
 > Yifan Yang and Lei Zou, Department of Geography, Texas A&M University.
 
 Street-view damage assessment is retrospective: it needs the post-disaster
