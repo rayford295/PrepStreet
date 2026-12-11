@@ -77,5 +77,6 @@ def rank_panel(ax, df, title, unit):
     ax.set_title(title, loc="left", fontsize=8.5, fontweight="bold"); ax.grid(axis="x", color="#eee", lw=0.5); ax.set_axisbelow(True)
 rank_panel(fig.add_subplot(gs[1, 0]), mseg, "(c) Milton: 40 street segments", "segments")
 rank_panel(fig.add_subplot(gs[1, 1]), iblk, "(d) Ian: 166 spatial blocks", "blocks")
+import os; os.makedirs("paper/figures", exist_ok=True)
 fig.savefig("paper/figures/fig9_fema_comparison.png", bbox_inches="tight", facecolor="white"); fig.savefig("paper/figures/fig9_fema_comparison.pdf", bbox_inches="tight", facecolor="white")
 print("saved")

@@ -21,7 +21,7 @@ from scipy.stats import spearmanr
 from PIL import Image
 
 R = "data/reference"; FB = f"{R}/fema_benchmark"; OUT = "paper/figures/abstract2027"; os.makedirs(OUT, exist_ok=True)
-GRID_SRC = "paper/figures/docx_media/image5.png"   # original qualitative generation grid (Word draft)
+GRID_SRC = f"{R}/figure_inputs/generation_grid.png"   # original qualitative generation grid (Word draft)
 
 K = "#000000"                      # every piece of text
 AX = "#4d4d4d"                     # spines and ticks (non-text)
