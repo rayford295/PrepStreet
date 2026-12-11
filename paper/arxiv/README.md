@@ -1,7 +1,7 @@
 # arXiv Source (2026-12-11)
 
 Single-column LaTeX source of the manuscript in the Elsevier `elsarticle`
-preprint format. The text matches `paper/manuscript/PrepStreet_manuscript_2026-12-11.docx`
+preprint format. The text is the manuscript of 2026-12-11
 and is the replacement (v2) for arXiv:2612.00626. Version 1 on arXiv carries the
 text of 2026-11-30 and two authors; this version adds Hao Tian as third author and Wenjing Gong as fourth author.
 

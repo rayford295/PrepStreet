@@ -9,15 +9,13 @@
 [![Demo](https://img.shields.io/badge/demo-project%20page-500000)](https://rayford295.github.io/PrepStreet/)
 [![Results](https://img.shields.io/badge/results-run%20log-168a58)](docs/results/README.md)
 
-<img src="paper/figures/manuscript_v7/fig2_framework.png" alt="PrepStreet framework: multimodal pre-event inputs, A Predict, B Generate, C Integrate" width="820">
+<img src="paper/arxiv/figures/fig2.png" alt="PrepStreet framework: multimodal pre-event inputs, A Predict, B Generate, C Integrate" width="820">
 
 </div>
 
 > **Paper:** [arXiv:2612.00626](https://arxiv.org/abs/2612.00626) (cs.CV, 2026-12-01).
-> Latest manuscript (2026-12-11, revised after co-author review):
-> [PDF](paper/manuscript/PrepStreet_manuscript_2026-12-11.pdf) and
-> [Word](paper/manuscript/PrepStreet_manuscript_2026-12-11.docx).
-> The matching LaTeX source and PDF are in [paper/arxiv](paper/arxiv/); the arXiv
+> Latest version (2026-12-11, revised after co-author review):
+> [PDF](paper/arxiv/main.pdf), with the LaTeX source in [paper/arxiv](paper/arxiv/); the arXiv
 > listing still shows v1 until the replacement is posted.
 > Yifan Yang, Lei Zou, and Hao Tian (Department of Geography) and Wenjing Gong (Department of Landscape Architecture and Urban Planning), Texas A&M University.
 
@@ -92,16 +90,16 @@ cross-validation).
 
 <table>
   <tr>
-    <td width="50%"><img src="paper/figures/abstract2027_v3/fig6_unit_maps.png" alt="Observed, model, and FEMA maps for Milton and Ian"></td>
-    <td width="50%"><img src="paper/figures/manuscript_v7/fig3_importance.png" alt="Source importance and damage-type anticipatability"></td>
+    <td width="50%"><img src="paper/arxiv/figures/fig6.png" alt="Observed, model, and FEMA maps for Milton and Ian"></td>
+    <td width="50%"><img src="paper/arxiv/figures/fig3.png" alt="Source importance and damage-type anticipatability"></td>
   </tr>
   <tr>
     <td><sub><b>Risk maps.</b> Observed damage, pre-event model, and FEMA flood zones for Milton street segments (top) and Ian blocks (bottom).</sub></td>
     <td><sub><b>What each source sees.</b> Permutation importance of the four pre-event families and anticipatability by damage type.</sub></td>
   </tr>
   <tr>
-    <td><img src="paper/figures/manuscript_v7/fig5_generation.png" alt="Severity-conditioned generated post-storm scenes"></td>
-    <td><img src="paper/figures/manuscript_v7/fig7_fema.png" alt="FEMA flood zones versus observed damage"></td>
+    <td><img src="paper/arxiv/figures/fig5.png" alt="Severity-conditioned generated post-storm scenes"></td>
+    <td><img src="paper/arxiv/figures/fig7.png" alt="FEMA flood zones versus observed damage"></td>
   </tr>
   <tr>
     <td><sub><b>Stage B.</b> Pre-disaster view, generated scenario conditioned on predicted severity, and the observed post-storm view.</sub></td>
