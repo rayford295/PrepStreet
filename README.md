@@ -13,10 +13,8 @@
 
 </div>
 
-> **Paper:** [arXiv:2612.00626](https://arxiv.org/abs/2612.00626) (cs.CV, 2026-12-01).
-> Latest version (2026-12-30, revised after co-author review):
-> [PDF](paper/arxiv/main.pdf), with the LaTeX source in [paper/arxiv](paper/arxiv/); the arXiv
-> listing still shows v1 until the replacement is posted.
+> **Paper:** [arXiv:2612.00626](https://arxiv.org/abs/2612.00626) (cs.CV; v1 2026-12-01, v2 2026-12-30).
+> The v2 [PDF](paper/arxiv/main.pdf) and its LaTeX source are in [paper/arxiv](paper/arxiv/).<br>
 > Yifan Yang<sup>a</sup>, Lei Zou<sup>a</sup>, Hao Tian<sup>a</sup>, Wenjing Gong<sup>b</sup>, Bing Zhou<sup>c</sup>, Heng Cai<sup>a</sup>, Zhengzhong Tu<sup>d</sup>, and Andrew Klein<sup>a</sup>.<br>
 > <sup>a</sup> Department of Geography, <sup>b</sup> Department of Landscape Architecture and Urban Planning, and <sup>d</sup> Department of Computer Science and Engineering, Texas A&M University; <sup>c</sup> Department of Geography and Sustainability, University of Tennessee, Knoxville.
 
