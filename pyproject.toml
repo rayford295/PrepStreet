@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "prepstreet"
 version = "0.1.0"
-description = "Dataset management tools for preparedness-oriented street-view disaster research."
+description = "Multimodal GeoAI for street-level hurricane damage prediction and visualization before landfall."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

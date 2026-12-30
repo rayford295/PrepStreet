@@ -9,16 +9,20 @@ Keep raw imagery and large derived files out of git. The repository should track
 - source code
 - configuration templates
 - small aggregate metadata summaries
+- non-image reference tables and public hazard layers under `data/reference/`,
+  which reproduce the paper's results
+- the LaTeX source, figures, and PDF of the paper under `paper/arxiv/`
 - documentation
 - tests
 
 The repository should not track:
 
 - raw PNG image pairs
-- shapefile sidecar files unless explicitly cleared for redistribution
+- shapefiles whose source does not permit redistribution
 - generated visual contact sheets
 - model checkpoints
 - experiment logs
+- API keys, signed download links, or absolute paths from a workstation
 
 ## Daily Commands
 

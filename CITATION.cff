@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: PrepStreet
+repository-code: https://github.com/rayford295/PrepStreet
+url: https://rayford295.github.io/PrepStreet/
+authors:
+- family-names: Yang
+  given-names: Yifan
+- family-names: Zou
+  given-names: Lei
+- family-names: Tian
+  given-names: Hao
+- family-names: Gong
+  given-names: Wenjing
+- family-names: Zhou
+  given-names: Bing
+- family-names: Cai
+  given-names: Heng
+- family-names: Tu
+  given-names: Zhengzhong
+- family-names: Klein
+  given-names: Andrew
+preferred-citation:
+  type: article
+  title: 'Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization'
+  authors:
+  - family-names: Yang
+    given-names: Yifan
+  - family-names: Zou
+    given-names: Lei
+  - family-names: Tian
+    given-names: Hao
+  - family-names: Gong
+    given-names: Wenjing
+  - family-names: Zhou
+    given-names: Bing
+  - family-names: Cai
+    given-names: Heng
+  - family-names: Tu
+    given-names: Zhengzhong
+  - family-names: Klein
+    given-names: Andrew
+  year: 2026
+  journal: arXiv
+  doi: 10.48550/arXiv.2612.00626
+  url: https://arxiv.org/abs/2612.00626
