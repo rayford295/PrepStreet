@@ -324,15 +324,15 @@ def render_page(examples: list[dict], probe: dict) -> str:
   <div class="meta">
     <span>EVENT <b>Hurricane Milton · Oct 2024</b></span>
     <span>SITE <b>Horseshoe Beach FL</b></span>
-    <span>PROBE <b>{html.escape(probe['feature_set'])} · n={probe['n_train']}</b></span>
-    <span>CV SKILL <b>macro-F1 0.5972</b></span>
+    <span>MODEL <b>{html.escape(probe['feature_set'])} · n={probe['n_train']}</b></span>
+    <span>CV PERFORMANCE <b>macro-F1 0.5972</b></span>
     <span>BUILT <b>{generated}</b></span>
   </div>
 </div></header>
 <main>
   <p class="note"><strong>Fully offline.</strong> All imagery is local
   (bi-temporal Horseshoe Beach street views and locally rendered generations);
-  all predictions come from committed embeddings and a committed JSON probe.
+  all predictions come from committed embeddings and a committed linear classifier (JSON).
   No API was called to build this page. {n_synth} of {len(examples)} cases
   include the generative model's imagined scene.</p>
   {cards}
@@ -353,7 +353,7 @@ prepstreet assess-address --address "150 Main St, Horseshoe Beach, FL 32648"</pr
   </div>
   <h2>Caveats</h2>
   <div class="card"><ol>
-      <li>The probe is trained on a single event and town (Hurricane Milton 2024,
+      <li>The classifier is trained on a single event and town (Hurricane Milton 2024,
           Horseshoe Beach FL). The protocol externally validates on Hurricane Ian
           (87.5% oracle recovery), but out-of-town predictions are an indicative
           vulnerability prior, not calibrated absolute risk.</li>
@@ -363,13 +363,14 @@ prepstreet assess-address --address "150 Main St, Horseshoe Beach, FL 32648"</pr
       <li>The generative model scores best on perceptual similarity (LPIPS/SSIM)
           but systematically under-renders severity (Moderate/Severe scenes often
           drawn mild) — read the imagined scenes as a lower bound.</li>
-      <li>Reference skill on the training event is grouped-CV macro-F1 0.5972;
+      <li>Reference performance on the training event is grouped-CV macro-F1 0.5972;
           wildfire transfer is substantially weaker (Eaton: 70% recovery).</li>
   </ol></div>
   <p class="attribution">Street-level imagery &copy; Mapillary contributors,
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
   (downscaled excerpts shown for research demonstration). Generated scenes are
-  model outputs, not photographs. Code:
+  model outputs, not photographs. Paper:
+  <a href="https://arxiv.org/abs/2612.00626">arXiv:2612.00626</a>. Code:
   <a href="https://github.com/rayford295/PrepStreet">github.com/rayford295/PrepStreet</a>.</p>
 </main>
 </body></html>"""
