@@ -35,6 +35,7 @@ outputs/
 | 2026-07-24 | `eaton_external_validation` | [eaton_external_validation.md](eaton_external_validation.md) | `data/reference/external_validation/eaton_alphaearth_2024` | Completed |
 | 2026-07-24 | `external_validation_robustness` | [external_validation_robustness.md](external_validation_robustness.md) | `data/reference/external_validation/probe_bootstrap`, `ian_pre_mapillary/matched_cv` | Completed |
 | 2026-11-30 | `robustness_spatial_crossevent` | [robustness_spatial_crossevent.md](robustness_spatial_crossevent.md) | printed by `scripts/robustness_*.py` (tracked inputs only) | Completed |
+| 2026-12-30 | `lead_time_and_few_label_transfer` | [lead_time_and_few_label_transfer.md](lead_time_and_few_label_transfer.md) | `data/reference/lead_time`, `data/reference/few_label_transfer` | Completed |
 
 ## What Gets Committed
 

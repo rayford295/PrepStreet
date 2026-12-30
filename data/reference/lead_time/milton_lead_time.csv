@@ -1,0 +1,14 @@
+storm,lead,advisories,varying_features,features,model,macro_f1,sd,rho
+milton,full archive,41,1,hazard,RF,0.3109,0.043,-0.1983
+milton,full archive,41,1,hazard + AlphaEarth,RF,0.5857,0.0914,0.7582
+milton,>= 0 h,34,1,hazard,RF,0.3109,0.043,-0.1983
+milton,>= 0 h,34,1,hazard + AlphaEarth,RF,0.5857,0.0914,0.7582
+milton,>= 24 h,26,1,hazard,RF,0.3109,0.043,-0.1983
+milton,>= 24 h,26,1,hazard + AlphaEarth,RF,0.5857,0.0914,0.7582
+milton,>= 48 h,18,1,hazard,RF,0.3109,0.043,-0.1983
+milton,>= 48 h,18,1,hazard + AlphaEarth,RF,0.5857,0.0914,0.7582
+milton,>= 72 h,10,1,hazard,RF,0.3109,0.043,-0.1983
+milton,>= 72 h,10,1,hazard + AlphaEarth,RF,0.5857,0.0914,0.7582
+milton,>= 96 h,2,1,hazard,LR,0.3485,0.0776,0.1528
+milton,>= 96 h,2,1,hazard + AlphaEarth,RF,0.5853,0.0849,0.7509
+milton,none,0,0,AlphaEarth,RF,0.59,0.0748,0.7484

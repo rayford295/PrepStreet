@@ -1,0 +1,321 @@
+target,k,rep,labeled,test,const,method,macro_f1,rho
+milton,2,0,181,2233,0.2025,source only,0.3125,0.7242
+milton,2,0,181,2233,0.2025,rank + shares,0.4452,0.7242
+milton,2,0,181,2233,0.2025,source + target,0.297,0.6552
+milton,2,0,181,2233,0.2025,target only,0.2047,0.5162
+milton,2,1,81,2280,0.2163,source only,0.3301,0.7356
+milton,2,1,81,2280,0.2163,rank + shares,0.3653,0.7356
+milton,2,1,81,2280,0.2163,source + target,0.4114,0.5829
+milton,2,1,81,2280,0.2163,target only,0.2629,0.4621
+milton,2,2,188,2254,0.2128,source only,0.3196,0.7352
+milton,2,2,188,2254,0.2128,rank + shares,0.4105,0.7352
+milton,2,2,188,2254,0.2128,source + target,0.2569,0.4513
+milton,2,2,188,2254,0.2128,target only,0.2846,-0.2877
+milton,2,3,83,2431,0.2127,source only,0.3234,0.7503
+milton,2,3,83,2431,0.2127,rank + shares,0.4914,0.7503
+milton,2,3,83,2431,0.2127,source + target,0.3223,0.7415
+milton,2,3,83,2431,0.2127,target only,0.3567,0.5514
+milton,2,4,67,2294,0.2027,source only,0.3116,0.7273
+milton,2,4,67,2294,0.2027,rank + shares,0.3908,0.7273
+milton,2,4,67,2294,0.2027,source + target,0.2199,-0.014
+milton,2,4,67,2294,0.2027,target only,0.2037,-0.5445
+milton,2,5,208,2078,0.2081,source only,0.3238,0.6944
+milton,2,5,208,2078,0.2081,rank + shares,0.4515,0.6944
+milton,2,5,208,2078,0.2081,source + target,0.3744,0.3171
+milton,2,5,208,2078,0.2081,target only,0.3315,-0.1214
+milton,2,6,108,2217,0.2182,source only,0.3239,0.7155
+milton,2,6,108,2217,0.2182,rank + shares,0.3267,0.7155
+milton,2,6,108,2217,0.2182,source + target,0.461,0.5672
+milton,2,6,108,2217,0.2182,target only,0.3575,0.5119
+milton,2,7,122,2298,0.2094,source only,0.3263,0.7544
+milton,2,7,122,2298,0.2094,rank + shares,0.4839,0.7544
+milton,2,7,122,2298,0.2094,source + target,0.2704,0.0793
+milton,2,7,122,2298,0.2094,target only,0.2263,-0.2567
+milton,2,8,122,2280,0.2069,source only,0.3119,0.6976
+milton,2,8,122,2280,0.2069,rank + shares,0.4375,0.6976
+milton,2,8,122,2280,0.2069,source + target,0.319,0.2049
+milton,2,8,122,2280,0.2069,target only,0.2421,-0.4554
+milton,2,9,172,2258,0.2134,source only,0.3216,0.7041
+milton,2,9,172,2258,0.2134,rank + shares,0.4527,0.7041
+milton,2,9,172,2258,0.2134,source + target,0.5337,0.7172
+milton,2,9,172,2258,0.2134,target only,0.43,0.4274
+milton,2,10,211,2210,0.2068,source only,0.3269,0.7244
+milton,2,10,211,2210,0.2068,rank + shares,0.4832,0.7244
+milton,2,10,211,2210,0.2068,source + target,0.3517,0.6206
+milton,2,10,211,2210,0.2068,target only,0.2948,0.5074
+milton,2,11,135,2288,0.206,source only,0.3254,0.759
+milton,2,11,135,2288,0.206,rank + shares,0.4756,0.759
+milton,2,11,135,2288,0.206,source + target,0.2729,0.5598
+milton,2,11,135,2288,0.206,target only,0.2212,0.571
+milton,2,12,146,2198,0.2127,source only,0.3262,0.7268
+milton,2,12,146,2198,0.2127,rank + shares,0.4679,0.7268
+milton,2,12,146,2198,0.2127,source + target,0.4151,0.5382
+milton,2,12,146,2198,0.2127,target only,0.3739,0.4932
+milton,2,13,91,2351,0.213,source only,0.3307,0.7255
+milton,2,13,91,2351,0.213,rank + shares,0.2692,0.7255
+milton,2,13,91,2351,0.213,source + target,0.277,0.0827
+milton,2,13,91,2351,0.213,target only,0.2599,-0.1237
+milton,2,14,68,2392,0.2143,source only,0.3227,0.7072
+milton,2,14,68,2392,0.2143,rank + shares,0.3495,0.7072
+milton,2,14,68,2392,0.2143,source + target,0.4362,0.8038
+milton,2,14,68,2392,0.2143,target only,0.5074,0.7731
+milton,2,15,123,2192,0.2064,source only,0.3235,0.7316
+milton,2,15,123,2192,0.2064,rank + shares,0.4798,0.7316
+milton,2,15,123,2192,0.2064,source + target,0.2159,-0.3056
+milton,2,15,123,2192,0.2064,target only,0.2138,-0.2995
+milton,2,16,105,2334,0.2154,source only,0.3319,0.716
+milton,2,16,105,2334,0.2154,rank + shares,0.3999,0.716
+milton,2,16,105,2334,0.2154,source + target,0.5665,0.7128
+milton,2,16,105,2334,0.2154,target only,0.4803,0.6722
+milton,2,17,160,2233,0.223,source only,0.3466,0.7448
+milton,2,17,160,2233,0.223,rank + shares,0.4314,0.7448
+milton,2,17,160,2233,0.223,source + target,0.4052,0.7181
+milton,2,17,160,2233,0.223,target only,0.3953,0.5157
+milton,2,18,139,2253,0.2094,source only,0.3134,0.6937
+milton,2,18,139,2253,0.2094,rank + shares,0.4511,0.6937
+milton,2,18,139,2253,0.2094,source + target,0.2909,0.5183
+milton,2,18,139,2253,0.2094,target only,0.2657,-0.0018
+milton,2,19,137,2270,0.2195,source only,0.3325,0.7484
+milton,2,19,137,2270,0.2195,rank + shares,0.3258,0.7484
+milton,2,19,137,2270,0.2195,source + target,0.2931,0.7407
+milton,2,19,137,2270,0.2195,target only,0.3222,0.5545
+milton,5,0,259,1910,0.209,source only,0.3187,0.7057
+milton,5,0,259,1910,0.209,rank + shares,0.4319,0.7057
+milton,5,0,259,1910,0.209,source + target,0.284,0.4452
+milton,5,0,259,1910,0.209,target only,0.2637,0.1459
+milton,5,1,441,1648,0.207,source only,0.305,0.7196
+milton,5,1,441,1648,0.207,rank + shares,0.498,0.7196
+milton,5,1,441,1648,0.207,source + target,0.5348,0.735
+milton,5,1,441,1648,0.207,target only,0.5222,0.7721
+milton,5,2,323,1883,0.2078,source only,0.3279,0.74
+milton,5,2,323,1883,0.2078,rank + shares,0.4856,0.74
+milton,5,2,323,1883,0.2078,source + target,0.4557,0.7146
+milton,5,2,323,1883,0.2078,target only,0.4024,0.6049
+milton,5,3,407,1831,0.2164,source only,0.3379,0.7177
+milton,5,3,407,1831,0.2164,rank + shares,0.4098,0.7177
+milton,5,3,407,1831,0.2164,source + target,0.3966,0.6882
+milton,5,3,407,1831,0.2164,target only,0.3584,0.6126
+milton,5,4,248,1933,0.2059,source only,0.3261,0.7416
+milton,5,4,248,1933,0.2059,rank + shares,0.485,0.7416
+milton,5,4,248,1933,0.2059,source + target,0.306,0.6531
+milton,5,4,248,1933,0.2059,target only,0.2746,0.394
+milton,5,5,344,1918,0.2056,source only,0.3275,0.6949
+milton,5,5,344,1918,0.2056,rank + shares,0.3775,0.6949
+milton,5,5,344,1918,0.2056,source + target,0.4027,0.4977
+milton,5,5,344,1918,0.2056,target only,0.374,0.4467
+milton,5,6,201,2103,0.204,source only,0.3147,0.7028
+milton,5,6,201,2103,0.204,rank + shares,0.4747,0.7028
+milton,5,6,201,2103,0.204,source + target,0.2911,0.7444
+milton,5,6,201,2103,0.204,target only,0.2568,0.7122
+milton,5,7,287,1807,0.2039,source only,0.316,0.6994
+milton,5,7,287,1807,0.2039,rank + shares,0.4892,0.6994
+milton,5,7,287,1807,0.2039,source + target,0.4642,0.5434
+milton,5,7,287,1807,0.2039,target only,0.4307,0.4985
+milton,5,8,394,1808,0.2006,source only,0.3208,0.6862
+milton,5,8,394,1808,0.2006,rank + shares,0.496,0.6862
+milton,5,8,394,1808,0.2006,source + target,0.3505,0.5578
+milton,5,8,394,1808,0.2006,target only,0.3569,0.4877
+milton,5,9,260,2039,0.2037,source only,0.3165,0.7109
+milton,5,9,260,2039,0.2037,rank + shares,0.4791,0.7109
+milton,5,9,260,2039,0.2037,source + target,0.4215,0.7938
+milton,5,9,260,2039,0.2037,target only,0.3149,0.7896
+milton,5,10,424,1814,0.203,source only,0.2949,0.6974
+milton,5,10,424,1814,0.203,rank + shares,0.4713,0.6974
+milton,5,10,424,1814,0.203,source + target,0.4001,0.7689
+milton,5,10,424,1814,0.203,target only,0.3574,0.7621
+milton,5,11,190,2062,0.2032,source only,0.3194,0.7099
+milton,5,11,190,2062,0.2032,rank + shares,0.4624,0.7099
+milton,5,11,190,2062,0.2032,source + target,0.3182,0.6191
+milton,5,11,190,2062,0.2032,target only,0.2339,0.4208
+milton,5,12,365,1813,0.2133,source only,0.3369,0.7619
+milton,5,12,365,1813,0.2133,rank + shares,0.5184,0.7619
+milton,5,12,365,1813,0.2133,source + target,0.5459,0.6414
+milton,5,12,365,1813,0.2133,target only,0.4781,0.6132
+milton,5,13,443,1699,0.2079,source only,0.3236,0.7081
+milton,5,13,443,1699,0.2079,rank + shares,0.4688,0.7081
+milton,5,13,443,1699,0.2079,source + target,0.2949,-0.014
+milton,5,13,443,1699,0.2079,target only,0.3094,-0.1852
+milton,5,14,264,1936,0.2032,source only,0.3207,0.7372
+milton,5,14,264,1936,0.2032,rank + shares,0.488,0.7372
+milton,5,14,264,1936,0.2032,source + target,0.4268,0.7245
+milton,5,14,264,1936,0.2032,target only,0.3393,0.4435
+milton,5,15,142,2180,0.2153,source only,0.3337,0.8047
+milton,5,15,142,2180,0.2153,rank + shares,0.467,0.8047
+milton,5,15,142,2180,0.2153,source + target,0.3652,0.7617
+milton,5,15,142,2180,0.2153,target only,0.3486,0.5946
+milton,5,16,318,1996,0.2108,source only,0.3202,0.7668
+milton,5,16,318,1996,0.2108,rank + shares,0.366,0.7668
+milton,5,16,318,1996,0.2108,source + target,0.2993,0.1635
+milton,5,16,318,1996,0.2108,target only,0.2842,-0.0939
+milton,5,17,215,2076,0.2175,source only,0.3245,0.7193
+milton,5,17,215,2076,0.2175,rank + shares,0.4709,0.7193
+milton,5,17,215,2076,0.2175,source + target,0.3822,0.6111
+milton,5,17,215,2076,0.2175,target only,0.3752,0.5417
+milton,5,18,308,2029,0.2061,source only,0.3192,0.664
+milton,5,18,308,2029,0.2061,rank + shares,0.3635,0.664
+milton,5,18,308,2029,0.2061,source + target,0.3975,0.5
+milton,5,18,308,2029,0.2061,target only,0.3991,0.4424
+milton,5,19,291,2090,0.2112,source only,0.3299,0.7787
+milton,5,19,291,2090,0.2112,rank + shares,0.5069,0.7787
+milton,5,19,291,2090,0.2112,source + target,0.3612,0.0428
+milton,5,19,291,2090,0.2112,target only,0.32,-0.2549
+milton,10,0,604,1558,0.2215,source only,0.3298,0.3873
+milton,10,0,604,1558,0.2215,rank + shares,0.2842,0.3873
+milton,10,0,604,1558,0.2215,source + target,0.3409,0.7288
+milton,10,0,604,1558,0.2215,target only,0.3437,0.6918
+milton,10,1,730,1206,0.2227,source only,0.3248,0.6754
+milton,10,1,730,1206,0.2227,rank + shares,0.4673,0.6754
+milton,10,1,730,1206,0.2227,source + target,0.5583,0.7313
+milton,10,1,730,1206,0.2227,target only,0.5469,0.6995
+milton,10,2,609,1423,0.2117,source only,0.3253,0.659
+milton,10,2,609,1423,0.2117,rank + shares,0.474,0.659
+milton,10,2,609,1423,0.2117,source + target,0.543,0.716
+milton,10,2,609,1423,0.2117,target only,0.5205,0.7201
+milton,10,3,801,1131,0.2291,source only,0.3139,0.581
+milton,10,3,801,1131,0.2291,rank + shares,0.4604,0.581
+milton,10,3,801,1131,0.2291,source + target,0.5173,0.6333
+milton,10,3,801,1131,0.2291,target only,0.5309,0.6141
+milton,10,4,583,1408,0.2245,source only,0.2986,0.5191
+milton,10,4,583,1408,0.2245,rank + shares,0.4089,0.5191
+milton,10,4,583,1408,0.2245,source + target,0.5464,0.5519
+milton,10,4,583,1408,0.2245,target only,0.5377,0.5221
+milton,10,5,515,1525,0.2202,source only,0.3258,0.6396
+milton,10,5,515,1525,0.2202,rank + shares,0.3336,0.6396
+milton,10,5,515,1525,0.2202,source + target,0.4685,0.7805
+milton,10,5,515,1525,0.2202,target only,0.4041,0.7872
+milton,10,6,553,1263,0.1944,source only,0.2931,0.678
+milton,10,6,553,1263,0.1944,rank + shares,0.445,0.678
+milton,10,6,553,1263,0.1944,source + target,0.5354,0.6587
+milton,10,6,553,1263,0.1944,target only,0.4631,0.6941
+milton,10,7,444,1690,0.1937,source only,0.3011,0.6949
+milton,10,7,444,1690,0.1937,rank + shares,0.493,0.6949
+milton,10,7,444,1690,0.1937,source + target,0.2785,0.2986
+milton,10,7,444,1690,0.1937,target only,0.233,0.3273
+milton,10,8,507,1555,0.215,source only,0.3457,0.7574
+milton,10,8,507,1555,0.215,rank + shares,0.4808,0.7574
+milton,10,8,507,1555,0.215,source + target,0.4879,0.8615
+milton,10,8,507,1555,0.215,target only,0.5127,0.8609
+milton,10,9,627,1445,0.2099,source only,0.3251,0.7347
+milton,10,9,627,1445,0.2099,rank + shares,0.5385,0.7347
+milton,10,9,627,1445,0.2099,source + target,0.4216,0.8345
+milton,10,9,627,1445,0.2099,target only,0.4091,0.7128
+milton,10,10,515,1537,0.218,source only,0.3118,0.6685
+milton,10,10,515,1537,0.218,rank + shares,0.4499,0.6685
+milton,10,10,515,1537,0.218,source + target,0.5062,0.6471
+milton,10,10,515,1537,0.218,target only,0.4991,0.6294
+milton,10,11,603,1293,0.2137,source only,0.312,0.5631
+milton,10,11,603,1293,0.2137,rank + shares,0.3696,0.5631
+milton,10,11,603,1293,0.2137,source + target,0.4316,0.3023
+milton,10,11,603,1293,0.2137,target only,0.4192,0.2467
+milton,10,12,944,1087,0.2237,source only,0.3547,0.7104
+milton,10,12,944,1087,0.2237,rank + shares,0.5014,0.7104
+milton,10,12,944,1087,0.2237,source + target,0.5558,0.7052
+milton,10,12,944,1087,0.2237,target only,0.559,0.6768
+milton,10,13,734,1276,0.2091,source only,0.2879,0.5123
+milton,10,13,734,1276,0.2091,rank + shares,0.4753,0.5123
+milton,10,13,734,1276,0.2091,source + target,0.5427,0.5585
+milton,10,13,734,1276,0.2091,target only,0.5679,0.5923
+milton,10,14,634,1487,0.2163,source only,0.3261,0.6726
+milton,10,14,634,1487,0.2163,rank + shares,0.4522,0.6726
+milton,10,14,634,1487,0.2163,source + target,0.5103,0.715
+milton,10,14,634,1487,0.2163,target only,0.522,0.6864
+milton,10,15,526,1517,0.2057,source only,0.3358,0.6631
+milton,10,15,526,1517,0.2057,rank + shares,0.484,0.6631
+milton,10,15,526,1517,0.2057,source + target,0.5158,0.7532
+milton,10,15,526,1517,0.2057,target only,0.5479,0.6994
+milton,10,16,555,1616,0.2211,source only,0.3439,0.7272
+milton,10,16,555,1616,0.2211,rank + shares,0.4915,0.7272
+milton,10,16,555,1616,0.2211,source + target,0.5362,0.7402
+milton,10,16,555,1616,0.2211,target only,0.5175,0.7306
+milton,10,17,702,1310,0.2132,source only,0.2836,0.6535
+milton,10,17,702,1310,0.2132,rank + shares,0.4731,0.6535
+milton,10,17,702,1310,0.2132,source + target,0.477,0.6693
+milton,10,17,702,1310,0.2132,target only,0.4301,0.5676
+milton,10,18,769,1254,0.2167,source only,0.3008,0.684
+milton,10,18,769,1254,0.2167,rank + shares,0.4185,0.684
+milton,10,18,769,1254,0.2167,source + target,0.568,0.691
+milton,10,18,769,1254,0.2167,target only,0.5273,0.6042
+milton,10,19,569,1482,0.2035,source only,0.3104,0.7379
+milton,10,19,569,1482,0.2035,rank + shares,0.4677,0.7379
+milton,10,19,569,1482,0.2035,source + target,0.4384,0.4697
+milton,10,19,569,1482,0.2035,target only,0.4087,0.4486
+milton,20,0,1344,731,0.2403,source only,0.3567,0.645
+milton,20,0,1344,731,0.2403,rank + shares,0.4089,0.645
+milton,20,0,1344,731,0.2403,source + target,0.4883,0.6585
+milton,20,0,1344,731,0.2403,target only,0.443,0.6573
+milton,20,1,1465,587,0.2068,source only,0.236,0.4769
+milton,20,1,1465,587,0.2068,rank + shares,0.4006,0.4769
+milton,20,1,1465,587,0.2068,source + target,0.5699,0.6967
+milton,20,1,1465,587,0.2068,target only,0.6123,0.7407
+milton,20,2,1125,728,0.1789,source only,0.3381,0.6639
+milton,20,2,1125,728,0.1789,rank + shares,0.5115,0.6639
+milton,20,2,1125,728,0.1789,source + target,0.5483,0.699
+milton,20,2,1125,728,0.1789,target only,0.5178,0.6433
+milton,20,3,1321,598,0.1993,source only,0.3018,0.74
+milton,20,3,1321,598,0.1993,rank + shares,0.4517,0.74
+milton,20,3,1321,598,0.1993,source + target,0.5946,0.9245
+milton,20,3,1321,598,0.1993,target only,0.5807,0.9245
+milton,20,4,1124,740,0.2153,source only,0.2671,0.4165
+milton,20,4,1124,740,0.2153,rank + shares,0.4335,0.4165
+milton,20,4,1124,740,0.2153,source + target,0.5221,0.6534
+milton,20,4,1124,740,0.2153,target only,0.5274,0.6313
+milton,20,5,1190,806,0.2022,source only,0.2734,0.6571
+milton,20,5,1190,806,0.2022,rank + shares,0.4745,0.6571
+milton,20,5,1190,806,0.2022,source + target,0.5287,0.7857
+milton,20,5,1190,806,0.2022,target only,0.5476,0.9071
+milton,20,6,1296,493,0.1855,source only,0.4192,0.8132
+milton,20,6,1296,493,0.1855,rank + shares,0.5899,0.8132
+milton,20,6,1296,493,0.1855,source + target,0.623,0.7967
+milton,20,6,1296,493,0.1855,target only,0.5187,0.8022
+milton,20,7,1400,682,0.2102,source only,0.3024,0.6929
+milton,20,7,1400,682,0.2102,rank + shares,0.4622,0.6929
+milton,20,7,1400,682,0.2102,source + target,0.4899,0.8357
+milton,20,7,1400,682,0.2102,target only,0.4289,0.8571
+milton,20,8,1287,665,0.2233,source only,0.2411,0.0286
+milton,20,8,1287,665,0.2233,rank + shares,0.3157,0.0286
+milton,20,8,1287,665,0.2233,source + target,0.4733,0.1648
+milton,20,8,1287,665,0.2233,target only,0.5038,0.3011
+milton,20,9,1347,572,0.2105,source only,0.2839,0.0839
+milton,20,9,1347,572,0.2105,rank + shares,0.4119,0.0839
+milton,20,9,1347,572,0.2105,source + target,0.586,0.6364
+milton,20,9,1347,572,0.2105,target only,0.5871,0.7552
+milton,20,10,1362,642,0.206,source only,0.3227,0.8147
+milton,20,10,1362,642,0.206,rank + shares,0.5681,0.8147
+milton,20,10,1362,642,0.206,source + target,0.65,0.8324
+milton,20,10,1362,642,0.206,target only,0.644,0.8176
+milton,20,11,1366,444,0.2262,source only,0.2634,0.361
+milton,20,11,1366,444,0.2262,rank + shares,0.4184,0.361
+milton,20,11,1366,444,0.2262,source + target,0.6873,0.7078
+milton,20,11,1366,444,0.2262,target only,0.6898,0.7382
+milton,20,12,1431,655,0.2026,source only,0.2446,0.5681
+milton,20,12,1431,655,0.2026,rank + shares,0.407,0.5681
+milton,20,12,1431,655,0.2026,source + target,0.6026,0.7241
+milton,20,12,1431,655,0.2026,target only,0.6148,0.6814
+milton,20,13,1438,614,0.2031,source only,0.2552,0.4912
+milton,20,13,1438,614,0.2031,rank + shares,0.4045,0.4912
+milton,20,13,1438,614,0.2031,source + target,0.5927,0.6529
+milton,20,13,1438,614,0.2031,target only,0.6132,0.6971
+milton,20,14,1298,570,0.2127,source only,0.3057,0.3286
+milton,20,14,1298,570,0.2127,rank + shares,0.3257,0.3286
+milton,20,14,1298,570,0.2127,source + target,0.5819,0.5536
+milton,20,14,1298,570,0.2127,target only,0.5477,0.5643
+milton,20,15,1503,436,0.1814,source only,0.2006,0.6747
+milton,20,15,1503,436,0.1814,rank + shares,0.4666,0.6747
+milton,20,15,1503,436,0.1814,source + target,0.6494,0.7978
+milton,20,15,1503,436,0.1814,target only,0.6514,0.8549
+milton,20,16,1409,599,0.1838,source only,0.2263,0.7255
+milton,20,16,1409,599,0.1838,rank + shares,0.4151,0.7255
+milton,20,16,1409,599,0.1838,source + target,0.6402,0.806
+milton,20,16,1409,599,0.1838,target only,0.6454,0.8596
+milton,20,17,1167,670,0.1965,source only,0.3448,0.6691
+milton,20,17,1167,670,0.1965,rank + shares,0.4123,0.6691
+milton,20,17,1167,670,0.1965,source + target,0.4562,0.8162
+milton,20,17,1167,670,0.1965,target only,0.4511,0.7525
+milton,20,18,992,889,0.2018,source only,0.3136,0.7382
+milton,20,18,992,889,0.2018,rank + shares,0.4719,0.7382
+milton,20,18,992,889,0.2018,source + target,0.6157,0.7559
+milton,20,18,992,889,0.2018,target only,0.6328,0.7853
+milton,20,19,1276,799,0.2254,source only,0.2904,0.5575
+milton,20,19,1276,799,0.2254,rank + shares,0.414,0.5575
+milton,20,19,1276,799,0.2254,source + target,0.3508,0.649
+milton,20,19,1276,799,0.2254,target only,0.3325,0.5752
