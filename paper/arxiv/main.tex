@@ -21,15 +21,19 @@
 \begin{document}
 \begin{frontmatter}
 \title{Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization}
-\author[a]{Yifan Yang}
-\author[a]{Lei Zou\corref{cor1}}
-\author[a]{Hao Tian}
-\author[b]{Wenjing Gong}
-\author[c]{Bing Zhou}
+\author[a]{Yifan~Yang}
+\author[a]{Lei~Zou\corref{cor1}}
+\author[a]{Hao~Tian}
+\author[b]{Wenjing~Gong}
+\author[c]{Bing~Zhou}
+\author[a]{Heng~Cai}
+\author[d]{Zhengzhong~Tu}
+\author[a]{Andrew~Klein}
 \cortext[cor1]{Corresponding author.}
 \affiliation[a]{organization={Department of Geography, Texas A\&M University}, city={College Station, TX}, country={USA}}
 \affiliation[b]{organization={Department of Landscape Architecture and Urban Planning, Texas A\&M University}, city={College Station, TX}, country={USA}}
 \affiliation[c]{organization={Department of Geography and Sustainability, University of Tennessee}, city={Knoxville, TN}, country={USA}}
+\affiliation[d]{organization={Department of Computer Science and Engineering, Texas A\&M University}, city={College Station, TX}, country={USA}}
 \begin{abstract}
 Hurricane damage varies sharply between neighboring streets. Street-view research has focused on assessing damage after a disaster, while preparedness products such as Federal Emergency Management Agency (FEMA) flood maps say little about how damage will differ from street to street. We present a three-stage GeoAI framework that uses pre-disaster street-view imagery, 10-m AlphaEarth foundation-model embeddings, National Hurricane Center forecasts, and geospatial context to predict damage severity (Stage A), generate a severity-conditioned post-disaster image of each street (Stage B), and rank streets for inspection (Stage C). For Hurricane Milton (2,556 panorama pairs at Horseshoe Beach, Florida), the pre-event model reaches a macro-F1 of 0.599, which is 93\% of the 0.646 reached by the same classifier when it is given the post-disaster image. Its street-segment ranking correlates with observed damage at a Spearman $\rho$ of 0.79, whereas FEMA flood zones show no positive association ($\rho$ = $-$0.27; 95\% CI $-$0.57 to 0.06). For Hurricane Ian (4,078 samples across Lee County), pre-event models recover 86--93\% of the post-disaster model and rank spatial blocks at $\rho$ = 0.83, against 0.47 for flood zones. Rankings also transfer between hurricanes: a model trained only on Ian ranks Milton's streets at $\rho$ = 0.70--0.72 without any Milton label. Damage classes do not transfer directly, but labels from five inspected street segments or blocks raise macro-F1 from 0.32 to 0.46 for Milton and from 0.18 to 0.44 for Ian. Severity conditioning makes generated scenarios more consistent with the predicted damage while keeping the depicted street. Learned rankings thus supply the within-zone detail that flood maps lack.
 \end{abstract}

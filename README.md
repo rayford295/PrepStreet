@@ -17,7 +17,8 @@
 > Latest version (2026-12-30, revised after co-author review):
 > [PDF](paper/arxiv/main.pdf), with the LaTeX source in [paper/arxiv](paper/arxiv/); the arXiv
 > listing still shows v1 until the replacement is posted.
-> Yifan Yang, Lei Zou, and Hao Tian (Department of Geography) and Wenjing Gong (Department of Landscape Architecture and Urban Planning), Texas A&M University; Bing Zhou (Department of Geography and Sustainability), University of Tennessee, Knoxville.
+> Yifan Yang<sup>a</sup>, Lei Zou<sup>a</sup>, Hao Tian<sup>a</sup>, Wenjing Gong<sup>b</sup>, Bing Zhou<sup>c</sup>, Heng Cai<sup>a</sup>, Zhengzhong Tu<sup>d</sup>, and Andrew Klein<sup>a</sup>.<br>
+> <sup>a</sup> Department of Geography, <sup>b</sup> Department of Landscape Architecture and Urban Planning, and <sup>d</sup> Department of Computer Science and Engineering, Texas A&M University; <sup>c</sup> Department of Geography and Sustainability, University of Tennessee, Knoxville.
 
 Street-view damage assessment is retrospective: it needs the post-disaster
 photo. PrepStreet asks how much of that damage is already legible **before
@@ -146,7 +147,8 @@ docs/                 design notes, results/
 @misc{yang2026prepstreet,
   title         = {Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for
                    Street-Level Prediction and Visualization},
-  author        = {Yang, Yifan and Zou, Lei and Tian, Hao and Gong, Wenjing and Zhou, Bing},
+  author        = {Yang, Yifan and Zou, Lei and Tian, Hao and Gong, Wenjing and Zhou, Bing and
+                   Cai, Heng and Tu, Zhengzhong and Klein, Andrew},
   year          = {2026},
   eprint        = {2612.00626},
   archivePrefix = {arXiv},
