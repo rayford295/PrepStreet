@@ -11,5 +11,5 @@ Bing Zhou, Heng Cai, Zhengzhong Tu, and Andrew Klein.
 - `figures/`: the seven figures.
 - `main.pdf`: compiled output (Tectonic).
 
-Upload `main.tex` and `figures/` to arXiv. The source was compiled with
-Tectonic (XeTeX) and has not been tested under pdfLaTeX.
+Upload `main.tex` and `figures/` to arXiv. The source compiles with Tectonic
+(XeTeX) and with pdfLaTeX (43 pages, no undefined references).
