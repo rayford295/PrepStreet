@@ -1,7 +1,8 @@
 # Robustness: Rank Intervals, Coordinates Baseline, Region-Blocked CV, Cross-Event Transfer
 
 Run date: 2026-11-30. Four checks added for the 2026-11-30 manuscript revision
-(Section 5.4, Table 8). All use tracked data under `data/reference/`, AlphaEarth
+(Section 5.4, Table 8; Table 7 since the 2026-12-30 revision). Table numbers below
+follow the 2026-11-30 manuscript. All use tracked data under `data/reference/`, AlphaEarth
 features (point vector plus 30-m neighborhood mean, 128 dimensions), and one
 random seed.
 
@@ -71,7 +72,7 @@ thresholds need recalibration for each event.
 
 ## Caveats
 
-- One seed; repeat with several seeds before final submission.
+- One seed.
 - Ian's five regions are unbalanced (the largest holds 3,023 of 4,078 samples).
 - Milton -> Ian transfer trains on a 1.4-km town and is sensitive to the classifier.
 
@@ -120,7 +121,9 @@ withdrawn; the causes are not separated.
   mosaic already shows extensive destruction before Milton.
 - **Time boundary.** `hazard_features.py` aggregates every archived advisory,
   including products issued after Milton's landfall (the affected columns are
-  constant across the town); Ian context features use NLCD 2023; the 2023
+  constant across the town). The Ian archive also contains such advisories; see
+  [lead_time_and_few_label_transfer.md](lead_time_and_few_label_transfer.md) for
+  the analysis by lead time. Ian context features use NLCD 2023; the 2023
   AlphaEarth composite includes about four months after Idalia.
 - **Stage B protocol.** Stage A predictions that drive generation are
   out-of-fold CV predictions, and 223 to 351 of the 384 test samples enter the

@@ -37,11 +37,16 @@ FEMA flood zones.
 
 ## Research questions
 
-1. **To what extent can street-level hurricane damage be predicted from
-   information available before landfall?**
-2. **What complementary information do the pre-event sources provide** across
-   viewpoints, damage types, and spatial extents, and does it hold across
-   hurricanes?
+1. **Prediction (Stage A).** To what extent can pre-hurricane information
+   predict street-level damage?
+2. **Sources (Stage A).** How do different pre-hurricane data sources contribute
+   to the prediction, and does their contribution hold across hurricanes?
+3. **Generation (Stage B).** Can severity-conditioned generation produce
+   post-disaster scenarios that preserve the depicted street and convey the
+   predicted severity?
+4. **Ranking (Stage C).** How well do the resulting street-level rankings
+   prioritize streets for inspection, compared with FEMA flood zones and forecast
+   products?
 
 Developed on Hurricane Milton (Horseshoe Beach, FL; 2,556 co-located pre/post
 panoramas, 40 street segments) and replicated on Hurricane Ian (Lee County,
@@ -137,7 +142,7 @@ tables) live under `data/reference/`; raw imagery does not. See
 src/prepstreet/       package: inventory, NHC / AlphaEarth / context features, experiments, generation
 scripts/              figures, FEMA benchmark, Ian replication
 data/reference/       tracked non-image data
-paper/                manuscript (Word/PDF), arXiv LaTeX source (paper/arxiv), figures
+paper/arxiv/          manuscript: LaTeX source, PDF, figures
 docs/                 design notes, results/
 ```
 

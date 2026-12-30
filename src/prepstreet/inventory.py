@@ -212,8 +212,8 @@ def summarize_dataset(
 
     summary = {
         "dataset": "prepstreet-bi-temporal-hurricane",
-        "data_root": str(root),
-        "metadata_csv": str(metadata_path),
+        "data_root": root.name,  # names only: the profile is committed
+        "metadata_csv": metadata_path.name,
         "samples": {
             "total_pair_directories": int(len(manifest)),
             "total_png_files": int(manifest["image_count"].sum()) if "image_count" in manifest.columns else 0,

@@ -60,7 +60,7 @@ def strict(name,D,cols_ae,K=5,buffer_m=60):
     print("  spatial block bootstrap (10 blocks of units) 95% CI: ",block_boot(u.rename(columns={"es":"ae"}),bl,cols=("ae","co")))
     return cen
 cm=strict("Horseshoe Beach",M,aec); ci=strict("Ian",I,iac)
-print("\n== Block-bootstrap CIs for the Table 6/7 comparisons (10 spatial blocks of units)")
+print("\n== Block-bootstrap CIs for the Table 5/6 comparisons (10 spatial blocks of units)")
 s=pd.read_csv(f"{R}/fema_benchmark/segment_table_v6.csv").set_index("nearest_street_segment_id"); bl=KMeans(10,n_init=10,random_state=0).fit_predict(cm.loc[s.index].values)
 print("  HSB model vs FEMA tier:",block_boot(s.rename(columns={"pred":"model"}),bl,cols=("model","tier")))
 b=pd.read_csv(f"{R}/fema_benchmark/ian_block_table.csv"); bl=KMeans(10,n_init=10,random_state=0).fit_predict(b[["lon","lat"]].values)

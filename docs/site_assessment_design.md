@@ -10,7 +10,7 @@ feasibility verdict, the phased plan, and the honest limits.
 Implementable as a research prototype today, because the paper's own
 findings line up with deployability:
 
-1. **AlphaEarth is the strongest single pre-event input** (Table 1:
+1. **AlphaEarth is the strongest single pre-event input** (Table 2:
    0.5972, smallest fold variance) and is extractable for *any* coordinate
    from Google Earth Engine — no street-view coverage required. This makes
    an address-level minimum viable pipeline possible without imagery.

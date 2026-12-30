@@ -284,7 +284,7 @@ def load_existing(path: Path) -> tuple[set[str], list[dict[str, Any]]]:
 def write_csv(path: Path, rows: list[dict[str, Any]], fieldnames: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fieldnames)
+        writer = csv.DictWriter(handle, fieldnames=fieldnames, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -517,7 +517,8 @@ def print_progress(done: int, total: int, best_rows: list[dict[str, Any]]) -> No
 
 
 def write_outputs(args: argparse.Namespace, best_rows: list[dict[str, Any]], candidate_rows: list[dict[str, Any]]) -> None:
-    best_fields = sorted({key for row in best_rows for key in row})
+    # signed thumbnail links expire within weeks and are not committed
+    best_fields = sorted({key for row in best_rows for key in row if not key.startswith("thumb_")})
     candidate_fields = sorted({key for row in candidate_rows for key in row})
     best_ordered = sorted(best_rows, key=lambda row: str(row.get("sample_id", "")))
     candidate_ordered = sorted(

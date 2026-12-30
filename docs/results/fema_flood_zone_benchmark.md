@@ -1,6 +1,6 @@
 # FEMA flood-zone benchmark — results summary (2026-10-02)
 
-Scripts: `scripts/fema_benchmark/`. Outputs: `data/reference/fema_benchmark/`. Figure: `paper/figures/fig9_fema_comparison.png`.
+Scripts: `scripts/fema_benchmark/`. Outputs: `data/reference/fema_benchmark/`. Figure: `paper/arxiv/figures/fig7.png`.
 
 ## Hurricane Milton (Horseshoe Beach, 2,556 points, 40 segments)
 - Zone shares: AE 1,968 (77.0%), VE 583 (22.8%), X 5 (0.2%) → 99.8% inside the SFHA.

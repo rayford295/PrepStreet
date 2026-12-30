@@ -1,7 +1,7 @@
 {
   "dataset": "prepstreet-bi-temporal-hurricane",
-  "data_root": "C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\Bi-temporal_hurricane",
-  "metadata_csv": "C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\Bi-temporal_hurricane\\Location.csv",
+  "data_root": "Bi-temporal_hurricane",
+  "metadata_csv": "Bi-temporal_hurricane\\Location.csv",
   "samples": {
     "total_pair_directories": 2556,
     "total_png_files": 5112,

@@ -1,6 +1,6 @@
 # Ian AlphaEarth Validation
 
-Features: `C:\Users\user\Documents\New project\PrepStreet\data\reference\external_validation\ian_alphaearth_2021.csv`
+Features: `data/reference/external_validation/ian_alphaearth_2021.csv`
 Embedding year: 2021
 Seed: 13
 Rows with all AlphaEarth features missing: 0

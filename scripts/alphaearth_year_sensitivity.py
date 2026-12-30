@@ -2,7 +2,7 @@
 
 The 2023 AlphaEarth composite includes observations made after Hurricane Idalia
 (2023-08-30). This script samples the 2022 composite, which predates Idalia, Helene
-and Milton, and repeats the unit-grouped AlphaEarth-only model of Table 8.
+and Milton, and repeats the unit-grouped AlphaEarth-only model of Table 7.
 
 The embeddings are read from the public Cloud-Optimized GeoTIFF mirror
 (Source Cooperative, tge-labs/aef), so no Earth Engine account is needed. The

@@ -6,7 +6,7 @@ probabilities from a probe trained on the Milton dataset -> JSON + Markdown
 report with explicit generalization caveats.
 
 Phase 0 deliberately predicts from AlphaEarth alone: it is the strongest
-single pre-event input in Table 1 (macro-F1 0.5972, smallest fold variance)
+single pre-event input in Table 2 (macro-F1 0.5972, smallest fold variance)
 and the only one extractable for an arbitrary coordinate without street-view
 coverage or event-specific hazard products. Hazard conditioning, street-view
 deep features, and post-disaster image generation are later phases; see

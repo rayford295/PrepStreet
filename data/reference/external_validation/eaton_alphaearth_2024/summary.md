@@ -1,6 +1,6 @@
 # Eaton AlphaEarth External Validation
 
-Features: `C:\Users\user\Documents\New project\PrepStreet\data\reference\external_validation\eaton_alphaearth_2024.csv`
+Features: `data/reference/external_validation/eaton_alphaearth_2024.csv`
 Embedding year: 2024 (pre-event for Eaton 2025)
 Seed: 13
 Rows with all AlphaEarth features missing: 0

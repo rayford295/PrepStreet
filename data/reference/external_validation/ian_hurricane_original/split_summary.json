@@ -10,7 +10,7 @@
     "train": 36,
     "val": 7
   },
-  "georeference_source": "C:\\Users\\user\\Desktop\\disaster-dataset-Yifan-all\\IAN_hurricane\\georeferenced\\pairs_georeferenced.csv",
+  "georeference_source": "IAN_hurricane\\georeferenced\\pairs_georeferenced.csv",
   "total_rows": 4078,
   "split_rows": {
     "train": 3253,

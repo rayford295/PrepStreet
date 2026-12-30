@@ -366,7 +366,7 @@ def build_summary(metrics: pd.DataFrame, features_csv: Path, year: int, seed: in
     lines = [
         "# Ian AlphaEarth Validation",
         "",
-        f"Features: `{features_csv}`",
+        f"Features: `{Path(features_csv).name}`",
         f"Embedding year: {year}",
         f"Seed: {seed}",
         f"Rows with all AlphaEarth features missing: {missing_rows}",

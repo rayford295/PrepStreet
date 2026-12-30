@@ -3,7 +3,7 @@
 
 dataset:
   name: prepstreet-bi-temporal-hurricane
-  data_root: C:/Users/<you>/Desktop/disaster-dataset-Yifan-all/Bi-temporal_hurricane
+  data_root: <path-to>/Bi-temporal_hurricane
   metadata_csv: Location.csv
   pre_year: 2023
   post_year: 2024
